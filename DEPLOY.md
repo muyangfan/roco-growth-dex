@@ -9,7 +9,7 @@
 
 | 项 | 状态 | 说明 |
 |---|---|---|
-| 本地 git 仓库 | ✅ 已初始化 | 首次提交 `a69cfed`，最新 `d429db6`（2026-12-04，交接整理） |
+| 本地 git 仓库 | ✅ 已初始化 | 首次提交 `a69cfed`，最新 `5e61feb`（2026-12-04，交接整理） |
 | GitHub 账号 | ✅ 已确认：`muyangfan` | 连接器已激活，但**无建仓库权限**（403） |
 | GitHub 仓库 | ✅ 已创建 | `https://github.com/muyangfan/roco-growth-dex`（Public） |
 | 代码推送 | ✅ 已完成 | 推送到 `main` 即触发双平台自动重建 |
@@ -30,7 +30,7 @@
 ```bash
 cd D:/WorkBuddyPro/洛克王国助手
 
-# 1) 改数据或模板后，先本地验证（92/92 全绿才算完成）
+# 1) 改数据或模板后，先本地验证（139/139 全绿才算完成；新增线须先补断言）
 node tools/build-site.js
 node tools/check-site.js
 
@@ -90,7 +90,7 @@ git push origin main
 1. **不要提交大文件**：`.gitignore` 已排除 `dist/`、`node_modules/`、`build/python/`、参考资料目录。若 `git status` 出现这些，先检查 `.gitignore` 是否被改动。
 2. **校验必须过**：CI 里 `check-site.js` 失败会中断部署；本地先跑一遍避免推上去才失败。
 3. **搜索引擎收录**：正式托管后百度/谷歌收录需数天到数周，属正常，不是部署失败。
-4. **旧在线链接**：WorkBuddy 内置发布链接 `https://roco-growth-dex.app.workbuddy.host/?sharecode=WVCAUXUPYB` 是独立通道，正式托管上线后可在「设置—数据管理—应用」中下线，避免两处内容不一致。
+4. **旧在线链接**：WorkBuddy 内置发布链接 `https://roco-growth-dex.app.workbuddy.host/?sharecode=WVCAUXUPYB` 已于 2026-12-04 19:13 下线（action=unpublish），当前对外仅 GitHub Pages + Cloudflare Pages 两个正式地址。
 5. **待办**：项目首次提交前若还有 `_probe_*.wiki` 等临时文件，按 `.gitignore` 已自动排除，无需手动删除。
 
 ---

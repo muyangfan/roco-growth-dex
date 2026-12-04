@@ -296,9 +296,39 @@ ok(d.includes('睡不醒鸭') && d.includes('聪明') && d.includes('魔攻125')
 ok(d.includes('魔法增效') && d.includes('蓄能轰击'), '睡不醒鸭配招为魔攻流');
 ok(!d.includes('<span class="skill"><b>力量增效</b>'), '睡不醒鸭配招区不含本体物攻技能');
 d = renderPage(path.join(OUT, 'pets', 'yajiji', 'index.html'), '?scene=pvp&form=shou');
-ok(d.includes('瘦鸭吉吉') && d.includes('保守') && d.includes('魔攻95'), '瘦鸭吉吉 PVP 保守魔攻流（魔攻 95）');
+ok(d.includes('瘦鸭吉吉') && d.includes('聪明') && d.includes('魔攻95'), '瘦鸭吉吉 PVP 聪明魔攻流（魔攻 95，社区「保守」按增减映射为手游「聪明」）');
 d = renderPage(path.join(OUT, 'pets', 'yajiji', 'index.html'), '?scene=pve&form=ranle');
 ok(d.includes('燃了鸭') && d.includes('开朗') && d.includes('速度115'), '燃了鸭 PVE 开朗（速度 115）');
+
+/* 3u. 矿晶虫线（NO.039-040，光+地，特性偏振，六分支进化） */
+d = renderPage(path.join(OUT, 'pets', 'kuangjingchong', 'index.html'), '?scene=pve');
+ok(d.includes('NO.039') && d.includes('NO.040') && d.includes('晶石蜗'), '矿晶虫线链条 NO.039→040 渲染');
+ok(d.includes('冷静') && d.includes('魔法增效') && d.includes('天光'), '矿晶虫 PVE 冷静魔攻站场流');
+ok(d.includes('六形态种族值差异仅 1-4 点') && d.includes('性格推荐排行 · Top3'), '矿晶虫六形态差异如实标注 + Top3 排行卡');
+d = renderPage(path.join(OUT, 'pets', 'kuangjingchong', 'index.html'), '?scene=pvp');
+ok(d.includes('慎重') && d.includes('镜像反射') && d.includes('点亮') && d.includes('地刺'), '矿晶虫 PVP 慎重偏振反制流');
+d = renderPage(path.join(OUT, 'leaders', 'zuanshiwo', 'index.html'));
+ok(d.includes('钻石蜗') && d.includes('完全偏振') && d.includes('钻石蜗的信物'), '钻石蜗首领页特性 + 信物名未记载如实标注');
+
+/* 3v. 奇丽草线（NO.041-043，草，特性养分重吸收，双攻持平） */
+d = renderPage(path.join(OUT, 'pets', 'qilicao', 'index.html'), '?scene=pve');
+ok(d.includes('NO.041') && d.includes('NO.043') && d.includes('奇丽花'), '奇丽草线链条 NO.041→043 渲染');
+ok(d.includes('聪明') && d.includes('氧输送') && d.includes('光能聚集'), '奇丽草 PVE 聪明魔攻续航流');
+ok(d.includes('638') && d.includes('721') && d.includes('回复 3 能量'), '奇丽花种族值/回能异说按图鉴一手取值并标注');
+d = renderPage(path.join(OUT, 'pets', 'qilicao', 'index.html'), '?scene=pvp');
+ok(d.includes('固执') && d.includes('顶端优势') && d.includes('仙人掌刺击'), '奇丽草 PVP 固执物攻爆发流');
+d = renderPage(path.join(OUT, 'leaders', 'qiliguo', 'index.html'));
+ok(d.includes('奇丽果') && d.includes('养分内循环') && d.includes('686'), '奇丽果首领页特性 + 种族 686');
+
+/* 3w. 护主犬线（NO.047-048，火，特性专注力，26 级进化） */
+d = renderPage(path.join(OUT, 'pets', 'huzhuquan', 'index.html'), '?scene=pve');
+ok(d.includes('NO.047') && d.includes('NO.048') && d.includes('音速犬'), '护主犬线链条 NO.047→048 渲染');
+ok(d.includes('固执') && d.includes('流星火雨') && d.includes('火云车'), '护主犬 PVE 固执物攻爆发流');
+ok(d.includes('专注力') && d.includes('26 级') && d.includes('性格推荐排行 · Top3'), '音速犬特性/进化等级按图鉴一手 + Top3 排行卡');
+d = renderPage(path.join(OUT, 'pets', 'huzhuquan', 'index.html'), '?scene=pvp');
+ok(d.includes('开朗') && d.includes('当头棒喝') && d.includes('闪燃') && d.includes('焚烧烙印'), '护主犬 PVP 开朗先手爆发流');
+d = renderPage(path.join(OUT, 'leaders', 'fengbaozhanquan', 'index.html'));
+ok(d.includes('风暴战犬') && d.includes('全神贯注') && d.includes('562'), '风暴战犬首领页特性 + 种族值不变说明');
 
 console.log(`PASS ${pass} / FAIL ${fail}`);
 process.exit(fail ? 1 : 0);
