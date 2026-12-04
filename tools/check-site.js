@@ -243,5 +243,17 @@ d = renderPage(path.join(OUT, 'leaders', 'mizhangbulaike', 'index.html'));
 ok(d.includes('迷嶂布莱克') && d.includes('地脉馈赠') && d.includes('704'), '迷嶂布莱克首领特性与图鉴种族值');
 ok(d.includes('不改变培养结论') && d.includes('href="../../pets/bushishi/'), '迷嶂布莱克继承型首领 + 挂本体线链接');
 
+/* 3p. 恶魔叮线（NO.030，恶+翼，含首领恶魔男爵） */
+d = renderPage(path.join(OUT, 'pets', 'emoding', 'index.html'), '?scene=pve');
+ok(d.includes('NO.030') && d.includes('NO.031'), '恶魔叮链条编号 030→031');
+ok(d.includes('固执') && d.includes('渴求') && d.includes('撕咬'), '恶魔叮 PVE 推荐固执 + 渴求特性 + 撕咬');
+ok(d.includes('图鉴暂无恶魔叮线官方配置'), '恶魔叮如实标注无官方配置');
+d = renderPage(path.join(OUT, 'pets', 'emoding', 'index.html'), '?scene=pvp');
+ok(d.includes('暗突袭') && d.includes('龙卷风'), '恶魔叮 PVP 图鉴一手技能');
+ok(d.includes('已按图鉴一手技能表替换'), '页游技能名已按图鉴替换（如实标注存在）');
+d = renderPage(path.join(OUT, 'leaders', 'emodiningjue', 'index.html'));
+ok(d.includes('恶魔男爵') && d.includes('渴求') && d.includes('信物'), '恶魔男爵首领页继承 + 信物如实标注');
+ok(d.includes('href="../../pets/emoding/'), '恶魔男爵首领页挂本体线链接');
+
 console.log(`PASS ${pass} / FAIL ${fail}`);
 process.exit(fail ? 1 : 0);
