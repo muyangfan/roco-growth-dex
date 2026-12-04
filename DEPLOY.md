@@ -14,7 +14,7 @@
 | GitHub 仓库 | ✅ 已创建 | `https://github.com/muyangfan/roco-growth-dex`（Public） |
 | 代码推送 | ✅ 已完成 | 首次提交 `a69cfed` 已推送，139 个远端对象 |
 | GitHub Pages | ✅ 已上线 | `https://muyangfan.github.io/roco-growth-dex/`（Actions 构建成功，首页/详情页/首领页均 200） |
-| Cloudflare 账号 | ⏳ 待授权 | 需导入仓库开启 Pages（备用镜像） |
+| Cloudflare Pages | ✅ 已上线 | `https://roco-growth-dex.pages.dev/`（构建命令 `node tools/build-site.js`，输出 `site`，NODE_VERSION=20；首页/详情页/首领页均 200） |
 | 站点源码 | ✅ 就绪 | `data/site/` + `web/site-template/` + `tools/build-site.js` |
 | CI 工作流 | ✅ 已写 | `.github/workflows/deploy-pages.yml` |
 | `.gitignore` | ✅ 已写 | 排除 dist / node_modules / build/python / 参考资料等约 2.2GB |
