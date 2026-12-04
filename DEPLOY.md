@@ -9,18 +9,19 @@
 
 | 项 | 状态 | 说明 |
 |---|---|---|
-| 本地 git 仓库 | ✅ 已初始化 | 首次提交 `a69cfed`，最新 `1ad0b44`（2026-12-04，恶魔叮线） |
+| 本地 git 仓库 | ✅ 已初始化 | 首次提交 `a69cfed`，最新 `d429db6`（2026-12-04，交接整理） |
 | GitHub 账号 | ✅ 已确认：`muyangfan` | 连接器已激活，但**无建仓库权限**（403） |
 | GitHub 仓库 | ✅ 已创建 | `https://github.com/muyangfan/roco-growth-dex`（Public） |
-| 代码推送 | ✅ 已完成 | 首次提交 `a69cfed` 已推送，139 个远端对象 |
+| 代码推送 | ✅ 已完成 | 推送到 `main` 即触发双平台自动重建 |
 | GitHub Pages | ✅ 已上线 | `https://muyangfan.github.io/roco-growth-dex/`（Actions 构建成功，首页/详情页/首领页均 200） |
 | Cloudflare Pages | ✅ 已上线 | `https://roco-growth-dex.pages.dev/`（构建命令 `node tools/build-site.js`，输出 `site`，NODE_VERSION=20；首页/详情页/首领页均 200） |
 | 站点源码 | ✅ 就绪 | `data/site/` + `web/site-template/` + `tools/build-site.js` |
 | CI 工作流 | ✅ 已写 | `.github/workflows/deploy-pages.yml` |
-| `.gitignore` | ✅ 已写 | 排除 dist / node_modules / build/python / 参考资料等约 2.2GB |
+| `.gitignore` | ✅ 已写 | 排除 `site/`（CI 从源码构建）、dist、node_modules、build/python、参考资料等约 2.2GB |
 
 > 权限说明：WorkBuddy GitHub 连接器为只读集成——`get_me` / `search_repositories` 可用，`create_repository` 返回 403。
 > 因此仓库创建必须由账号主人在 github.com 网页端完成；仓库建好后可用连接器推送文件，或在本地执行 `git push`。
+> 凭据已缓存在 Windows 凭据管理器，本地 `git push` **无需再带 Token**。
 
 ---
 
