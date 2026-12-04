@@ -544,5 +544,33 @@ ok(d.includes('化茧'),
 ok(d.includes('飞行 550'),
   '化蝶飞行 550 骑乘档位录入伙伴能力卡');
 
+/* 3ag. 图鉴编号连续性（2026-12-05 用户指出 NO.032-034 断档后固化的自动守卫）
+ * 规则：1) 全站编号不得重复（同一精灵只属于一条线）；2) 已覆盖区块内部不得断档；
+ * 3) 覆盖清单必须与 EXPECTED_BLOCKS 精确一致——扩量加线或撤线时必须显式更新此清单，
+ *    防止序号断档再次被漏掉。 */
+const EXPECTED_BLOCKS = [[1, 53], [203, 204], [224, 225]]; // 扩量后在此登记新区块
+const dexOwner = {};
+const lineDir = path.join(ROOT, 'data', 'site', 'lines');
+fs.readdirSync(lineDir).filter(f => f.endsWith('.json')).forEach(f => {
+  const l = JSON.parse(fs.readFileSync(path.join(lineDir, f), 'utf8'));
+  [].concat(l.chain || [], l.forms || [], l.leaders || []).forEach(s => {
+    if (!s.no) return;
+    const n = parseInt(String(s.no).replace(/^NO\./, ''), 10);
+    ok(n >= 1 && n <= 999, `${f} 的编号 ${s.no} 应为合法数字编号`);
+    ok(!dexOwner[n], `编号 NO.${n} 重复：${dexOwner[n]} 与 ${f}（同一精灵不得入两条线）`);
+    dexOwner[n] = f;
+  });
+});
+const nums = Object.keys(dexOwner).map(Number).sort((a, b) => a - b);
+let blocks = [], start = nums[0], prev = nums[0];
+nums.slice(1).forEach(n => {
+  if (n === prev + 1) { prev = n; return; }
+  blocks.push([start, prev]); start = n; prev = n;
+});
+if (nums.length) blocks.push([start, prev]);
+ok(JSON.stringify(blocks) === JSON.stringify(EXPECTED_BLOCKS),
+  `图鉴编号覆盖区块应为 ${JSON.stringify(EXPECTED_BLOCKS)}，实际 ${JSON.stringify(blocks)}（扩量后更新 EXPECTED_BLOCKS）`);
+ok(nums.length === 57, `图鉴编号总数应为 57（23 线），实际 ${nums.length}`);
+
 console.log(`PASS ${pass} / FAIL ${fail}`);
 process.exit(fail ? 1 : 0);
