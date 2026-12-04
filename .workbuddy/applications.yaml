@@ -1,0 +1,5 @@
+applications:
+  - name: 洛克小助手网页版
+    locator: wbapp_l6ibOHQsQfmLvNTLc7yuea
+  - name: 洛克精灵成长图鉴
+    locator: wbapp_xog2rp06Zn8TyAG0ejpGPr

@@ -1,0 +1,93 @@
+{
+  "name": "roco-world-pet-assistant",
+  "version": "0.1.0",
+  "private": true,
+  "description": "《洛克王国：世界》离线桌宠小助手 · 全图攻略 / 精灵成长分析 / 宝物分布 / 本地交互（演示数据，非官方）",
+  "main": "main.js",
+  "scripts": {
+    "start": "node start.js",
+    "preview": "python -m http.server 8080 --bind 127.0.0.1",
+    "dist": "electron-builder",
+    "dist:win": "electron-builder --win",
+    "dist:nsis": "electron-builder --win nsis",
+    "dist:portable": "electron-builder --win portable",
+    "dist:dir": "electron-builder --win --dir"
+  },
+  "devDependencies": {
+    "electron": "^45.3.2",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "com.roco.petassistant",
+    "productName": "洛克小助手",
+    "copyright": "Copyright © 2026 洛克小助手（非官方演示数据）",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "electronDist": "node_modules/electron/dist",
+    "asar": true,
+    "files": [
+      "main.js",
+      "preload.js",
+      "package.json",
+      "!**/node_modules/**",
+      "!**/*.md",
+      "!tools/",
+      "!config/",
+      "!assets/",
+      "!data/",
+      "!.workbuddy/**"
+    ],
+    "extraResources": [
+      {
+        "from": "index.html",
+        "to": "index.html"
+      },
+      {
+        "from": "assets/vosk",
+        "to": "assets/vosk"
+      },
+      {
+        "from": "data",
+        "to": "data"
+      },
+      {
+        "from": "tools/vision",
+        "to": "tools/vision"
+      },
+      {
+        "from": "build/python",
+        "to": "python"
+      },
+      {
+        "from": "config/settings.seed.json",
+        "to": "config/settings.seed.json"
+      }
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ],
+      "icon": "build/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "洛克小助手",
+      "uninstallDisplayName": "洛克小助手（非官方演示数据）",
+      "deleteAppDataOnUninstall": true,
+      "include": "build/installer.nsh",
+      "artifactName": "洛克小助手-Setup-${version}-${arch}.${ext}"
+    },
+    "portable": {
+      "artifactName": "洛克小助手-${version}-绿色版-${arch}.${ext}"
+    },
+    "artifactName": "洛克小助手-${version}-${arch}.${ext}",
+    "compression": "maximum"
+  }
+}

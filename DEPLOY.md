@@ -1,0 +1,94 @@
+# 精灵成长图鉴 · 正式托管部署手册
+
+> 目标：同一份源码推一次 `main`，Cloudflare Pages（主力）+ GitHub Pages（备用镜像）同时更新。
+> 适用对象：接手员工 / 需求方。操作前先读第 0 节。
+
+---
+
+## 0. 前置条件（当前状态）
+
+| 项 | 状态 | 说明 |
+|---|---|---|
+| 本地 git 仓库 | 已初始化 | 首次提交见本文末尾 |
+| GitHub 账号 | **待需求方提供/授权** | 需要建仓库并推送代码 |
+| Cloudflare 账号 | **待需求方提供/授权** | 需要导入仓库开启 Pages |
+| 站点源码 | 就绪 | `data/site/` + `web/site-template/` + `tools/build-site.js` |
+| CI 工作流 | 已写 | `.github/workflows/deploy-pages.yml` |
+| `.gitignore` | 已写 | 排除 dist / node_modules / build/python / 参考资料等约 2.2GB |
+
+---
+
+## 1. 本地推送流程（每次更新都走这里）
+
+```bash
+cd D:/WorkBuddyPro/洛克王国助手
+
+# 1) 改数据或模板后，先本地验证（92/92 全绿才算完成）
+node tools/build-site.js
+node tools/check-site.js
+
+# 2) 提交并推送
+git add data/site web/site-template tools/build-site.js tools/check-site.js .github DEPLOY.md HANDOVER.md
+git commit -m "更新图鉴：<本次改动摘要>"
+git push origin main
+```
+
+推送后两条流水线自动跑：GitHub Actions 构建部署；Cloudflare Pages 检测仓库变更自动构建部署。约 1 分钟生效。
+
+---
+
+## 2. GitHub Pages 配置（一次性）
+
+1. 在 GitHub 建仓库（建议名 `roco-growth-dex`），**Public**（Pages 免费版要求公开仓库；私有需付费计划）。
+2. 本地关联并推送：
+   ```bash
+   git remote add origin https://github.com/<你的用户名>/roco-growth-dex.git
+   git push -u origin main
+   ```
+3. 仓库页面 → **Settings → Pages** → Build and deployment：
+   - Source 选 **GitHub Actions**（不要选 Deploy from a branch）。
+4. 等待 Actions 里 `部署精灵成长图鉴到 GitHub Pages` 跑绿；访问地址形如 `https://<用户名>.github.io/roco-growth-dex/`。
+5. 站点使用全部相对路径，已验证兼容仓库名子路径，无需改代码。
+
+---
+
+## 3. Cloudflare Pages 配置（一次性）
+
+1. 登录 Cloudflare Dashboard → **Workers & Pages → Create → Pages → Connect to Git**。
+2. 选 GitHub → 授权 → 选同一个仓库 `roco-growth-dex`。
+3. 构建设置：
+
+   | 字段 | 值 |
+   |---|---|
+   | Production branch | `main` |
+   | Build command | `node tools/build-site.js` |
+   | Build output directory | `site` |
+   | Node.js version | 20（在 Environment variables 加 `NODE_VERSION=20`） |
+
+4. Save and Deploy。每次 push 自动重建。默认域名形如 `https://roco-growth-dex.pages.dev`。
+5. 国内访问建议后续绑定自有域名（Cloudflare 直连较稳）；GitHub Pages 保留为备用镜像。
+
+---
+
+## 4. 双平台一致性检查（每次更新后）
+
+- 两个地址都能打开首页；搜索框能搜到新加入的精灵。
+- 抽查一个详情页：`?scene=pvp&rn=2` 性格筛选菜单、队伍回落提示正常。
+- GitHub Actions 显示绿色；Cloudflare Pages 部署记录显示 Success。
+
+---
+
+## 5. 注意事项与已知限制
+
+1. **不要提交大文件**：`.gitignore` 已排除 `dist/`、`node_modules/`、`build/python/`、参考资料目录。若 `git status` 出现这些，先检查 `.gitignore` 是否被改动。
+2. **校验必须过**：CI 里 `check-site.js` 失败会中断部署；本地先跑一遍避免推上去才失败。
+3. **搜索引擎收录**：正式托管后百度/谷歌收录需数天到数周，属正常，不是部署失败。
+4. **旧在线链接**：WorkBuddy 内置发布链接 `https://roco-growth-dex.app.workbuddy.host/?sharecode=WVCAUXUPYB` 是独立通道，正式托管上线后可在「设置—数据管理—应用」中下线，避免两处内容不一致。
+5. **待办**：项目首次提交前若还有 `_probe_*.wiki` 等临时文件，按 `.gitignore` 已自动排除，无需手动删除。
+
+---
+
+## 6. 当前仓库初始化记录
+
+- 2026-12-04：完成 `git init`、`.gitignore`、CI 工作流、本手册。
+- 首次提交：由执行者完成（见工作日志）。

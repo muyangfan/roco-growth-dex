@@ -1,0 +1,63 @@
+{
+  "version": "demo-0.1",
+  "disclaimer": "演示数据，非《洛克王国：世界》官方文案。全部对话规则、别名、情绪与播报文案均为本地演示用示例，可自由编辑。",
+  "intents": [
+    { "id": "help", "priority": 40, "keywords": ["帮助", "怎么用", "会什么", "指令", "功能", "?", "？"],
+      "reply": ["我能查地图、算精灵成长、看最适合的性格和努力值、找宝物～ 试试 /地图 /精灵 /宝物 /成长", "快捷指令：/地图 /精灵 /宝物 /成长 /帮助 /小球 /穿透。也可以问我「邪眼巨魔怎么配技能」「水泡壳什么性格好」"] },
+    { "id": "area", "priority": 30, "keywords": ["地图", "区域", "去哪", "在哪", "攻略", "全图", "练级", "建议等级"],
+      "reply": ["{area}建议等级{level}，{summary}", "已切到{area}：这边有{spiritCount}种精灵、{treasureCount}个收集点，还有{remainCount}个没收～", "{area}的小提示：{tip}"] },
+    { "id": "build", "priority": 29, "keywords": ["配招", "怎么配", "技能搭配", "带什么", "定位", "组队", "血脉", "血亲", "流派", "怎么培养"],
+      "dynamic": "buildSummary",
+      "reply": ["{spirit}的攻略卡已展开～ {buildSummary}"] },
+    { "id": "nature", "priority": 27, "keywords": ["性格", "什么性格", "配什么性格", "性格评分", "性格排行", "性格推荐", "哪个性格好", "性格分"],
+      "dynamic": "natureTop",
+      "reply": ["{spirit}的性格适配 Top3：{natureTop}（演示评分，仅供参考～）"] },
+    { "id": "spirit", "priority": 28, "keywords": ["精灵", "属性", "克制", "配招", "培养", "进化", "种族值", "图鉴"],
+      "reply": ["{spirit}是{element}系，已帮你打开成长分析～", "想算属性就填等级、性格和努力值，曲线会跟着变哦", "属性克制表在成长分析里，绿色是克制、红色是被克制"] },
+    { "id": "treasure", "priority": 26, "keywords": ["宝箱", "宝物", "采集", "收集", "分布", "灵碎", "无花果", "点位"],
+      "reply": ["{area}还有{remainCount}个收集点没勾上", "属性限定宝箱要带对应属性的精灵投掷才能开，换只精灵再试试～", "已经收集{count}个啦，进度条在宝物分布面板"] },
+    { "id": "growth", "priority": 24, "keywords": ["算一下", "几级", "天分", "个体值", "努力值", "属性加点", "最优属性", "目标属性", "成长曲线", "多少"],
+      "reply": ["填好等级、性格和努力值，我立刻给你算～", "成长公式是演示用的近似式，数值只作界面演示，别当成官方数值哦", "努力值总和上限 510、单项上限 252，超了我会在界面上提示"] },
+    { "id": "chitchat", "priority": 10, "keywords": ["你好", "在吗", "无聊", "讲个笑话", "今天", "谢谢", "拜拜", "摸摸", "可爱"],
+      "reply": ["我在呢～ 想先逛地图还是先算精灵？", "今天也要把这片大陆的收集点清空呀！", "点点我的脑袋会有惊喜，拖着我可以换个位置～"] },
+    { "id": "fallback", "priority": 0, "keywords": [],
+      "reply": ["这个我还没学会呢，试试「帮助」看看我能做什么", "换个说法？比如「梦兽之森有什么宝箱」或者「火神怎么培养」"] }
+  ],
+  "aliases": {
+    "箱子": "宝箱", "果子": "采集点", "宠物": "精灵",
+    "去哪儿": "去哪", "练哪儿": "练级", "种族": "种族值",
+    "个体": "个体值", "天赋": "天分", "努力": "努力值", "灵碎": "宝箱",
+    "怎么配": "技能搭配", "血亲": "血脉", "搭配": "技能搭配"
+  },
+  "emotions": {
+    "idle": { "face": "idle", "bubble": "", "idleMs": 6000, "label": "待机" },
+    "happy": { "face": "happy", "bubble": "找到啦！", "ttlMs": 3500, "label": "开心" },
+    "thinking": { "face": "thinking", "bubble": "让我想想…", "ttlMs": 3000, "label": "思考" },
+    "surprised": { "face": "surprised", "bubble": "诶？！", "ttlMs": 2500, "label": "惊讶" },
+    "sleepy": { "face": "sleepy", "bubble": "有点困了…", "ttlMs": 4000, "label": "犯困" }
+  },
+  "bubbles": {
+    "greet": ["嗨，我是你的洛克小助手～ 数据都是演示的哦", "出发吧！先选一张地图看看？"],
+    "areaChange": ["到{area}啦！这边有{treasureCount}个收集点", "{area}建议等级{level}，注意别越级太多～"],
+    "idle": ["要不要看看地图？", "点点我的脑袋试试～", "今天想抓哪只精灵？", "收集点还差{remainCount}个呢"],
+    "chitchat": ["我一直都在呀～", "桌宠可以拖着走，别让它挡住游戏画面哦", "试试快捷指令 /宝物"]
+  },
+  "proactive": [
+    { "trigger": "startup", "afterMs": 3000, "emotion": "happy", "templateKey": "greet" },
+    { "trigger": "areaChange", "emotion": "happy", "templateKey": "areaChange" },
+    { "trigger": "idleTimeout", "afterMs": 45000, "emotion": "sleepy", "templateKey": "idle" },
+    { "trigger": "firstCollect", "emotion": "surprised", "text": "第一个宝箱！收集进度开始啦" },
+    { "trigger": "collectMilestone", "every": 5, "emotion": "happy", "text": "已经收集{count}个啦，继续加油～" },
+    { "trigger": "lowProgress", "afterMs": 120000, "emotion": "thinking", "text": "在{area}逛了一会儿啦，还差{remainCount}个收集点" }
+  ],
+  "commands": [
+    { "cmd": "/地图", "intent": "area", "desc": "打开全图攻略" },
+    { "cmd": "/精灵", "intent": "spirit", "desc": "打开精灵图鉴" },
+    { "cmd": "/宝物", "intent": "treasure", "desc": "打开宝物分布" },
+    { "cmd": "/成长", "intent": "growth", "desc": "打开成长分析" },
+    { "cmd": "/配招", "intent": "build", "desc": "查看技能搭配攻略" },
+    { "cmd": "/帮助", "intent": "help", "desc": "查看能做什么" },
+    { "cmd": "/小球", "action": "minimize", "desc": "缩成小球（仅悬浮窗）" },
+    { "cmd": "/穿透", "action": "toggleClickThrough", "desc": "切换点击穿透（仅悬浮窗）" }
+  ]
+}

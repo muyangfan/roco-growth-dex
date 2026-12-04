@@ -1,0 +1,247 @@
+/* 站点产物校验：语法 + 模拟 DOM 渲染冒烟 + 链接完整性
+ * 用法：node tools/check-site.js
+ */
+const fs = require('fs');
+const path = require('path');
+const ROOT = path.resolve(__dirname, '..');
+const OUT = path.join(ROOT, 'site');
+
+let pass = 0, fail = 0;
+const ok = (c, m) => { if (c) pass++; else { fail++; console.log('FAIL:', m); } };
+
+/* 1. app.js 语法 */
+const appJs = fs.readFileSync(path.join(OUT, 'assets', 'app.js'), 'utf8');
+try { new Function(appJs); ok(true, ''); } catch (e) { ok(false, 'app.js 语法错误: ' + e.message); }
+
+/* 2. 链接完整性：解析所有页面里的 href，确认目标文件存在 */
+function walk(dir) {
+  let out = [];
+  fs.readdirSync(dir, { withFileTypes: true }).forEach(d => {
+    const p = path.join(dir, d.name);
+    if (d.isDirectory()) out = out.concat(walk(p)); else out.push(p);
+  });
+  return out;
+}
+const pages = walk(OUT).filter(p => p.endsWith('.html'));
+let hrefCount = 0;
+pages.forEach(p => {
+  const html = fs.readFileSync(p, 'utf8');
+  const re = /href="([^"#]+)"/g;
+  let m;
+  while ((m = re.exec(html))) {
+    const href = m[1];
+    if (/^https?:/.test(href)) continue;
+    hrefCount++;
+    const resolved = path.resolve(path.dirname(p), decodeURIComponent(href.split('?')[0]));
+    if (!fs.existsSync(resolved)) ok(false, `${path.relative(OUT, p)} 断链: ${href}`);
+  }
+});
+ok(true, '');
+console.log(`链接检查：${pages.length} 个页面 / ${hrefCount} 个内部链接`);
+
+/* 3. 模拟 DOM 渲染冒烟 */
+const cache = new Map();
+function findBySel(html, sel) {
+  const ck = sel + '|' + html.length + '|' + html.slice(0, 50);
+  if (cache.has(ck)) return cache.get(ck);
+  const out = [];
+  const re = /<(a|div)\b([^>]*)>/g;
+  let m;
+  const key = sel.replace(/^\[|\]$/g, '').split('=')[0];
+  while ((m = re.exec(html))) {
+    if ((' ' + m[2]).includes(' ' + key)) {
+      const attrs = m[2], ds = {};
+      const are = /([\w-]+)="([^"]*)"/g; let am;
+      while ((am = are.exec(attrs))) { if (am[1].indexOf('data-') === 0) ds[am[1].slice(5)] = am[2]; }
+      out.push({ tag: m[1], dataset: ds, attrs });
+    }
+  }
+  cache.set(ck, out);
+  return out;
+}
+function renderPage(pageFile, search) {
+  const html = fs.readFileSync(pageFile, 'utf8');
+  const json = html.match(/window\.__PAGE__=([\s\S]*?);<\/script>/)[1]
+    .replace(/\\u003c/g, '<').replace(/\\u2028/g, '\u2028').replace(/\\u2029/g, '\u2029');
+  const page = JSON.parse(json);
+  const store = { main: '', dexq: null };
+  global.window = { __PAGE__: page };
+  global.location = { search: search || '', href: '', pathname: '/' };
+  global.document = {
+    getElementById(id) {
+      if (id === 'main') return {
+        set innerHTML(v) { store.main = v; }, get innerHTML() { return store.main; },
+        querySelectorAll(s) { return findBySel(store.main, s); }
+      };
+      return { innerHTML: '', value: '', querySelectorAll() { return []; } };
+    },
+    querySelectorAll() { return []; }
+  };
+  delete require.cache[path.join(OUT, 'assets', 'app.js')];
+  eval(appJs);
+  return store.main;
+}
+
+/* 3a. 首页 */
+let d = renderPage(path.join(OUT, 'index.html'));
+ok(d.includes('搜索精灵编号或名字'), '首页有搜索框');
+ok(d.indexOf('NO.001') < d.indexOf('NO.002') && d.indexOf('NO.002') < d.indexOf('NO.005') && d.indexOf('NO.005') < d.indexOf('NO.008'), '首页按官方编号排序');
+ok(d.includes('pets/huohua/?stg='), '首页链接指向 pets/ 目录');
+ok(d.includes('圣光迪莫 / 圣草迪莫 / 圣火迪莫 / 圣水迪莫'), '迪莫线首领列表');
+
+/* 3b. 火花线 PVP 第 2 套（sel=1） */
+d = renderPage(path.join(OUT, 'pets', 'huohua', 'index.html'), '?scene=pvp&sel=1');
+ok(d.includes('雪影多核队') && d.includes('当前查看'), 'sel=1 命中雪影多核队');
+ok(d.includes('href="?scene=pve'), '场景切换为链接');
+ok(d.includes('href="../../leaders/liehuo/"'), '链条挂首领页链接');
+ok(d.includes('NO.005') && d.includes('NO.007'), '链条显示编号');
+ok(d.includes('关于排序'), 'dex 线显示排序说明');
+ok(d.includes('固执'), '雪影队性格固执');
+
+/* 3b+. 性格框筛选菜单（rn 参数）：点击性格框弹出筛选，点选排名 1/2/3 查看对应性格面板 */
+d = renderPage(path.join(OUT, 'pets', 'huohua', 'index.html'), '?scene=pve');
+ok(d.includes('class="nature-hot"') && d.includes('nature-menu'), '性格框热区 + 筛选菜单');
+ok(d.includes('筛选性格 · 按推荐排行查看面板'), '菜单标题（点击性格框弹出筛选）');
+ok(d.includes('href="?rn=1"') && d.includes('href="?rn=2"') && d.includes('href="?rn=3"'), '筛选菜单列出排名 1/2/3 性格链接');
+ok(d.includes('最优性格') && d.includes('No.1'), '默认显示最优性格 No.1');
+d = renderPage(path.join(OUT, 'pets', 'huohua', 'index.html'), '?scene=pve&rn=2');
+ok(d.includes('备选性格') && d.includes('No.2') && d.includes('平和'), 'rn=2 显示 No.2 备选（平和）');
+ok(d.includes('返回配置性格') && d.includes('href="?"'), 'rn=2 菜单含返回配置性格');
+d = renderPage(path.join(OUT, 'pets', 'huohua', 'index.html'), '?scene=pve&rn=3');
+ok(d.includes('备选性格') && d.includes('No.3') && d.includes('天真'), 'rn=3 显示 No.3 备选（天真）');
+d = renderPage(path.join(OUT, 'pets', 'huohua', 'index.html'), '?scene=pvp&sel=1');
+ok(d.includes('No.2') && d.includes('备选性格'), '雪影队（固执）性格框标注 No.2');
+
+/* 3b++. PVP 队伍跟随当前显示性格 */
+d = renderPage(path.join(OUT, 'pets', 'huohua', 'index.html'), '?scene=pvp&rn=2');
+ok(d.includes('最优成长一览 · 雪影多核队'), 'rn=2（固执）整页切到固执配置的队伍（雪影多核队）');
+ok(!d.includes('暂无社区适配队伍收录'), '固执有收录队伍，不出现回落提示');
+ok(d.includes('href="?scene=pvp&sel=1"') && !d.includes('&sel=1&rn='), '队伍链接按配置浏览（不再保留 rn）');
+d = renderPage(path.join(OUT, 'pets', 'miaomiao', 'index.html'), '?scene=pvp&rn=2');
+ok(d.includes('「悠闲」暂无社区适配队伍收录'), '悠闲无收录队伍 → 如实回落提示');
+ok(d.includes('以下队伍与配招为「踏实」配置的方案'), '回落提示注明参考的是踏实配置');
+ok(d.includes('最优成长一览 · 音速犬火光队'), '无对应配置时队伍保持当前选中（音速犬火光队）');
+d = renderPage(path.join(OUT, 'leaders', 'shengshui', 'index.html'), '?scene=pvp&rn=2');
+ok(d.includes('暂无社区适配队伍收录') || d.includes('最优成长一览 · '), '首领继承页同样跟随显示性格渲染');
+
+/* 3c. 迪莫线（非 dex 线来源标注） */
+d = renderPage(path.join(OUT, 'pets', 'dimo', 'index.html'), '?scene=pve');
+ok(d.includes('图鉴暂无迪莫线官方配置'), '迪莫线如实标注无官方配置');
+ok(d.includes('开朗'), '迪莫推荐开朗');
+ok(d.includes('性格推荐排行 · Top3'), 'PVE 页含性格排行卡');
+ok(d.includes('当前推荐') && d.includes('备选'), '排行卡有当前推荐与备选标签');
+ok(d.includes('非官方排名') && !d.includes('使用率统计无关'), '排行卡注明非官方排名（使用率说明已删）');
+ok(!/nr-row[^>]*>[\s\S]*?\d+\.\d+\s*%/.test(d), '排行卡不展示使用率百分比');
+d = renderPage(path.join(OUT, 'pets', 'dimo', 'index.html'), '?scene=pvp&sel=0');
+ok(d.includes('固执') && d.includes('天真'), '迪莫 PVP 排行第 2/3 名');
+d = renderPage(path.join(OUT, 'pets', 'dimo', 'index.html'), '?scene=pve');
+ok(d.includes('PVE 冒险挑战'), 'PVE 场景角标');
+d = renderPage(path.join(OUT, 'pets', 'miaomiao', 'index.html'), '?scene=pvp&sel=0');
+ok(d.includes('主战武斗酷猫时最优性格为开朗'), '草线 PVP 排行含武斗酷猫例外提示');
+
+/* 3d. 武斗酷猫首领页 */
+d = renderPage(path.join(OUT, 'leaders', 'wudou', 'index.html'));
+ok(d.includes('首领化信物：月光罐头'), '信物横幅');
+ok(d.includes('武斗酷猫例外：性格推荐与本体不同'), '非继承首领例外提示');
+ok(d.includes('⚠ 性格与本体不同'), '链条警告');
+ok(d.includes('蓄势队'), '配队参考');
+ok(d.includes('主玩首领形态（武斗酷猫）→ 开朗'), '二选一结论');
+
+/* 3e. 圣光迪莫首领页（继承型，迪莫线无官方配置） */
+d = renderPage(path.join(OUT, 'leaders', 'shengguangdimo', 'index.html'), '?scene=pvp');
+ok(d.includes('首领化信物：至尊光戒'), '至尊光戒信物');
+ok(d.includes('S3 赛季主线任务获得'), '信物获取说明');
+ok(d.includes('光系先手 · 社区主流'), '沿用本体 PVP 配置');
+
+/* 3f. 烈火战神首领页（继承型，dex 线） */
+d = renderPage(path.join(OUT, 'leaders', 'liehuo', 'index.html'));
+ok(d.includes('首领化信物：熔炼之火'), '熔炼之火信物');
+ok(d.includes('PVE 冒险挑战') && d.includes('火苗'), '首领页默认场景为 PVE（核爆配招）');
+d = renderPage(path.join(OUT, 'leaders', 'liehuo', 'index.html'), '?scene=pvp');
+ok(d.includes('多核拼好队'), '沿用火神 PVP 配置列表（?scene=pvp）');
+
+/* 3g. 圣水守护 */
+d = renderPage(path.join(OUT, 'leaders', 'shengshui', 'index.html'));
+ok(d.includes('命运钥匙'), '命运钥匙信物');
+
+/* 3h. 伊雷龙线（NO.203，龙系，社区攻略归纳） */
+d = renderPage(path.join(OUT, 'pets', 'yileilong', 'index.html'), '?scene=pve');
+ok(d.includes('NO.203') && d.includes('NO.204'), '伊雷龙链条编号 203→204');
+ok(d.includes('聪明') && d.includes('魔攻↑物攻↓'), '伊雷龙 PVE 推荐聪明');
+ok(d.includes('龙吟') && d.includes('升龙咆哮') && d.includes('嫉妒'), '伊雷龙蓄力爆发玩法与特性');
+ok(d.includes('性格推荐排行 · Top3') && d.includes('平和'), '伊雷龙 PVE 排行卡');
+d = renderPage(path.join(OUT, 'pets', 'yileilong', 'index.html'), '?scene=pvp');
+ok(d.includes('胆小') && d.includes('伊兰龙蓄力爆发'), '伊雷龙 PVP 排行第 1 名胆小');
+d = renderPage(path.join(OUT, 'leaders', 'yilanlong', 'index.html'));
+ok(d.includes('首领化信物：击败首领伊兰龙后获取的首领信物'), '伊兰龙信物横幅（名称未收录如实标注）');
+ok(d.includes('信物名称暂未收录'), '伊兰龙信物待查证说明');
+
+/* 3i. 小翼龙线（NO.224，龙+翼，无首领化） */
+d = renderPage(path.join(OUT, 'pets', 'xiaoyilong', 'index.html'), '?scene=pve');
+ok(d.includes('NO.224') && d.includes('NO.225'), '小翼龙链条编号 224→225');
+ok(d.includes('开朗') && d.includes('乘风') && d.includes('爆冲'), '小翼龙 PVE 开荒配招');
+ok(d.includes('暴食'), '小翼龙特性暴食');
+d = renderPage(path.join(OUT, 'pets', 'xiaoyilong', 'index.html'), '?scene=pvp');
+ok(d.includes('超级回旋踢队') && d.includes('羽刃') && d.includes('取念'), '小翼龙 PVP 社区攻略归纳');
+
+/* 3j. 板板壳线（NO.012，水，社区攻略归纳） */
+d = renderPage(path.join(OUT, 'pets', 'banbanke', 'index.html'), '?scene=pve');
+ok(d.includes('NO.012') && d.includes('NO.014'), '板板壳链条编号 012→014');
+ok(d.includes('聪明') && d.includes('魔攻↑物攻↓') && d.includes('缩壳'), '板板壳 PVE 推荐聪明 + 缩壳特性');
+ok(d.includes('图鉴暂无板板壳线官方配置'), '板板壳如实标注无官方配置');
+ok(d.includes('性格推荐排行 · Top3') && d.includes('已按图鉴技能表替换'), '板板壳排行卡存在 + 页游技能名校正有如实标注');
+d = renderPage(path.join(OUT, 'pets', 'banbanke', 'index.html'), '?scene=pvp&sel=1');
+ok(d.includes('纯肉坦克') && d.includes('稳重'), '板板壳 PVP 第 2 套纯肉坦克（稳重）');
+
+/* 3k. 锥尾羊线（NO.015，幽+恶，属性分歧如实标注） */
+d = renderPage(path.join(OUT, 'pets', 'zhuiweiyang', 'index.html'), '?scene=pve');
+ok(d.includes('NO.015') && d.includes('NO.017'), '锥尾羊链条编号 015→017');
+ok(d.includes('固执') && d.includes('碰瓷') && d.includes('恶能量'), '锥尾羊 PVE 推荐固执 + 碰瓷特性 + 恶能量');
+ok(d.includes('属性记载三方不一致') && d.includes('幽+恶双系'), '锥尾羊属性分歧如实标注（幽/恶/幽+恶双系）');
+ok(d.includes('非官方数据') && d.includes('已按图鉴技能表替换'), '锥尾羊如实标注非官方 + 页游技能名校正有标注');
+d = renderPage(path.join(OUT, 'pets', 'zhuiweiyang', 'index.html'), '?scene=pvp');
+ok(d.includes('开朗') && d.includes('首发削能队'), '锥尾羊 PVP 第 1 名开朗（首发削能队）');
+
+/* 3l. 雪绒鸟/岚鸟线（NO.018，翼，含首领霜翼领主） */
+d = renderPage(path.join(OUT, 'pets', 'xuerongniao', 'index.html'), '?scene=pve');
+ok(d.includes('NO.018') && d.includes('NO.020'), '岚鸟链条编号 018→020');
+ok(d.includes('开朗') && d.includes('顺风') && d.includes('乘风'), '岚鸟 PVE 推荐开朗 + 顺风特性 + 乘风');
+ok(d.includes('图鉴暂无岚鸟线官方配置'), '岚鸟如实标注无官方配置');
+d = renderPage(path.join(OUT, 'pets', 'xuerongniao', 'index.html'), '?scene=pvp');
+ok(d.includes('闪击推队') && d.includes('快速移动'), '岚鸟 PVP 闪击推队（游侠网社区攻略）');
+d = renderPage(path.join(OUT, 'leaders', 'shuangyi', 'index.html'));
+ok(d.includes('霜翼领主首领血脉信物') && d.includes('叽叽喳喳台地'), '霜翼领主信物横幅与获取说明');
+ok(d.includes('破空') && d.includes('不改变培养结论'), '霜翼领主继承型首领：破空特性 + 沿用本体性格');
+ok(d.includes('href="../../pets/xuerongniao/'), '霜翼领主首领页挂本体线链接');
+
+/* 3m. 小灵菇线（NO.021，幽+草，属性分歧如实标注） */
+d = renderPage(path.join(OUT, 'pets', 'xiaolinggu', 'index.html'), '?scene=pve');
+ok(d.includes('NO.021') && d.includes('NO.023'), '小灵菇链条编号 021→023');
+ok(d.includes('害羞') && d.includes('毒蘑菇') && d.includes('酶浓度调整'), '小灵菇 PVE 推荐害羞 + 毒蘑菇特性 + 酶浓度调整');
+ok(d.includes('图鉴暂无幻影灵菇线官方配置'), '小灵菇如实标注无官方配置');
+ok(d.includes('幽系') && d.includes('草系') && d.includes('已按图鉴技能表替换'), '小灵菇双属性幽+草渲染 + 异说标注');
+d = renderPage(path.join(OUT, 'pets', 'xiaolinggu', 'index.html'), '?scene=pvp');
+ok(d.includes('锁能控蓝') && d.includes('坟场搏击') && d.includes('穿膛'), '小灵菇 PVP 锁能控蓝队（社区攻略）');
+ok(d.includes('性格推荐排行 · Top3') && d.includes('慎重'), '小灵菇排行卡存在 + 次选慎重映射');
+
+/* 3n. 石肤蜥线（NO.024，地，反伤肉盾） */
+d = renderPage(path.join(OUT, 'pets', 'shifuxi', 'index.html'), '?scene=pve');
+ok(d.includes('NO.024') && d.includes('NO.026'), '石肤蜥链条编号 024→026');
+ok(d.includes('平和') && d.includes('刺肤') && d.includes('硬化'), '石肤蜥 PVE 推荐平和 + 刺肤特性 + 硬化');
+ok(d.includes('图鉴暂无石冠王蜥线官方配置') && d.includes('已按图鉴技能表替换'), '石肤蜥如实标注无官方配置 + 技能名校正');
+d = renderPage(path.join(OUT, 'pets', 'shifuxi', 'index.html'), '?scene=pvp');
+ok(d.includes('刺肤反伤前排') && d.includes('岩土暴击') && d.includes('锤头鹳'), '石肤蜥 PVP 社区常见队');
+
+/* 3o. 布是石线（NO.027，地，含首领迷嶂布莱克） */
+d = renderPage(path.join(OUT, 'pets', 'bushishi', 'index.html'), '?scene=pve');
+ok(d.includes('NO.027') && d.includes('NO.029'), '布是石链条编号 027→029');
+ok(d.includes('固执') && d.includes('地脉') && d.includes('吨位压制'), '布是石 PVE 推荐固执 + 地脉特性 + 吨位压制');
+ok(d.includes('图鉴暂无布克棱岩线官方配置'), '布是石如实标注无官方配置');
+d = renderPage(path.join(OUT, 'pets', 'bushishi', 'index.html'), '?scene=pvp');
+ok(d.includes('沙暴吨位压制') && d.includes('地震') && d.includes('遁地'), '布是石 PVP 社区配置');
+d = renderPage(path.join(OUT, 'leaders', 'mizhangbulaike', 'index.html'));
+ok(d.includes('迷嶂布莱克') && d.includes('地脉馈赠') && d.includes('704'), '迷嶂布莱克首领特性与图鉴种族值');
+ok(d.includes('不改变培养结论') && d.includes('href="../../pets/bushishi/'), '迷嶂布莱克继承型首领 + 挂本体线链接');
+
+console.log(`PASS ${pass} / FAIL ${fail}`);
+process.exit(fail ? 1 : 0);

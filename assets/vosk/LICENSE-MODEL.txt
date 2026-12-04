@@ -1,0 +1,50 @@
+洛克小助手 · 离线语音模型与引擎来源
+=====================================
+
+【中文识别模型】
+名称：vosk-model-small-cn-0.22（中文普通话小模型，16 kHz 单声道）
+来源：https://alphacephei.com/vosk/models/vosk-model-small-cn-0.22.zip
+原始 zip 大小：43,898,754 字节
+本项目 model.tar.gz 大小：43,987,320 字节
+SHA256：9b27fc6f3c54c49befeb636fc08459cb33a7a7299e7d809dba37d73ad236a249
+
+打包方式：
+  1. 解压 zip，得到目录 vosk-model-small-cn-0.22/
+  2. 重命名为 model/
+  3. 打包为 gzip 压缩的 tar：tar -czf model.tar.gz model
+tar 内必须保留 model/ 顶层：Vosk Worker 解压时使用 stripFirstComponent=true，
+会把这一层剥掉，最终在模型目录里得到 am/ conf/ graph/ ivector/。
+
+tar 内主要文件：
+  model/README
+  model/am/final.mdl
+  model/conf/mfcc.conf
+  model/conf/model.conf
+  model/graph/Gr.fst
+  model/graph/HCLr.fst
+  model/graph/disambig_tid.int
+  model/graph/phones/word_boundary.int
+  model/ivector/final.dubm, final.ie, final.mat, global_cmvn.stats,
+                  online_cmvn.conf, splice.conf
+说明：该模型使用 HCLr.fst + Gr.fst 的重打分结构，不含 HCLG.fst / words.txt，
+      这是 vosk-model-small-cn-0.22 的正常形态。
+
+【浏览器识别引擎】
+名称：@lichess-org/vosk-browser 0.0.3
+来源：https://www.npmjs.com/package/@lichess-org/vosk-browser
+本目录文件：vosk.wasm.js（ES module）、vosk.worker.js（module Worker）、
+            vosk.wasm、vosk.wasm.d.ts、vosk.interfaces.d.ts
+voice-worklet.js 由本项目自行编写（麦克风采集）。
+
+【许可】
+Vosk 引擎与 alphacephei 官方模型均采用 Apache License 2.0：
+  https://www.apache.org/licenses/LICENSE-2.0
+模型与引擎随本项目本地分发，仅用于本机离线推理。
+
+【运行约束】
+- 音频只在本机 WebAssembly Worker 内处理，不出网、不上传、不保存录音文件。
+- 运行时不依赖任何网络服务、不需要 API 密钥、不调用大模型。
+- 首次模型下载仅发生在安装/部署阶段；下载完成后可完全断网使用。
+- 中文小模型官方字错率（CER）约 17–24%：安静近讲短句可用，
+  远场或嘈杂环境准确率下降。界面提供「自动发送」开关与中间结果回填，
+  识别不准时可关掉自动发送，手动修改后按「发送」。

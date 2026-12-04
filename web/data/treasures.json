@@ -1,0 +1,438 @@
+{
+  "version": "demo-0.1",
+  "disclaimer": "演示数据，非《洛克王国：世界》官方分布。『属性限定宝箱』机制与位置描述参考公开攻略，坐标、稀有度、奖励与刷新规则均为界面演示用示意值。",
+  "categories": [
+    "宝箱",
+    "采集点",
+    "宝物",
+    "隐藏"
+  ],
+  "rarities": [
+    "普通",
+    "稀有",
+    "史诗"
+  ],
+  "items": [
+    {
+      "id": "t01",
+      "name": "路边补给箱",
+      "category": "宝箱",
+      "areaId": "a01",
+      "x": 520,
+      "y": 250,
+      "rarity": "普通",
+      "respawn": "一次性",
+      "requiredElement": null,
+      "contents": [
+        "无花果 x2",
+        "初级咕噜球 x3"
+      ],
+      "collectible": true,
+      "hint": "石墩小径旁的旧木箱",
+      "tags": [
+        "宝箱",
+        "一次性",
+        "新手"
+      ]
+    },
+    {
+      "id": "t02",
+      "name": "星之果",
+      "category": "采集点",
+      "areaId": "a01",
+      "x": 830,
+      "y": 470,
+      "rarity": "稀有",
+      "respawn": "清晨",
+      "requiredElement": null,
+      "contents": [
+        "星之果 x1"
+      ],
+      "collectible": true,
+      "hint": "风车草坡清晨刷新",
+      "tags": [
+        "材料",
+        "时间限定"
+      ]
+    },
+    {
+      "id": "t03",
+      "name": "回廊储物箱",
+      "category": "宝箱",
+      "areaId": "a02",
+      "x": 180,
+      "y": 420,
+      "rarity": "普通",
+      "respawn": "一次性",
+      "requiredElement": null,
+      "contents": [
+        "洛克币 x80",
+        "经验果实 x1"
+      ],
+      "collectible": true,
+      "hint": "西侧回廊尽头",
+      "tags": [
+        "宝箱",
+        "一次性"
+      ]
+    },
+    {
+      "id": "t04",
+      "name": "广场光尘",
+      "category": "采集点",
+      "areaId": "a02",
+      "x": 500,
+      "y": 470,
+      "rarity": "普通",
+      "respawn": "每日",
+      "requiredElement": null,
+      "contents": [
+        "光尘 x1"
+      ],
+      "collectible": true,
+      "hint": "中央广场每天可拾取一次",
+      "tags": [
+        "材料",
+        "每日"
+      ]
+    },
+    {
+      "id": "t05",
+      "name": "学院宝箱",
+      "category": "宝箱",
+      "areaId": "a03",
+      "x": 470,
+      "y": 470,
+      "rarity": "普通",
+      "respawn": "每日",
+      "requiredElement": null,
+      "contents": [
+        "技能石碎片 x2"
+      ],
+      "collectible": true,
+      "hint": "学院长廊中段",
+      "tags": [
+        "宝箱",
+        "每日"
+      ]
+    },
+    {
+      "id": "t06",
+      "name": "魔力草",
+      "category": "采集点",
+      "areaId": "a03",
+      "x": 800,
+      "y": 500,
+      "rarity": "稀有",
+      "respawn": "夜间",
+      "requiredElement": null,
+      "contents": [
+        "魔力草 x1"
+      ],
+      "collectible": true,
+      "hint": "炼金庭院夜间发光点",
+      "tags": [
+        "材料",
+        "夜间"
+      ]
+    },
+    {
+      "id": "t07",
+      "name": "水系灵碎宝箱",
+      "category": "宝箱",
+      "areaId": "a04",
+      "x": 780,
+      "y": 470,
+      "rarity": "稀有",
+      "respawn": "一次性",
+      "requiredElement": "水",
+      "contents": [
+        "水系灵碎 x3",
+        "无花果 x1"
+      ],
+      "collectible": true,
+      "hint": "农庄东南废弃遗迹旁；带水属性精灵投掷开启",
+      "tags": [
+        "属性限定",
+        "一次性",
+        "水"
+      ]
+    },
+    {
+      "id": "t08",
+      "name": "无花果丛",
+      "category": "采集点",
+      "areaId": "a04",
+      "x": 350,
+      "y": 260,
+      "rarity": "普通",
+      "respawn": "每日",
+      "requiredElement": null,
+      "contents": [
+        "无花果 x2"
+      ],
+      "collectible": true,
+      "hint": "麦田田埂，恢复宠物体力",
+      "tags": [
+        "材料",
+        "每日"
+      ]
+    },
+    {
+      "id": "t09",
+      "name": "火系灵碎宝箱",
+      "category": "宝箱",
+      "areaId": "a05",
+      "x": 240,
+      "y": 500,
+      "rarity": "稀有",
+      "respawn": "一次性",
+      "requiredElement": "火",
+      "contents": [
+        "火系灵碎 x3",
+        "无花果 x1"
+      ],
+      "collectible": true,
+      "hint": "商店西街西南陡坡上；带火属性精灵投掷开启",
+      "tags": [
+        "属性限定",
+        "一次性",
+        "火"
+      ]
+    },
+    {
+      "id": "t10",
+      "name": "屋顶发光点",
+      "category": "隐藏",
+      "areaId": "a05",
+      "x": 820,
+      "y": 200,
+      "rarity": "稀有",
+      "respawn": "每日",
+      "requiredElement": null,
+      "contents": [
+        "经验果实 x1"
+      ],
+      "collectible": true,
+      "hint": "需要抬头看屋顶，别只盯着地面",
+      "tags": [
+        "隐藏",
+        "每日",
+        "高处"
+      ]
+    },
+    {
+      "id": "t11",
+      "name": "光系灵碎宝箱",
+      "category": "宝箱",
+      "areaId": "a06",
+      "x": 770,
+      "y": 190,
+      "rarity": "稀有",
+      "respawn": "一次性",
+      "requiredElement": "光",
+      "contents": [
+        "光系灵碎 x3",
+        "无花果 x1"
+      ],
+      "collectible": true,
+      "hint": "信仰者村落东北角木架高处；带光属性精灵投掷开启",
+      "tags": [
+        "属性限定",
+        "一次性",
+        "光",
+        "高处"
+      ]
+    },
+    {
+      "id": "t12",
+      "name": "化蝶素材",
+      "category": "采集点",
+      "areaId": "a06",
+      "x": 320,
+      "y": 520,
+      "rarity": "稀有",
+      "respawn": "每日",
+      "requiredElement": null,
+      "contents": [
+        "化蝶素材 x1"
+      ],
+      "collectible": true,
+      "hint": "图腾广场边缘，与化蝶进化相关",
+      "tags": [
+        "材料",
+        "每日",
+        "进化"
+      ]
+    },
+    {
+      "id": "t13",
+      "name": "水系灵碎宝箱",
+      "category": "宝箱",
+      "areaId": "a07",
+      "x": 770,
+      "y": 210,
+      "rarity": "稀有",
+      "respawn": "一次性",
+      "requiredElement": "水",
+      "contents": [
+        "水系灵碎 x3",
+        "无花果 x1"
+      ],
+      "collectible": true,
+      "hint": "魔法师之家东侧孤岛水边石阶；带水属性精灵投掷开启",
+      "tags": [
+        "属性限定",
+        "一次性",
+        "水"
+      ]
+    },
+    {
+      "id": "t14",
+      "name": "浅滩贝类",
+      "category": "采集点",
+      "areaId": "a07",
+      "x": 460,
+      "y": 470,
+      "rarity": "普通",
+      "respawn": "雨天",
+      "requiredElement": null,
+      "contents": [
+        "贝类 x2"
+      ],
+      "collectible": true,
+      "hint": "雨天浅滩才会出现",
+      "tags": [
+        "材料",
+        "天气限定"
+      ]
+    },
+    {
+      "id": "t15",
+      "name": "萌系灵碎宝箱",
+      "category": "宝箱",
+      "areaId": "a08",
+      "x": 240,
+      "y": 500,
+      "rarity": "史诗",
+      "respawn": "一次性",
+      "requiredElement": "萌",
+      "contents": [
+        "萌系灵碎 x3",
+        "无花果 x1"
+      ],
+      "collectible": true,
+      "hint": "梦兽之森西南山丘，入夜泛粉紫微光；带萌属性精灵投掷开启",
+      "tags": [
+        "属性限定",
+        "一次性",
+        "萌",
+        "夜间"
+      ]
+    },
+    {
+      "id": "t16",
+      "name": "夜光菇",
+      "category": "采集点",
+      "areaId": "a08",
+      "x": 300,
+      "y": 500,
+      "rarity": "稀有",
+      "respawn": "夜间",
+      "requiredElement": null,
+      "contents": [
+        "夜光菇 x1"
+      ],
+      "collectible": true,
+      "hint": "只在夜间刷新",
+      "tags": [
+        "材料",
+        "夜间"
+      ]
+    },
+    {
+      "id": "t17",
+      "name": "岩骨宝箱",
+      "category": "宝箱",
+      "areaId": "a09",
+      "x": 500,
+      "y": 490,
+      "rarity": "史诗",
+      "respawn": "一次性",
+      "requiredElement": null,
+      "contents": [
+        "适格之钥 x1",
+        "经验果实 x2"
+      ],
+      "collectible": true,
+      "hint": "雾谷深处，建议带感知型精灵",
+      "tags": [
+        "宝箱",
+        "一次性",
+        "感知"
+      ]
+    },
+    {
+      "id": "t18",
+      "name": "骨纹碎片",
+      "category": "宝物",
+      "areaId": "a09",
+      "x": 800,
+      "y": 500,
+      "rarity": "稀有",
+      "respawn": "每日",
+      "requiredElement": null,
+      "contents": [
+        "骨纹碎片 x1"
+      ],
+      "collectible": true,
+      "hint": "岩骨坡散落的碎片",
+      "tags": [
+        "宝物",
+        "每日"
+      ]
+    },
+    {
+      "id": "t19",
+      "name": "皇城秘藏",
+      "category": "宝物",
+      "areaId": "a10",
+      "x": 600,
+      "y": 260,
+      "rarity": "史诗",
+      "respawn": "一次性",
+      "requiredElement": null,
+      "contents": [
+        "高级技能石 x1",
+        "洛克币 x500"
+      ],
+      "collectible": true,
+      "hint": "需完成世界 BOSS 挑战",
+      "tags": [
+        "宝物",
+        "一次性",
+        "终局"
+      ]
+    },
+    {
+      "id": "t20",
+      "name": "云晶",
+      "category": "采集点",
+      "areaId": "a10",
+      "x": 340,
+      "y": 570,
+      "rarity": "史诗",
+      "respawn": "极光天气",
+      "requiredElement": null,
+      "contents": [
+        "云晶 x1"
+      ],
+      "collectible": true,
+      "hint": "仅极光天气出现在西侧云台",
+      "tags": [
+        "材料",
+        "天气限定"
+      ]
+    }
+  ]
+}

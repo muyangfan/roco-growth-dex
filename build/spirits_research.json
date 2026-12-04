@@ -1,0 +1,4328 @@
+{
+  "source": [
+    "https://m.7724.com/YouXiZiXun/news/244156.html",
+    "https://www.9game.cn/lkwgsy/11112033.html",
+    "http://mp.weixin.qq.com/s?__biz=Mzk4ODUzMzY2Nw==&mid=2247485417&idx=1&sn=3919566df28f0de9b65636856006713c",
+    "http://mp.weixin.qq.com/s?__biz=MzcwMzI3NDkyNQ==&mid=2247483722&idx=1&sn=ea6ad95945b49fbf87316d674fcab2c4",
+    "http://mp.weixin.qq.com/s?__biz=MzY5OTMxNzAxOA==&mid=2247484143&idx=1&sn=8748998c5763423a498abe4ea30d1525",
+    "http://mp.weixin.qq.com/s?__biz=MzcwNDMzMTg0MA==&mid=2247484122&idx=1&sn=2f19dd476f2ec20b6bb4bdf58e24198a",
+    "https://wiki.biligame.com/rocom/",
+    "https://wiki.biligame.com/nrc/",
+    "https://rocokingdomworld.org/zh/pokedex",
+    "https://www.omniwiki.cn/games/roco-world/dex/creatures/",
+    "https://biemoyu.com/luokewangguo/jinglingtujian/",
+    "https://www.wywyx.com/wiki/",
+    "https://baike.baidu.com/",
+    "https://new.qq.com/rain/a/20260313A08ICO00",
+    "https://pd.qq.com/qqweb/qunpro/share?_wv=3&_wwv=128&appChannel=share&businessType=2&contentID=kswj3h",
+    "https://www.taptap.cn/app/188212/strategy/entity-collection/368333",
+    "https://m.jiaoyimao.com/news/307278.html",
+    "https://www.dayangu.com/yxgl/153101.html"
+  ],
+  "count": 331,
+  "spirits": [
+    {
+      "name": "迪莫",
+      "element": "光",
+      "subElement": null,
+      "baseStats": {
+        "hp": 120,
+        "atk": 80,
+        "def": 105,
+        "spa": 80,
+        "spd": 105,
+        "spe": 92
+      }
+    },
+    {
+      "name": "喵喵",
+      "element": "草",
+      "subElement": null,
+      "baseStats": {
+        "hp": 63,
+        "atk": 57,
+        "def": 56,
+        "spa": 57,
+        "spd": 59,
+        "spe": 33
+      }
+    },
+    {
+      "name": "喵呜",
+      "element": "草",
+      "subElement": null,
+      "baseStats": {
+        "hp": 85,
+        "atk": 77,
+        "def": 75,
+        "spa": 77,
+        "spd": 79,
+        "spe": 44
+      }
+    },
+    {
+      "name": "魔力猫",
+      "element": "草",
+      "subElement": null,
+      "baseStats": {
+        "hp": 108,
+        "atk": 109,
+        "def": 81,
+        "spa": 109,
+        "spd": 151,
+        "spe": 55
+      }
+    },
+    {
+      "name": "火花",
+      "element": "火",
+      "subElement": null,
+      "baseStats": {
+        "hp": 70,
+        "atk": 84,
+        "def": 56,
+        "spa": 37,
+        "spd": 43,
+        "spe": 78
+      }
+    },
+    {
+      "name": "焰火",
+      "element": "火",
+      "subElement": null,
+      "baseStats": {
+        "hp": 93,
+        "atk": 111,
+        "def": 75,
+        "spa": 49,
+        "spd": 58,
+        "spe": 104
+      }
+    },
+    {
+      "name": "火神",
+      "element": "火",
+      "subElement": null,
+      "baseStats": {
+        "hp": 117,
+        "atk": 139,
+        "def": 94,
+        "spa": 61,
+        "spd": 72,
+        "spe": 130
+      }
+    },
+    {
+      "name": "水蓝蓝",
+      "element": "水",
+      "subElement": null,
+      "baseStats": {
+        "hp": 75,
+        "atk": 35,
+        "def": 56,
+        "spa": 76,
+        "spd": 79,
+        "spe": 51
+      }
+    },
+    {
+      "name": "波波拉",
+      "element": "水",
+      "subElement": null,
+      "baseStats": {
+        "hp": 100,
+        "atk": 46,
+        "def": 75,
+        "spa": 102,
+        "spd": 106,
+        "spe": 68
+      }
+    },
+    {
+      "name": "水灵",
+      "element": "水",
+      "subElement": null,
+      "baseStats": {
+        "hp": 125,
+        "atk": 58,
+        "def": 94,
+        "spa": 127,
+        "spd": 132,
+        "spe": 85
+      }
+    },
+    {
+      "name": "鸭吉吉",
+      "element": "普通",
+      "subElement": null,
+      "baseStats": {
+        "hp": 136,
+        "atk": 95,
+        "def": 55,
+        "spa": 35,
+        "spd": 45,
+        "spe": 105
+      }
+    },
+    {
+      "name": "板板壳",
+      "element": "水",
+      "subElement": null,
+      "baseStats": {
+        "hp": 67,
+        "atk": 28,
+        "def": 64,
+        "spa": 72,
+        "spd": 81,
+        "spe": 45
+      }
+    },
+    {
+      "name": "咔咔壳",
+      "element": "水",
+      "subElement": null,
+      "baseStats": {
+        "hp": 90,
+        "atk": 37,
+        "def": 85,
+        "spa": 96,
+        "spd": 107,
+        "spe": 60
+      }
+    },
+    {
+      "name": "水泡壳",
+      "element": "水",
+      "subElement": null,
+      "baseStats": {
+        "hp": 112,
+        "atk": 46,
+        "def": 107,
+        "spa": 120,
+        "spd": 134,
+        "spe": 75
+      }
+    },
+    {
+      "name": "锥尾羊",
+      "element": "恶",
+      "subElement": null,
+      "baseStats": {
+        "hp": 67,
+        "atk": 66,
+        "def": 72,
+        "spa": 29,
+        "spd": 49,
+        "spe": 66
+      }
+    },
+    {
+      "name": "铃兰羊",
+      "element": "恶",
+      "subElement": null,
+      "baseStats": {
+        "hp": 89,
+        "atk": 89,
+        "def": 96,
+        "spa": 39,
+        "spd": 65,
+        "spe": 88
+      }
+    },
+    {
+      "name": "花影羚羊",
+      "element": "恶",
+      "subElement": null,
+      "baseStats": {
+        "hp": 112,
+        "atk": 111,
+        "def": 120,
+        "spa": 48,
+        "spd": 81,
+        "spe": 110
+      }
+    },
+    {
+      "name": "雪绒鸟",
+      "element": "翼",
+      "subElement": null,
+      "baseStats": {
+        "hp": 54,
+        "atk": 77,
+        "def": 65,
+        "spa": 33,
+        "spd": 44,
+        "spe": 69
+      }
+    },
+    {
+      "name": "冬羽雀",
+      "element": "翼",
+      "subElement": null,
+      "baseStats": {
+        "hp": 72,
+        "atk": 103,
+        "def": 86,
+        "spa": 44,
+        "spd": 59,
+        "spe": 92
+      }
+    },
+    {
+      "name": "岚鸟",
+      "element": "翼",
+      "subElement": null,
+      "baseStats": {
+        "hp": 90,
+        "atk": 128,
+        "def": 108,
+        "spa": 55,
+        "spd": 74,
+        "spe": 115
+      }
+    },
+    {
+      "name": "小灵菇",
+      "element": "恶",
+      "subElement": null,
+      "baseStats": {
+        "hp": 67,
+        "atk": 59,
+        "def": 62,
+        "spa": 59,
+        "spd": 82,
+        "spe": 45
+      }
+    },
+    {
+      "name": "幻灵菇",
+      "element": "恶",
+      "subElement": "草",
+      "baseStats": {
+        "hp": 89,
+        "atk": 79,
+        "def": 83,
+        "spa": 79,
+        "spd": 109,
+        "spe": 60
+      }
+    },
+    {
+      "name": "幻影灵菇",
+      "element": "恶",
+      "subElement": "草",
+      "baseStats": {
+        "hp": 111,
+        "atk": 98,
+        "def": 103,
+        "spa": 98,
+        "spd": 136,
+        "spe": 75
+      }
+    },
+    {
+      "name": "石肤蜥",
+      "element": "地",
+      "subElement": null,
+      "baseStats": {
+        "hp": 69,
+        "atk": 54,
+        "def": 65,
+        "spa": 53,
+        "spd": 45,
+        "spe": 57
+      }
+    },
+    {
+      "name": "石刺蜥",
+      "element": "地",
+      "subElement": null,
+      "baseStats": {
+        "hp": 92,
+        "atk": 72,
+        "def": 87,
+        "spa": 71,
+        "spd": 60,
+        "spe": 76
+      }
+    },
+    {
+      "name": "石冠王蜥",
+      "element": "地",
+      "subElement": null,
+      "baseStats": {
+        "hp": 115,
+        "atk": 89,
+        "def": 109,
+        "spa": 89,
+        "spd": 75,
+        "spe": 95
+      }
+    },
+    {
+      "name": "布是石",
+      "element": "地",
+      "subElement": null,
+      "baseStats": {
+        "hp": 72,
+        "atk": 81,
+        "def": 95,
+        "spa": 29,
+        "spd": 90,
+        "spe": 42
+      }
+    },
+    {
+      "name": "布是岩",
+      "element": "地",
+      "subElement": null,
+      "baseStats": {
+        "hp": 96,
+        "atk": 109,
+        "def": 127,
+        "spa": 39,
+        "spd": 120,
+        "spe": 56
+      }
+    },
+    {
+      "name": "布克棱岩",
+      "element": "地",
+      "subElement": null,
+      "baseStats": {
+        "hp": 120,
+        "atk": 135,
+        "def": 159,
+        "spa": 49,
+        "spd": 150,
+        "spe": 70
+      }
+    },
+    {
+      "name": "恶魔叮",
+      "element": "恶",
+      "subElement": null,
+      "baseStats": {
+        "hp": 86,
+        "atk": 112,
+        "def": 58,
+        "spa": 44,
+        "spd": 43,
+        "spe": 84
+      }
+    },
+    {
+      "name": "叮叮恶魔",
+      "element": "恶",
+      "subElement": null,
+      "baseStats": {
+        "hp": 108,
+        "atk": 140,
+        "def": 73,
+        "spa": 55,
+        "spd": 54,
+        "spe": 105
+      }
+    },
+    {
+      "name": "毛毛",
+      "element": "虫",
+      "subElement": null,
+      "baseStats": {
+        "hp": 32,
+        "atk": 28,
+        "def": 40,
+        "spa": 28,
+        "spd": 40,
+        "spe": 60
+      }
+    },
+    {
+      "name": "爬爬",
+      "element": "虫",
+      "subElement": null,
+      "baseStats": {
+        "hp": 42,
+        "atk": 37,
+        "def": 53,
+        "spa": 37,
+        "spd": 53,
+        "spe": 80
+      }
+    },
+    {
+      "name": "化蝶",
+      "element": "虫",
+      "subElement": "萌",
+      "baseStats": {
+        "hp": 53,
+        "atk": 46,
+        "def": 66,
+        "spa": 46,
+        "spd": 66,
+        "spe": 100
+      }
+    },
+    {
+      "name": "幽影树",
+      "element": "恶",
+      "subElement": "草",
+      "baseStats": {
+        "hp": 111,
+        "atk": 96,
+        "def": 65,
+        "spa": 96,
+        "spd": 123,
+        "spe": 80
+      }
+    },
+    {
+      "name": "小鼠獭",
+      "element": "普通",
+      "subElement": "水",
+      "baseStats": {
+        "hp": 73,
+        "atk": 57,
+        "def": 60,
+        "spa": 57,
+        "spd": 60,
+        "spe": 48
+      }
+    },
+    {
+      "name": "燕尾獭",
+      "element": "普通",
+      "subElement": "水",
+      "baseStats": {
+        "hp": 97,
+        "atk": 77,
+        "def": 81,
+        "spa": 77,
+        "spd": 81,
+        "spe": 64
+      }
+    },
+    {
+      "name": "卷胡巨獭",
+      "element": "普通",
+      "subElement": "水",
+      "baseStats": {
+        "hp": 121,
+        "atk": 96,
+        "def": 101,
+        "spa": 96,
+        "spd": 101,
+        "spe": 80
+      }
+    },
+    {
+      "name": "矿晶虫",
+      "element": "光",
+      "subElement": "地",
+      "baseStats": {
+        "hp": 79,
+        "atk": 77,
+        "def": 102,
+        "spa": 81,
+        "spd": 75,
+        "spe": 52
+      }
+    },
+    {
+      "name": "晶石蜗",
+      "element": "光",
+      "subElement": "地",
+      "baseStats": {
+        "hp": 99,
+        "atk": 96,
+        "def": 128,
+        "spa": 101,
+        "spd": 94,
+        "spe": 65
+      }
+    },
+    {
+      "name": "奇丽草",
+      "element": "草",
+      "subElement": null,
+      "baseStats": {
+        "hp": 67,
+        "atk": 69,
+        "def": 73,
+        "spa": 69,
+        "spd": 57,
+        "spe": 48
+      }
+    },
+    {
+      "name": "奇丽叶",
+      "element": "草",
+      "subElement": null,
+      "baseStats": {
+        "hp": 90,
+        "atk": 92,
+        "def": 97,
+        "spa": 92,
+        "spd": 76,
+        "spe": 64
+      }
+    },
+    {
+      "name": "奇丽花",
+      "element": "草",
+      "subElement": null,
+      "baseStats": {
+        "hp": 112,
+        "atk": 115,
+        "def": 121,
+        "spa": 115,
+        "spd": 95,
+        "spe": 80
+      }
+    },
+    {
+      "name": "丢丢",
+      "element": "草",
+      "subElement": null,
+      "baseStats": {
+        "hp": 44,
+        "atk": 45,
+        "def": 49,
+        "spa": 12,
+        "spd": 40,
+        "spe": 78
+      }
+    },
+    {
+      "name": "卡卡虫",
+      "element": "草",
+      "subElement": null,
+      "baseStats": {
+        "hp": 59,
+        "atk": 60,
+        "def": 65,
+        "spa": 16,
+        "spd": 53,
+        "spe": 104
+      }
+    },
+    {
+      "name": "卡瓦重",
+      "element": "草",
+      "subElement": null,
+      "baseStats": {
+        "hp": 74,
+        "atk": 75,
+        "def": 81,
+        "spa": 20,
+        "spd": 67,
+        "spe": 130
+      }
+    },
+    {
+      "name": "护主犬",
+      "element": "火",
+      "subElement": null,
+      "baseStats": {
+        "hp": 68,
+        "atk": 103,
+        "def": 81,
+        "spa": 37,
+        "spd": 66,
+        "spe": 96
+      }
+    },
+    {
+      "name": "音速犬",
+      "element": "火",
+      "subElement": null,
+      "baseStats": {
+        "hp": 85,
+        "atk": 128,
+        "def": 101,
+        "spa": 46,
+        "spd": 82,
+        "spe": 120
+      }
+    },
+    {
+      "name": "绿耳松鼠",
+      "element": "普通",
+      "subElement": null,
+      "baseStats": {
+        "hp": 69,
+        "atk": 50,
+        "def": 67,
+        "spa": 47,
+        "spd": 52,
+        "spe": 48
+      }
+    },
+    {
+      "name": "抱枕松鼠",
+      "element": "普通",
+      "subElement": null,
+      "baseStats": {
+        "hp": 92,
+        "atk": 67,
+        "def": 89,
+        "spa": 63,
+        "spd": 70,
+        "spe": 64
+      }
+    },
+    {
+      "name": "蹦床松鼠",
+      "element": "普通",
+      "subElement": null,
+      "baseStats": {
+        "hp": 114,
+        "atk": 84,
+        "def": 111,
+        "spa": 79,
+        "spd": 87,
+        "spe": 80
+      }
+    },
+    {
+      "name": "嘟嘟煲",
+      "element": "恶",
+      "subElement": null,
+      "baseStats": {
+        "hp": 110,
+        "atk": 29,
+        "def": 71,
+        "spa": 82,
+        "spd": 83,
+        "spe": 84
+      }
+    },
+    {
+      "name": "嘟嘟锅",
+      "element": "恶",
+      "subElement": null,
+      "baseStats": {
+        "hp": 137,
+        "atk": 36,
+        "def": 89,
+        "spa": 102,
+        "spd": 104,
+        "spe": 105
+      }
+    },
+    {
+      "name": "小灵面",
+      "element": "恶",
+      "subElement": null,
+      "baseStats": {
+        "hp": 55,
+        "atk": 30,
+        "def": 59,
+        "spa": 72,
+        "spd": 81,
+        "spe": 69
+      }
+    },
+    {
+      "name": "暗影灵面",
+      "element": "恶",
+      "subElement": null,
+      "baseStats": {
+        "hp": 74,
+        "atk": 40,
+        "def": 78,
+        "spa": 96,
+        "spd": 108,
+        "spe": 92
+      }
+    },
+    {
+      "name": "幽冥眼",
+      "element": "恶",
+      "subElement": null,
+      "baseStats": {
+        "hp": 92,
+        "atk": 50,
+        "def": 98,
+        "spa": 120,
+        "spd": 135,
+        "spe": 115
+      }
+    },
+    {
+      "name": "梦游",
+      "element": "恶",
+      "subElement": null,
+      "baseStats": {
+        "hp": 90,
+        "atk": 40,
+        "def": 60,
+        "spa": 106,
+        "spd": 74,
+        "spe": 92
+      }
+    },
+    {
+      "name": "梦悠悠",
+      "element": "恶",
+      "subElement": null,
+      "baseStats": {
+        "hp": 113,
+        "atk": 50,
+        "def": 75,
+        "spa": 133,
+        "spd": 93,
+        "spe": 115
+      }
+    },
+    {
+      "name": "兽花蕾",
+      "element": "冰",
+      "subElement": "草",
+      "baseStats": {
+        "hp": 70,
+        "atk": 79,
+        "def": 70,
+        "spa": 82,
+        "spd": 97,
+        "spe": 115
+      }
+    },
+    {
+      "name": "伏地兽",
+      "element": "普通",
+      "subElement": null,
+      "baseStats": {
+        "hp": 95,
+        "atk": 56,
+        "def": 70,
+        "spa": 25,
+        "spd": 41,
+        "spe": 51
+      }
+    },
+    {
+      "name": "贪食鼹",
+      "element": "普通",
+      "subElement": null,
+      "baseStats": {
+        "hp": 126,
+        "atk": 74,
+        "def": 94,
+        "spa": 33,
+        "spd": 54,
+        "spe": 68
+      }
+    },
+    {
+      "name": "巨噬针鼹",
+      "element": "普通",
+      "subElement": null,
+      "baseStats": {
+        "hp": 158,
+        "atk": 93,
+        "def": 117,
+        "spa": 41,
+        "spd": 68,
+        "spe": 85
+      }
+    },
+    {
+      "name": "蹦蹦种子",
+      "element": "草",
+      "subElement": "恶",
+      "baseStats": {
+        "hp": 60,
+        "atk": 64,
+        "def": 44,
+        "spa": 66,
+        "spd": 63,
+        "spe": 51
+      }
+    },
+    {
+      "name": "蹦蹦草",
+      "element": "草",
+      "subElement": null,
+      "baseStats": {
+        "hp": 80,
+        "atk": 85,
+        "def": 59,
+        "spa": 88,
+        "spd": 84,
+        "spe": 68
+      }
+    },
+    {
+      "name": "蹦蹦花",
+      "element": "草",
+      "subElement": "恶",
+      "baseStats": {
+        "hp": 100,
+        "atk": 107,
+        "def": 73,
+        "spa": 110,
+        "spd": 105,
+        "spe": 85
+      }
+    },
+    {
+      "name": "电咩咩",
+      "element": "电",
+      "subElement": null,
+      "baseStats": {
+        "hp": 47,
+        "atk": 49,
+        "def": 55,
+        "spa": 49,
+        "spd": 57,
+        "spe": 75
+      }
+    },
+    {
+      "name": "粉咩咩",
+      "element": "电",
+      "subElement": null,
+      "baseStats": {
+        "hp": 62,
+        "atk": 66,
+        "def": 73,
+        "spa": 66,
+        "spd": 76,
+        "spe": 100
+      }
+    },
+    {
+      "name": "电球咩咩",
+      "element": "电",
+      "subElement": null,
+      "baseStats": {
+        "hp": 78,
+        "atk": 82,
+        "def": 91,
+        "spa": 82,
+        "spd": 95,
+        "spe": 125
+      }
+    },
+    {
+      "name": "蒲公英",
+      "element": "草",
+      "subElement": "萌",
+      "baseStats": {
+        "hp": 89,
+        "atk": 99,
+        "def": 103,
+        "spa": 94,
+        "spd": 78,
+        "spe": 52
+      }
+    },
+    {
+      "name": "蒲公英娃娃",
+      "element": "草",
+      "subElement": "萌",
+      "baseStats": {
+        "hp": 111,
+        "atk": 123,
+        "def": 129,
+        "spa": 117,
+        "spd": 97,
+        "spe": 65
+      }
+    },
+    {
+      "name": "伊贝儿",
+      "element": "草",
+      "subElement": null,
+      "baseStats": {
+        "hp": 85,
+        "atk": 73,
+        "def": 76,
+        "spa": 71,
+        "spd": 76,
+        "spe": 72
+      }
+    },
+    {
+      "name": "伊贝粉粉",
+      "element": "草",
+      "subElement": null,
+      "baseStats": {
+        "hp": 106,
+        "atk": 91,
+        "def": 95,
+        "spa": 89,
+        "spd": 95,
+        "spe": 90
+      }
+    },
+    {
+      "name": "白发懒人",
+      "element": "普通",
+      "subElement": null,
+      "baseStats": {
+        "hp": 86,
+        "atk": 94,
+        "def": 81,
+        "spa": 38,
+        "spd": 66,
+        "spe": 45
+      }
+    },
+    {
+      "name": "动力猿",
+      "element": "普通",
+      "subElement": null,
+      "baseStats": {
+        "hp": 115,
+        "atk": 125,
+        "def": 108,
+        "spa": 51,
+        "spd": 88,
+        "spe": 60
+      }
+    },
+    {
+      "name": "瞌睡王",
+      "element": "普通",
+      "subElement": null,
+      "baseStats": {
+        "hp": 144,
+        "atk": 157,
+        "def": 135,
+        "spa": 64,
+        "spd": 110,
+        "spe": 75
+      }
+    },
+    {
+      "name": "海盔虫",
+      "element": "水",
+      "subElement": "恶",
+      "baseStats": {
+        "hp": 71,
+        "atk": 25,
+        "def": 46,
+        "spa": 59,
+        "spd": 66,
+        "spe": 60
+      }
+    },
+    {
+      "name": "刺盔虫",
+      "element": "水",
+      "subElement": "恶",
+      "baseStats": {
+        "hp": 94,
+        "atk": 33,
+        "def": 61,
+        "spa": 79,
+        "spd": 88,
+        "spe": 80
+      }
+    },
+    {
+      "name": "千棘盔",
+      "element": "水",
+      "subElement": "恶",
+      "baseStats": {
+        "hp": 118,
+        "atk": 41,
+        "def": 76,
+        "spa": 99,
+        "spd": 111,
+        "spe": 100
+      }
+    },
+    {
+      "name": "菊花梨",
+      "element": "萌",
+      "subElement": null,
+      "baseStats": {
+        "hp": 106,
+        "atk": 49,
+        "def": 77,
+        "spa": 116,
+        "spd": 115,
+        "spe": 60
+      }
+    },
+    {
+      "name": "小星光",
+      "element": "电",
+      "subElement": null,
+      "baseStats": {
+        "hp": 60,
+        "atk": 81,
+        "def": 72,
+        "spa": 85,
+        "spd": 88,
+        "spe": 108
+      }
+    },
+    {
+      "name": "星光狮",
+      "element": "电",
+      "subElement": null,
+      "baseStats": {
+        "hp": 75,
+        "atk": 101,
+        "def": 90,
+        "spa": 106,
+        "spd": 110,
+        "spe": 135
+      }
+    },
+    {
+      "name": "一窝蜂",
+      "element": "虫",
+      "subElement": "翼",
+      "baseStats": {
+        "hp": 87,
+        "atk": 32,
+        "def": 27,
+        "spa": 29,
+        "spd": 27,
+        "spe": 26
+      }
+    },
+    {
+      "name": "黄蜂后",
+      "element": "虫",
+      "subElement": "翼",
+      "baseStats": {
+        "hp": 116,
+        "atk": 43,
+        "def": 36,
+        "spa": 39,
+        "spd": 36,
+        "spe": 35
+      }
+    },
+    {
+      "name": "花魁蜂后",
+      "element": "虫",
+      "subElement": "翼",
+      "baseStats": {
+        "hp": 145,
+        "atk": 54,
+        "def": 45,
+        "spa": 49,
+        "spd": 45,
+        "spe": 44
+      }
+    },
+    {
+      "name": "小夜",
+      "element": "恶",
+      "subElement": null,
+      "baseStats": {
+        "hp": 60,
+        "atk": 69,
+        "def": 62,
+        "spa": 63,
+        "spd": 51,
+        "spe": 69
+      }
+    },
+    {
+      "name": "紫夜",
+      "element": "恶",
+      "subElement": null,
+      "baseStats": {
+        "hp": 80,
+        "atk": 92,
+        "def": 83,
+        "spa": 84,
+        "spd": 68,
+        "spe": 92
+      }
+    },
+    {
+      "name": "朔夜伊芙",
+      "element": "恶",
+      "subElement": null,
+      "baseStats": {
+        "hp": 100,
+        "atk": 115,
+        "def": 104,
+        "spa": 105,
+        "spd": 85,
+        "spe": 115
+      }
+    },
+    {
+      "name": "乖乖鹄",
+      "element": "翼",
+      "subElement": "水",
+      "baseStats": {
+        "hp": 75,
+        "atk": 57,
+        "def": 83,
+        "spa": 52,
+        "spd": 58,
+        "spe": 69
+      }
+    },
+    {
+      "name": "蓝珠天鹅",
+      "element": "翼",
+      "subElement": "水",
+      "baseStats": {
+        "hp": 100,
+        "atk": 76,
+        "def": 110,
+        "spa": 69,
+        "spd": 78,
+        "spe": 92
+      }
+    },
+    {
+      "name": "翠顶夫人",
+      "element": "翼",
+      "subElement": "水",
+      "baseStats": {
+        "hp": 125,
+        "atk": 95,
+        "def": 138,
+        "spa": 86,
+        "spd": 97,
+        "spe": 115
+      }
+    },
+    {
+      "name": "黑羽夫人",
+      "element": "翼",
+      "subElement": "恶",
+      "baseStats": {
+        "hp": 132,
+        "atk": 93,
+        "def": 130,
+        "spa": 87,
+        "spd": 90,
+        "spe": 120
+      }
+    },
+    {
+      "name": "锤头鹳",
+      "element": "翼",
+      "subElement": "水",
+      "baseStats": {
+        "hp": 111,
+        "atk": 67,
+        "def": 91,
+        "spa": 65,
+        "spd": 72,
+        "spe": 105
+      }
+    },
+    {
+      "name": "绿草精灵",
+      "element": "草",
+      "subElement": "萌",
+      "baseStats": {
+        "hp": 79,
+        "atk": 35,
+        "def": 87,
+        "spa": 89,
+        "spd": 111,
+        "spe": 72
+      }
+    },
+    {
+      "name": "魔草巫灵",
+      "element": "草",
+      "subElement": "萌",
+      "baseStats": {
+        "hp": 99,
+        "atk": 43,
+        "def": 109,
+        "spa": 112,
+        "spd": 139,
+        "spe": 90
+      }
+    },
+    {
+      "name": "记忆石",
+      "element": "地",
+      "subElement": null,
+      "baseStats": {
+        "hp": 112,
+        "atk": 108,
+        "def": 141,
+        "spa": 97,
+        "spd": 79,
+        "spe": 70
+      }
+    },
+    {
+      "name": "咔咔羽毛",
+      "element": "翼",
+      "subElement": "普通",
+      "baseStats": {
+        "hp": 58,
+        "atk": 68,
+        "def": 61,
+        "spa": 66,
+        "spd": 53,
+        "spe": 72
+      }
+    },
+    {
+      "name": "咔咔雀",
+      "element": "翼",
+      "subElement": "普通",
+      "baseStats": {
+        "hp": 79,
+        "atk": 91,
+        "def": 81,
+        "spa": 88,
+        "spd": 71,
+        "spe": 96
+      }
+    },
+    {
+      "name": "咔咔鸟",
+      "element": "翼",
+      "subElement": "普通",
+      "baseStats": {
+        "hp": 97,
+        "atk": 114,
+        "def": 101,
+        "spa": 110,
+        "spd": 89,
+        "spe": 120
+      }
+    },
+    {
+      "name": "小草虫",
+      "element": "虫",
+      "subElement": "草",
+      "baseStats": {
+        "hp": 73,
+        "atk": 40,
+        "def": 50,
+        "spa": 43,
+        "spd": 57,
+        "spe": 60
+      }
+    },
+    {
+      "name": "草衣虫",
+      "element": "虫",
+      "subElement": "草",
+      "baseStats": {
+        "hp": 97,
+        "atk": 53,
+        "def": 67,
+        "spa": 57,
+        "spd": 75,
+        "spe": 80
+      }
+    },
+    {
+      "name": "花衣蝶",
+      "element": "虫",
+      "subElement": "草",
+      "baseStats": {
+        "hp": 122,
+        "atk": 67,
+        "def": 84,
+        "spa": 72,
+        "spd": 94,
+        "spe": 100
+      }
+    },
+    {
+      "name": "绿翼鸟",
+      "element": "萌",
+      "subElement": "翼",
+      "baseStats": {
+        "hp": 52,
+        "atk": 68,
+        "def": 56,
+        "spa": 20,
+        "spd": 53,
+        "spe": 81
+      }
+    },
+    {
+      "name": "魔翼鸟",
+      "element": "萌",
+      "subElement": "翼",
+      "baseStats": {
+        "hp": 70,
+        "atk": 91,
+        "def": 75,
+        "spa": 27,
+        "spd": 70,
+        "spe": 108
+      }
+    },
+    {
+      "name": "魔眷鸟",
+      "element": "萌",
+      "subElement": "翼",
+      "baseStats": {
+        "hp": 87,
+        "atk": 113,
+        "def": 94,
+        "spa": 34,
+        "spd": 88,
+        "spe": 135
+      }
+    },
+    {
+      "name": "阿米亚特",
+      "element": "地",
+      "subElement": null,
+      "baseStats": {
+        "hp": 64,
+        "atk": 95,
+        "def": 67,
+        "spa": 47,
+        "spd": 42,
+        "spe": 45
+      }
+    },
+    {
+      "name": "影狸",
+      "element": "恶",
+      "subElement": null,
+      "baseStats": {
+        "hp": 97,
+        "atk": 109,
+        "def": 105,
+        "spa": 105,
+        "spd": 70,
+        "spe": 130
+      }
+    },
+    {
+      "name": "恶魔狼",
+      "element": "恶",
+      "subElement": null,
+      "baseStats": {
+        "hp": 115,
+        "atk": 114,
+        "def": 91,
+        "spa": 45,
+        "spd": 63,
+        "spe": 120
+      }
+    },
+    {
+      "name": "电企鹅",
+      "element": "冰",
+      "subElement": "电",
+      "baseStats": {
+        "hp": 94,
+        "atk": 56,
+        "def": 73,
+        "spa": 126,
+        "spd": 109,
+        "spe": 125
+      }
+    },
+    {
+      "name": "雪巨人",
+      "element": "冰",
+      "subElement": null,
+      "baseStats": {
+        "hp": 168,
+        "atk": 197,
+        "def": 143,
+        "spa": 85,
+        "spd": 107,
+        "spe": 60
+      }
+    },
+    {
+      "name": "獠牙猪",
+      "element": "冰",
+      "subElement": null,
+      "baseStats": {
+        "hp": 137,
+        "atk": 135,
+        "def": 120,
+        "spa": 44,
+        "spd": 111,
+        "spe": 85
+      }
+    },
+    {
+      "name": "雪灵",
+      "element": "冰",
+      "subElement": null,
+      "baseStats": {
+        "hp": 91,
+        "atk": 118,
+        "def": 104,
+        "spa": 118,
+        "spd": 104,
+        "spe": 115
+      }
+    },
+    {
+      "name": "雪影娃娃",
+      "element": "冰",
+      "subElement": "萌",
+      "baseStats": {
+        "hp": 130,
+        "atk": 103,
+        "def": 66,
+        "spa": 98,
+        "spd": 130,
+        "spe": 90
+      }
+    },
+    {
+      "name": "炽心勇狮",
+      "element": "火",
+      "subElement": "光",
+      "baseStats": {
+        "hp": 137,
+        "atk": 51,
+        "def": 88,
+        "spa": 111,
+        "spd": 130,
+        "spe": 80
+      }
+    },
+    {
+      "name": "游蛇魔使",
+      "element": "水",
+      "subElement": "光",
+      "baseStats": {
+        "hp": 105,
+        "atk": 110,
+        "def": 103,
+        "spa": 104,
+        "spd": 103,
+        "spe": 105
+      }
+    },
+    {
+      "name": "公平鸽",
+      "element": "普通",
+      "subElement": null,
+      "baseStats": {
+        "hp": 113,
+        "atk": 93,
+        "def": 125,
+        "spa": 93,
+        "spd": 125,
+        "spe": 100
+      }
+    },
+    {
+      "name": "怒目怂猫",
+      "element": "萌",
+      "subElement": null,
+      "baseStats": {
+        "hp": 92,
+        "atk": 132,
+        "def": 111,
+        "spa": 126,
+        "spd": 95,
+        "spe": 95
+      }
+    },
+    {
+      "name": "皇家狮鹫",
+      "element": "翼",
+      "subElement": null,
+      "baseStats": {
+        "hp": 102,
+        "atk": 116,
+        "def": 107,
+        "spa": 64,
+        "spd": 55,
+        "spe": 120
+      }
+    },
+    {
+      "name": "芋香巨角蛛",
+      "element": "虫",
+      "subElement": null,
+      "baseStats": {
+        "hp": 92,
+        "atk": 61,
+        "def": 91,
+        "spa": 61,
+        "spd": 91,
+        "spe": 110
+      }
+    },
+    {
+      "name": "嗜波螺",
+      "element": "水",
+      "subElement": "地",
+      "baseStats": {
+        "hp": 112,
+        "atk": 98,
+        "def": 146,
+        "spa": 98,
+        "spd": 110,
+        "spe": 70
+      }
+    },
+    {
+      "name": "九幽菇",
+      "element": "恶",
+      "subElement": null,
+      "baseStats": {
+        "hp": 149,
+        "atk": 102,
+        "def": 116,
+        "spa": 95,
+        "spd": 95,
+        "spe": 70
+      }
+    },
+    {
+      "name": "斑枭",
+      "element": "翼",
+      "subElement": null,
+      "baseStats": {
+        "hp": 89,
+        "atk": 112,
+        "def": 89,
+        "spa": 112,
+        "spd": 100,
+        "spe": 115
+      }
+    },
+    {
+      "name": "草头鸭",
+      "element": "草",
+      "subElement": null,
+      "baseStats": {
+        "hp": 92,
+        "atk": 79,
+        "def": 66,
+        "spa": 24,
+        "spd": 50,
+        "spe": 92
+      }
+    },
+    {
+      "name": "恶魔红钻",
+      "element": "虫",
+      "subElement": "恶",
+      "baseStats": {
+        "hp": 100,
+        "atk": 147,
+        "def": 108,
+        "spa": 137,
+        "spd": 89,
+        "spe": 115
+      }
+    },
+    {
+      "name": "寒音蛇",
+      "element": "萌",
+      "subElement": "恶",
+      "baseStats": {
+        "hp": 106,
+        "atk": 87,
+        "def": 80,
+        "spa": 87,
+        "spd": 114,
+        "spe": 100
+      }
+    },
+    {
+      "name": "多彩方方",
+      "element": "普通",
+      "subElement": null,
+      "baseStats": {
+        "hp": 82,
+        "atk": 108,
+        "def": 101,
+        "spa": 43,
+        "spd": 80,
+        "spe": 68
+      }
+    },
+    {
+      "name": "立方人",
+      "element": "普通",
+      "subElement": null,
+      "baseStats": {
+        "hp": 103,
+        "atk": 135,
+        "def": 127,
+        "spa": 54,
+        "spd": 101,
+        "spe": 85
+      }
+    },
+    {
+      "name": "秩序鱿墨",
+      "element": "恶",
+      "subElement": null,
+      "baseStats": {
+        "hp": 78,
+        "atk": 120,
+        "def": 124,
+        "spa": 39,
+        "spd": 113,
+        "spe": 130
+      }
+    },
+    {
+      "name": "铠甲虫",
+      "element": "虫",
+      "subElement": null,
+      "baseStats": {
+        "hp": 122,
+        "atk": 88,
+        "def": 121,
+        "spa": 39,
+        "spd": 77,
+        "spe": 75
+      }
+    },
+    {
+      "name": "圣剑-X",
+      "element": "普通",
+      "subElement": null,
+      "baseStats": {
+        "hp": 174,
+        "atk": 144,
+        "def": 173,
+        "spa": 139,
+        "spd": 173,
+        "spe": 65
+      }
+    },
+    {
+      "name": "泥吼牙",
+      "element": "地",
+      "subElement": "恶",
+      "baseStats": {
+        "hp": 124,
+        "atk": 112,
+        "def": 109,
+        "spa": 41,
+        "spd": 88,
+        "spe": 95
+      }
+    },
+    {
+      "name": "寂灭骨龙",
+      "element": "龙",
+      "subElement": "恶",
+      "baseStats": {
+        "hp": 92,
+        "atk": 116,
+        "def": 87,
+        "spa": 41,
+        "spd": 65,
+        "spe": 85
+      }
+    },
+    {
+      "name": "厉毒修萝",
+      "element": "恶",
+      "subElement": null,
+      "baseStats": {
+        "hp": 84,
+        "atk": 80,
+        "def": 101,
+        "spa": 21,
+        "spd": 74,
+        "spe": 135
+      }
+    },
+    {
+      "name": "龙息帕尔",
+      "element": "恶",
+      "subElement": "龙",
+      "baseStats": {
+        "hp": 130,
+        "atk": 127,
+        "def": 131,
+        "spa": 57,
+        "spd": 87,
+        "spe": 100
+      }
+    },
+    {
+      "name": "捕尘长绒",
+      "element": "虫",
+      "subElement": null,
+      "baseStats": {
+        "hp": 106,
+        "atk": 100,
+        "def": 116,
+        "spa": 34,
+        "spd": 99,
+        "spe": 110
+      }
+    },
+    {
+      "name": "食尘短绒",
+      "element": "虫",
+      "subElement": null,
+      "baseStats": {
+        "hp": 109,
+        "atk": 105,
+        "def": 113,
+        "spa": 37,
+        "spd": 97,
+        "spe": 115
+      }
+    },
+    {
+      "name": "利灯鱼",
+      "element": "水",
+      "subElement": null,
+      "baseStats": {
+        "hp": 128,
+        "atk": 68,
+        "def": 71,
+        "spa": 138,
+        "spd": 116,
+        "spe": 105
+      }
+    },
+    {
+      "name": "窃光蚊",
+      "element": "虫",
+      "subElement": null,
+      "baseStats": {
+        "hp": 93,
+        "atk": 104,
+        "def": 63,
+        "spa": 104,
+        "spd": 113,
+        "spe": 115
+      }
+    },
+    {
+      "name": "叶冕魔力猫",
+      "element": "草",
+      "subElement": null,
+      "baseStats": {
+        "hp": 114,
+        "atk": 105,
+        "def": 98,
+        "spa": 105,
+        "spd": 104,
+        "spe": 90
+      }
+    },
+    {
+      "name": "圣水守护",
+      "element": "水",
+      "subElement": null,
+      "baseStats": {
+        "hp": 138,
+        "atk": 64,
+        "def": 99,
+        "spa": 147,
+        "spd": 139,
+        "spe": 85
+      }
+    },
+    {
+      "name": "烈火战神",
+      "element": "火",
+      "subElement": null,
+      "baseStats": {
+        "hp": 124,
+        "atk": 193,
+        "def": 100,
+        "spa": 90,
+        "spd": 77,
+        "spe": 130
+      }
+    },
+    {
+      "name": "绒仙子",
+      "element": "萌",
+      "subElement": null,
+      "baseStats": {
+        "hp": 162,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "气球猫",
+      "element": "普通",
+      "subElement": null,
+      "baseStats": {
+        "hp": 158,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "龙西帕尔",
+      "element": "龙",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": 161
+      }
+    },
+    {
+      "name": "贝古斯",
+      "element": "普通",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": 76,
+        "def": 85,
+        "spa": 130,
+        "spd": 163,
+        "spe": 159
+      }
+    },
+    {
+      "name": "小独角兽",
+      "element": "光",
+      "subElement": null,
+      "baseStats": {
+        "hp": 79,
+        "atk": 48,
+        "def": 62,
+        "spa": 129,
+        "spd": 74,
+        "spe": 84
+      }
+    },
+    {
+      "name": "圣代甜甜",
+      "element": "萌",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": 126,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "月牙雪熊",
+      "element": "冰",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": 124,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "波多西",
+      "element": "普通",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": 170,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "巨灵石",
+      "element": "地",
+      "subElement": "恶",
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": 128,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "卡洛儿",
+      "element": "水",
+      "subElement": null,
+      "baseStats": {
+        "hp": 114,
+        "atk": 102,
+        "def": 124,
+        "spa": 107,
+        "spd": 124,
+        "spe": null
+      }
+    },
+    {
+      "name": "火焰猿",
+      "element": "火",
+      "subElement": null,
+      "baseStats": {
+        "hp": 131,
+        "atk": 159,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": 60
+      }
+    },
+    {
+      "name": "学院呱呱",
+      "element": "普通",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": 100
+      }
+    },
+    {
+      "name": "迷迷箱怪",
+      "element": "普通",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": 165,
+        "spa": null,
+        "spd": 165,
+        "spe": null
+      }
+    },
+    {
+      "name": "鳗尾兽",
+      "element": "水",
+      "subElement": null,
+      "baseStats": {
+        "hp": 321,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "仪式巨像",
+      "element": "地",
+      "subElement": null,
+      "baseStats": {
+        "hp": 106,
+        "atk": 90,
+        "def": 115,
+        "spa": 95,
+        "spd": 119,
+        "spe": null
+      }
+    },
+    {
+      "name": "声波缇塔",
+      "element": "普通",
+      "subElement": null,
+      "baseStats": {
+        "hp": 92,
+        "atk": 124,
+        "def": 122,
+        "spa": 48,
+        "spd": 92,
+        "spe": null
+      }
+    },
+    {
+      "name": "奇丽果",
+      "element": "草",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "针叶巡林",
+      "element": "草",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "白发路路",
+      "element": "草",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "春花兔",
+      "element": "草",
+      "subElement": null,
+      "baseStats": {
+        "hp": 79,
+        "atk": 85,
+        "def": 103,
+        "spa": 95,
+        "spd": 90,
+        "spe": 105
+      }
+    },
+    {
+      "name": "胡桃王子",
+      "element": "草",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "半朽蜜果灵",
+      "element": "草",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "稻草守护者",
+      "element": "草",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "格兰球",
+      "element": "草",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "风暴战犬",
+      "element": "火",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "尖嘴狐仙",
+      "element": "火",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "火尾战士",
+      "element": "火",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "烈火守护",
+      "element": "火",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "绅士鸡",
+      "element": "火",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "武者鸡",
+      "element": "火",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "熔岩布丁",
+      "element": "火",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "燃薪虫",
+      "element": "火",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "爆焰喷喷",
+      "element": "火",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "烟花伯爵",
+      "element": "火",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "炮米花",
+      "element": "火",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "流明坎德拉",
+      "element": "火",
+      "subElement": "光",
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "火羽",
+      "element": "火",
+      "subElement": "翼",
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "火巨人",
+      "element": "火",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "治愈兔",
+      "element": "火",
+      "subElement": "萌",
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "灵狐",
+      "element": "火",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "小勇狮",
+      "element": "火",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "乌达",
+      "element": "火",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "可立鸡",
+      "element": "火",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "柴渣虫",
+      "element": "火",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "彩蝶鲨",
+      "element": "水",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "海豹船长",
+      "element": "水",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "里拉鳐",
+      "element": "水",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "海枝枝",
+      "element": "水",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "龙鱼",
+      "element": "水",
+      "subElement": "龙",
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "玻璃水母",
+      "element": "水",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "深蓝鲸",
+      "element": "水",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "混乱鱿彩",
+      "element": "水",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "古贝斯",
+      "element": "水",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "加油蟹",
+      "element": "水",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "深渊蛙",
+      "element": "水",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "双灯鱼",
+      "element": "水",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "乖乖鸟",
+      "element": "水",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "风铃鲨",
+      "element": "水",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "水滴蛇",
+      "element": "水",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "翡翠水母",
+      "element": "水",
+      "subElement": "恶",
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "豆丁鱼",
+      "element": "水",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "胆小鳗鱼",
+      "element": "电",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "酷拉",
+      "element": "电",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "风暴酷拉",
+      "element": "电",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "荆棘电环",
+      "element": "电",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "闪电鳗鱼",
+      "element": "电",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "噼啪鸟",
+      "element": "电",
+      "subElement": "翼",
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "音碟吼",
+      "element": "电",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "霹雳迪迪",
+      "element": "电",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "雷神之子",
+      "element": "电",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "电动长颈鹿",
+      "element": "电",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "拉特",
+      "element": "电",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "闪电环",
+      "element": "电",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "罗隐",
+      "element": "地",
+      "subElement": "恶",
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "帕帕斯卡",
+      "element": "地",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "流浪鼠",
+      "element": "地",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "遁地鼠",
+      "element": "地",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "雅丹鬃",
+      "element": "地",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "巨鼓象",
+      "element": "地",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "蝎子王",
+      "element": "虫",
+      "subElement": "地",
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "阿米樱",
+      "element": "地",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "石石",
+      "element": "地",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "多多",
+      "element": "地",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "地鼠",
+      "element": "地",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "菇菇丁",
+      "element": "恶",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "冰钻布鲁斯",
+      "element": "冰",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "雪怪",
+      "element": "冰",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "饮雪狂兽",
+      "element": "冰",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "雪豆丁",
+      "element": "冰",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "大耳兜帽",
+      "element": "冰",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "脆筒甜甜",
+      "element": "冰",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "布鲁斯",
+      "element": "冰",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "雪娃娃",
+      "element": "冰",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "冰封怨灵",
+      "element": "冰",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "呼呼猪",
+      "element": "冰",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "白金独角兽",
+      "element": "光",
+      "subElement": null,
+      "baseStats": {
+        "hp": 99,
+        "atk": 61,
+        "def": 77,
+        "spa": 161,
+        "spd": 92,
+        "spe": 105
+      }
+    },
+    {
+      "name": "高脚鹬",
+      "element": "翼",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "夜枭",
+      "element": "翼",
+      "subElement": "恶",
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "小狮鹫",
+      "element": "翼",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "里奥",
+      "element": "翼",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "风滚暮虫",
+      "element": "虫",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "红绒十字",
+      "element": "虫",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "陨星虫",
+      "element": "虫",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "小甲虫",
+      "element": "虫",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "尖角蜘蛛",
+      "element": "虫",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "古啦多",
+      "element": "恶",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "厉毒小萝",
+      "element": "恶",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "徘徊爪爪",
+      "element": "萌",
+      "subElement": "恶",
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "壳栗丝鼠",
+      "element": "恶",
+      "subElement": "普通",
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "黑猫巫师",
+      "element": "恶",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "怖哭菇",
+      "element": "恶",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "古卷执政官",
+      "element": "恶",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "古卷匣魔像",
+      "element": "恶",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "夜游魔",
+      "element": "恶",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "障眼魔",
+      "element": "恶",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "小丑公爵",
+      "element": "恶",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "哭哭菇",
+      "element": "恶",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "乌拉塔",
+      "element": "恶",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "裘卡",
+      "element": "恶",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "邪眼巨魔",
+      "element": "恶",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "卡拉波斯",
+      "element": "恶",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "加尔",
+      "element": "萌",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "黑化加尔",
+      "element": "萌",
+      "subElement": "恶",
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "忽幽狐",
+      "element": "恶",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "迷你乌",
+      "element": "恶",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "卡波",
+      "element": "恶",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "小帕尔",
+      "element": "恶",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "伊兰亚龙",
+      "element": "龙",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "小翼龙",
+      "element": "龙",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "翼龙",
+      "element": "龙",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "克莱因龙",
+      "element": "龙",
+      "subElement": "萌",
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "伊雷龙",
+      "element": "龙",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "大头骨龙",
+      "element": "龙",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "超能阿布",
+      "element": "普通",
+      "subElement": "龙",
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "阿布",
+      "element": "普通",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "棋棋",
+      "element": "萌",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "棋骑士",
+      "element": "萌",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "棋齐垒",
+      "element": "萌",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "棋祈督",
+      "element": "萌",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "棋绮后",
+      "element": "萌",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "棋契陛下",
+      "element": "萌",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "梦想三三",
+      "element": "萌",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "爵士鹿",
+      "element": "萌",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "古钟蛇",
+      "element": "萌",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "月亮坨",
+      "element": "萌",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "抹茶布丁",
+      "element": "萌",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "椰浆布丁",
+      "element": "萌",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "咕德帽帽",
+      "element": "萌",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "帅帅魔偶",
+      "element": "萌",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "珀尔鼬",
+      "element": "萌",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "绒光优优",
+      "element": "光",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "疾光千兽",
+      "element": "光",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "暮星辰",
+      "element": "光",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "绒绒",
+      "element": "光",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "犀角鸟",
+      "element": "光",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "光纤兽",
+      "element": "光",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "嗜光蚊",
+      "element": "光",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "粉耳星兔",
+      "element": "萌",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "上岸蛙",
+      "element": "萌",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "友爱星飞",
+      "element": "萌",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "星云旅者",
+      "element": "萌",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "离心舞者",
+      "element": "萌",
+      "subElement": "普通",
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "粉星仔",
+      "element": "萌",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "幽星光",
+      "element": "萌",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "权杖-V",
+      "element": "普通",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "多西",
+      "element": "普通",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "画间法师手",
+      "element": "普通",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "画间沉铁兽",
+      "element": "普通",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "机幕方舟",
+      "element": "普通",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "飞飞钥",
+      "element": "普通",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "不咕钟",
+      "element": "普通",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "机械方方",
+      "element": "普通",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "缇塔",
+      "element": "普通",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "圣剑侍从",
+      "element": "普通",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "齿轮小子",
+      "element": "普通",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "牵线木偶",
+      "element": "普通",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "贝瑟",
+      "element": "普通",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "卷毛鸭",
+      "element": "草",
+      "subElement": "普通",
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "小皮球",
+      "element": "普通",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "旋叶虫",
+      "element": "虫",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "小黑猫",
+      "element": "普通",
+      "subElement": "恶",
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "画精灵",
+      "element": "普通",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "书魔虫",
+      "element": "普通",
+      "subElement": "虫",
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "松仔",
+      "element": "草",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "伊贝尔",
+      "element": "草",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "精灵牵线魔偶",
+      "element": "普通",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "精灵权杖2",
+      "element": "普通",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "精灵仪使者",
+      "element": "普通",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "精灵多西",
+      "element": "普通",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "精灵贝瑟",
+      "element": "普通",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    },
+    {
+      "name": "精灵旋帕帕",
+      "element": "普通",
+      "subElement": null,
+      "baseStats": {
+        "hp": null,
+        "atk": null,
+        "def": null,
+        "spa": null,
+        "spd": null,
+        "spe": null
+      }
+    }
+  ]
+}

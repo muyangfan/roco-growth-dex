@@ -1,0 +1,29 @@
+# ============================================================
+# 洛克王国助手 · Git 排除清单
+# 仓库同时包含「桌宠 Electron 工程」与「精灵成长图鉴网站」
+# ============================================================
+
+# --- 依赖与安装产物（可由 npm install 重建）---
+node_modules/
+
+# --- Electron 打包产物（可由 npm run dist 重建）---
+dist/
+
+# --- 内置 Python 3.11 + OCR 依赖（383MB，可从 build/requirements.txt 重建）---
+build/python/
+
+# --- 本地参考资料与原始表格（非运行时依赖，178MB / 6MB）---
+.洛克王国世界_全系精灵培养排名图鉴.ref/
+洛克王国世界_全系精灵培养排名图鉴.xlsx
+
+# --- 本地用户设置（仓库只保留 settings.seed.json 模板）---
+config/settings.json
+
+# --- WorkBuddy 发布追踪标记（内部文件）---
+.wbapp_*.genie
+
+# --- 临时探测文件与编辑器/系统文件 ---
+_probe_*.wiki
+*.log
+.DS_Store
+Thumbs.db

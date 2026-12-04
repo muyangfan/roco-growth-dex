@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "window": {
+    "x": 1200,
+    "y": 80,
+    "width": 440,
+    "height": 700,
+    "alwaysOnTop": true,
+    "topLevel": "screen-saver",
+    "clickThrough": false,
+    "snapEdge": "right",
+    "miniBall": false,
+    "opacity": 0.94,
+    "scale": 1,
+    "panelCollapsed": false
+  },
+  "pet": {
+    "emotion": "idle",
+    "lastGreetAt": 0
+  },
+  "ui": {
+    "activeAreaId": "a01",
+    "activeTab": "map",
+    "activeSpiritId": "s01",
+    "treasureFilter": []
+  },
+  "state": {
+    "collected": [],
+    "growthForm": {
+      "spiritId": "s01",
+      "level": 50,
+      "nature": "modest",
+      "iv": {
+        "hp": 31,
+        "atk": 31,
+        "def": 31,
+        "spa": 31,
+        "spd": 31,
+        "spe": 31
+      },
+      "ev": {}
+    },
+    "areaVisitCount": {},
+    "chatLog": []
+  },
+  "dataSource": "external",
+  "importedData": null,
+  "system": {
+    "openAtLogin": false
+  },
+  "voice": {
+    "enabled": true,
+    "autoSend": true,
+    "strictGrammar": false,
+    "sampleRate": 16000,
+    "rmsThreshold": 0.012,
+    "silenceMs": 900,
+    "minSpeechMs": 500,
+    "maxSpeechMs": 10000,
+    "cleanFillers": true,
+    "modelPath": "app://local/assets/vosk/model.tar.gz"
+  }
+}
