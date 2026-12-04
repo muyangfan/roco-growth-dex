@@ -548,7 +548,7 @@ ok(d.includes('飞行 550'),
  * 规则：1) 全站编号不得重复（同一精灵只属于一条线）；2) 已覆盖区块内部不得断档；
  * 3) 覆盖清单必须与 EXPECTED_BLOCKS 精确一致——扩量加线或撤线时必须显式更新此清单，
  *    防止序号断档再次被漏掉。 */
-const EXPECTED_BLOCKS = [[1, 79], [168, 170], [203, 204], [224, 225]]; // 扩量后在此登记新区块
+const EXPECTED_BLOCKS = [[1, 84], [168, 170], [203, 204], [224, 225]]; // 扩量后在此登记新区块
 const dexOwner = {};
 const lineDir = path.join(ROOT, 'data', 'site', 'lines');
 fs.readdirSync(lineDir).filter(f => f.endsWith('.json')).forEach(f => {
@@ -570,7 +570,7 @@ nums.slice(1).forEach(n => {
 if (nums.length) blocks.push([start, prev]);
 ok(JSON.stringify(blocks) === JSON.stringify(EXPECTED_BLOCKS),
   `图鉴编号覆盖区块应为 ${JSON.stringify(EXPECTED_BLOCKS)}，实际 ${JSON.stringify(blocks)}（扩量后更新 EXPECTED_BLOCKS）`);
-ok(nums.length === 86, `图鉴编号总数应为 86（35 线），实际 ${nums.length}`);
+ok(nums.length === 91, `图鉴编号总数应为 91（37 线），实际 ${nums.length}`);
 
 /* 3ah. NO.054-058 小灵面线 + 梦游线（2026-12-05 扩量：时间分支进化 + 双地区形态） */
 d = renderPage(path.join(OUT, 'pets', 'xiaolingmian', 'index.html'), '?scene=pve');
@@ -625,8 +625,8 @@ petDirs.forEach(k => {
     else formRankBad.push(k + ':' + fm.key);
   });
 });
-ok(formRankCount === 19 && !formRankBad.length,
-  `19 个形态全部有独立 PVE/PVP Top3（Top1=培养结论），实际 ${formRankCount}${formRankBad.length ? ' 缺:' + formRankBad.join(',') : ''}`);
+ok(formRankCount === 20 && !formRankBad.length,
+  `20 个形态全部有独立 PVE/PVP Top3（Top1=培养结论），实际 ${formRankCount}${formRankBad.length ? ' 缺:' + formRankBad.join(',') : ''}`);
 
 d = renderPage(path.join(OUT, 'pets', 'yajiji', 'index.html'), '?scene=pve&form=dengyideng');
 ok(d.includes('本形态推荐性格 · Top3'), '形态页渲染「本形态推荐性格 · Top3」卡');
@@ -775,6 +775,28 @@ ok(d.includes('魔法增效') && d.includes('破罐破摔') && d.includes('聪�
 d = renderPage(path.join(OUT, 'pets', 'juhuali', 'index.html'), '?scene=pvp');
 ok(d.includes('示弱') && d.includes('月光合奏') && d.includes('击鼓传花'),
   'PVP 结论：萌化接力流（示弱提速 + 月光合奏按层数连击 + 击鼓传花继承）');
+
+/* 3aq. NO.080-081 小星光线（2026-12-05 扩量：电系双形态迸发循环） */
+d = renderPage(path.join(OUT, 'pets', 'xiaoxingguang', 'index.html'));
+ok(d.includes('NO.080') && d.includes('NO.081') && d.includes('电流刺激'),
+  '小星光线两阶进化链完整渲染（NO.080→081）与特性电流刺激');
+d = renderPage(path.join(OUT, 'pets', 'xiaoxingguang', 'index.html'), '?scene=pvp');
+ok(d.includes('超导') && d.includes('雷暴') && d.includes('踏雷'),
+  'PVP 结论：迸发循环换人压制流（超导/雷暴/踏雷 + 强制重启）');
+d = renderPage(path.join(OUT, 'pets', 'xiaoxingguang', 'index.html'), '?form=yueguang');
+ok(d.includes('月光能量的样子') && d.includes('漫反射') && d.includes('虹光冲击'),
+  '月光形态页渲染形态标注与光系魔攻结论（漫反射/虹光冲击）');
+
+/* 3ar. NO.082-084 一窝蜂线（2026-12-05 扩量：虫群鼓舞雌性专属三阶 + 女王蜂首领） */
+d = renderPage(path.join(OUT, 'pets', 'yiwofeng', 'index.html'));
+ok(d.includes('NO.082') && d.includes('NO.083') && d.includes('NO.084') && d.includes('虫群鼓舞'),
+  '一窝蜂线三阶进化链完整渲染（NO.082→083→084）与特性虫群鼓舞');
+d = renderPage(path.join(OUT, 'pets', 'yiwofeng', 'index.html'), '?scene=pvp');
+ok(d.includes('捆缚') && d.includes('虫茧') && d.includes('翅刃'),
+  'PVP 结论：蜂群协同奉献流（捆缚上毒 + 虫茧吸血 + 翅刃驱散）');
+d = renderPage(path.join(OUT, 'leaders', 'nwangfeng', 'index.html'));
+ok(d.includes('女王蜂') && d.includes('虫群突袭') && d.includes('364'),
+  '女王蜂首领页渲染 364 与特性升级（虫系队友攻防速 +15%）');
 
 console.log(`PASS ${pass} / FAIL ${fail}`);
 process.exit(fail ? 1 : 0);
