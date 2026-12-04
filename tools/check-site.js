@@ -255,5 +255,25 @@ d = renderPage(path.join(OUT, 'leaders', 'emodiningjue', 'index.html'));
 ok(d.includes('恶魔男爵') && d.includes('渴求') && d.includes('信物'), '恶魔男爵首领页继承 + 信物如实标注');
 ok(d.includes('href="../../pets/emoding/'), '恶魔男爵首领页挂本体线链接');
 
+/* 3q. 幽影树线（NO.035，幽+草，单体+首领幻影荆棘） */
+d = renderPage(path.join(OUT, 'pets', 'youyingshu', 'index.html'), '?scene=pve');
+ok(d.includes('NO.035') && d.includes('幻影荆棘'), '幽影树链条与首领名');
+ok(d.includes('沉默') && d.includes('小偷小摸') && d.includes('幽灵爆发'), '幽影树 PVE 沉默 + 偷能特性 + 幽灵爆发');
+ok(d.includes('图鉴暂无幽影树线官方配置'), '幽影树如实标注无官方配置');
+d = renderPage(path.join(OUT, 'pets', 'youyingshu', 'index.html'), '?scene=pvp');
+ok(d.includes('勾魂') && d.includes('恶作剧') && d.includes('虚化'), '幽影树 PVP 偷能压制技能');
+d = renderPage(path.join(OUT, 'leaders', 'huanyingjingji', 'index.html'));
+ok(d.includes('幻影荆棘') && d.includes('首领信物'), '幻影荆棘首领页继承 + 信物标注');
+
+/* 3r. 小鼠獭线（NO.036-038，普通+水，特性保守派） */
+d = renderPage(path.join(OUT, 'pets', 'xiaoshuola', 'index.html'), '?scene=pve');
+ok(d.includes('NO.036') && d.includes('NO.038') && d.includes('燕尾獭'), '小鼠獭链条编号 036→038');
+ok(d.includes('稳重') && d.includes('保守派') && d.includes('水刃'), '小鼠獭 PVE 稳重 + 保守派特性 + 水刃');
+ok(d.includes('图鉴暂无小鼠獭线官方配置'), '小鼠獭如实标注无官方配置');
+d = renderPage(path.join(OUT, 'pets', 'xiaoshuola', 'index.html'), '?scene=pvp');
+ok(d.includes('能量守恒') && d.includes('垂死反击'), '小鼠獭 PVP 防御反击技能');
+ok(d.includes('慎重'), '小鼠獭 PVP 推荐慎重');
+ok(d.includes('异说如实标注'), '保守派阈值异说如实标注');
+
 console.log(`PASS ${pass} / FAIL ${fail}`);
 process.exit(fail ? 1 : 0);
