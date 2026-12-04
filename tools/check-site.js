@@ -548,7 +548,7 @@ ok(d.includes('飞行 550'),
  * 规则：1) 全站编号不得重复（同一精灵只属于一条线）；2) 已覆盖区块内部不得断档；
  * 3) 覆盖清单必须与 EXPECTED_BLOCKS 精确一致——扩量加线或撤线时必须显式更新此清单，
  *    防止序号断档再次被漏掉。 */
-const EXPECTED_BLOCKS = [[1, 95], [168, 170], [203, 204], [224, 225]]; // 扩量后在此登记新区块
+const EXPECTED_BLOCKS = [[1, 98], [168, 170], [203, 204], [224, 225]]; // 扩量后在此登记新区块
 const dexOwner = {};
 const lineDir = path.join(ROOT, 'data', 'site', 'lines');
 fs.readdirSync(lineDir).filter(f => f.endsWith('.json')).forEach(f => {
@@ -570,7 +570,7 @@ nums.slice(1).forEach(n => {
 if (nums.length) blocks.push([start, prev]);
 ok(JSON.stringify(blocks) === JSON.stringify(EXPECTED_BLOCKS),
   `图鉴编号覆盖区块应为 ${JSON.stringify(EXPECTED_BLOCKS)}，实际 ${JSON.stringify(blocks)}（扩量后更新 EXPECTED_BLOCKS）`);
-ok(nums.length === 102, `图鉴编号总数应为 102（42 线），实际 ${nums.length}`);
+ok(nums.length === 105, `图鉴编号总数应为 105（43 线），实际 ${nums.length}`);
 
 /* 3ah. NO.054-058 小灵面线 + 梦游线（2026-12-05 扩量：时间分支进化 + 双地区形态） */
 d = renderPage(path.join(OUT, 'pets', 'xiaolingmian', 'index.html'), '?scene=pve');
@@ -843,6 +843,13 @@ ok(d.includes('NO.095') && d.includes('记忆石') && d.includes('不移'),
 d = renderPage(path.join(OUT, 'pets', 'jiyishi', 'index.html'), '?scene=pve');
 ok(d.includes('地震') && d.includes('勇敢'),
   'PVE 结论：勇敢减速度零损失 + 地震 190 吃不移加成重炮');
+
+d = renderPage(path.join(OUT, 'pets', 'kakayumao', 'index.html'));
+ok(d.includes('NO.096') && d.includes('咔咔羽毛') && d.includes('咔咔冲刺') && d.includes('NO.098'),
+  '咔咔羽毛页渲染 NO.096→098 三阶进化链与特性咔咔冲刺');
+d = renderPage(path.join(OUT, 'pets', 'kakayumao', 'index.html'), '?scene=pvp');
+ok(d.includes('暴风眼') && d.includes('试飞') && d.includes('羽刃'),
+  'PVP 结论：先手连击滚雪球流（暴风眼翻倍 + 试飞双线成长 + 羽刃强制脱离）');
 
 console.log(`PASS ${pass} / FAIL ${fail}`);
 process.exit(fail ? 1 : 0);
