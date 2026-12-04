@@ -470,5 +470,31 @@ d = renderPage(path.join(OUT, 'pets', 'diudiu', 'index.html'), '?scene=pve');
 ok(d.includes('0.76–1.09 m') && d.includes('沙地附近'),
   '卡瓦重补录身高体重与火山/沙地/雪山/草地地区形态标注');
 
+/* 3ad. 概览区字段补齐（2026-12-05 深夜二轮复核） */
+d = renderPage(path.join(OUT, 'pets', 'miaomiao', 'index.html'), '?scene=pve');
+ok(d.includes('氧循环') && d.includes('1.5–2.15 m'),
+  '魔力猫补录特性氧循环与身高体重');
+d = renderPage(path.join(OUT, 'pets', 'shuilanlan', 'index.html'), '?scene=pve');
+ok(d.includes('浸润') && d.includes('1.08–1.54 m'),
+  '水灵补录特性浸润与身高体重');
+d = renderPage(path.join(OUT, 'pets', 'zhuiweiyang', 'index.html'), '?scene=pve');
+ok(d.includes('碰瓷') && d.includes('1.42–1.92 m'),
+  '花影羚羊补录特性碰瓷与身高体重');
+d = renderPage(path.join(OUT, 'pets', 'xiaoyilong', 'index.html'), '?scene=pve');
+ok(d.includes('暴食') && d.includes('240–265 kg'),
+  '翼龙补录特性暴食与身高体重');
+d = renderPage(path.join(OUT, 'pets', 'xiaolinggu', 'index.html'), '?scene=pve');
+ok(d.includes('毒蘑菇') && d.includes('0.92–1.32 m'),
+  '幻影灵菇补录特性毒蘑菇与身高体重');
+d = renderPage(path.join(OUT, 'pets', 'yileilong', 'index.html'), '?scene=pve');
+ok(d.includes('嫉妒') && d.includes('伊兰龙') && d.includes('3.65–4 m'),
+  '伊兰亚龙补录特性嫉妒、首领形态伊兰龙与体型');
+d = renderPage(path.join(OUT, 'pets', 'banbanke', 'index.html'), '?scene=pve');
+ok(d.includes('1.23–1.75 m') && d.includes('水系血脉'),
+  '水泡壳补录身高体重与水系血脉');
+d = renderPage(path.join(OUT, 'pets', 'xuerongniao', 'index.html'), '?scene=pve');
+ok(d.includes('未成功抓取') || d.includes('以游戏内为准'),
+  '岚鸟概览未抓取字段如实留白标注');
+
 console.log(`PASS ${pass} / FAIL ${fail}`);
 process.exit(fail ? 1 : 0);
