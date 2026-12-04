@@ -548,7 +548,7 @@ ok(d.includes('飞行 550'),
  * 规则：1) 全站编号不得重复（同一精灵只属于一条线）；2) 已覆盖区块内部不得断档；
  * 3) 覆盖清单必须与 EXPECTED_BLOCKS 精确一致——扩量加线或撤线时必须显式更新此清单，
  *    防止序号断档再次被漏掉。 */
-const EXPECTED_BLOCKS = [[1, 78], [168, 170], [203, 204], [224, 225]]; // 扩量后在此登记新区块
+const EXPECTED_BLOCKS = [[1, 79], [168, 170], [203, 204], [224, 225]]; // 扩量后在此登记新区块
 const dexOwner = {};
 const lineDir = path.join(ROOT, 'data', 'site', 'lines');
 fs.readdirSync(lineDir).filter(f => f.endsWith('.json')).forEach(f => {
@@ -570,7 +570,7 @@ nums.slice(1).forEach(n => {
 if (nums.length) blocks.push([start, prev]);
 ok(JSON.stringify(blocks) === JSON.stringify(EXPECTED_BLOCKS),
   `图鉴编号覆盖区块应为 ${JSON.stringify(EXPECTED_BLOCKS)}，实际 ${JSON.stringify(blocks)}（扩量后更新 EXPECTED_BLOCKS）`);
-ok(nums.length === 85, `图鉴编号总数应为 85（34 线），实际 ${nums.length}`);
+ok(nums.length === 86, `图鉴编号总数应为 86（35 线），实际 ${nums.length}`);
 
 /* 3ah. NO.054-058 小灵面线 + 梦游线（2026-12-05 扩量：时间分支进化 + 双地区形态） */
 d = renderPage(path.join(OUT, 'pets', 'xiaolingmian', 'index.html'), '?scene=pve');
@@ -764,6 +764,17 @@ ok(d.includes('毒雾') && d.includes('剧毒'),
 d = renderPage(path.join(OUT, 'leaders', 'qianjihaizhen', 'index.html'));
 ok(d.includes('千棘海针') && d.includes('溶解腐蚀') && d.includes('562'),
   '千棘海针首领页渲染 562 与特性升级（水系技能 2 层中毒）');
+
+/* 3ap. NO.079 菊花梨（2026-12-05 扩量：萌系单体萌化滚雪球） */
+d = renderPage(path.join(OUT, 'pets', 'juhuali', 'index.html'));
+ok(d.includes('NO.079') && d.includes('菊花梨') && d.includes('无忧无虑'),
+  '菊花梨页渲染编号 NO.079 与特性无忧无虑（萌化层数不限）');
+d = renderPage(path.join(OUT, 'pets', 'juhuali', 'index.html'), '?scene=pve');
+ok(d.includes('魔法增效') && d.includes('破罐破摔') && d.includes('聪明'),
+  'PVE 结论：聪明魔攻滚雪球（魔法增效叠攻 + 破罐破摔减益收割）');
+d = renderPage(path.join(OUT, 'pets', 'juhuali', 'index.html'), '?scene=pvp');
+ok(d.includes('示弱') && d.includes('月光合奏') && d.includes('击鼓传花'),
+  'PVP 结论：萌化接力流（示弱提速 + 月光合奏按层数连击 + 击鼓传花继承）');
 
 console.log(`PASS ${pass} / FAIL ${fail}`);
 process.exit(fail ? 1 : 0);
