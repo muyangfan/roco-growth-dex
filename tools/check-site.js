@@ -444,5 +444,31 @@ petDirs.forEach(k => {
   ok(!!(utilData.lines && utilData.lines[k]), `${k} 线已录入伙伴能力数据`);
 });
 
+/* 3ac. 逐页一手审计修正固化（2026-12-04 深夜全量复核） */
+d = renderPage(path.join(OUT, 'pets', 'huzhuquan', 'index.html'), '?scene=pve');
+ok(d.includes('仅游泳骑乘') && d.includes('奔跑+游泳') && d.includes('已按一手修正'),
+  '音速犬骑乘方式修正为一手「仅游泳」，修正过程留痕');
+d = renderPage(path.join(OUT, 'pets', 'yajiji', 'index.html'), '?scene=pve');
+ok(d.includes('挺起胸脯') && d.includes('仅游泳'),
+  '鸭吉吉补录特性「挺起胸脯」+ 骑乘修正为仅游泳');
+d = renderPage(path.join(OUT, 'pets', 'kuangjingchong', 'index.html'), '?scene=pve');
+ok(d.includes('450') && d.includes('520') && d.includes('偏振') && d.includes('莲花刚玉'),
+  '矿晶虫线：两阶段攀爬档位 450/520 + 晶石蜗偏振特性与异地形态');
+d = renderPage(path.join(OUT, 'pets', 'emoding', 'index.html'), '?scene=pve');
+ok(d.includes('渴求') && d.includes('0.78–1.12 m') && d.includes('夜晚'),
+  '叮叮恶魔补录特性/身高体重/场地');
+d = renderPage(path.join(OUT, 'pets', 'dimo', 'index.html'), '?scene=pve');
+ok(d.includes('最好的伙伴') && d.includes('圣光迪莫') && d.includes('圣水迪莫'),
+  '迪莫补录特性「最好的伙伴」+ 4 种首领形态');
+d = renderPage(path.join(OUT, 'pets', 'shifuxi', 'index.html'), '?scene=pve');
+ok(d.includes('土壤') && d.includes('地系血脉'),
+  '石冠王蜥补录亲和/抵触地形与地系血脉');
+d = renderPage(path.join(OUT, 'pets', 'huohua', 'index.html'), '?scene=pve');
+ok(d.includes('抵触地形') && d.includes('水域') && d.includes('C 档仅作异说'),
+  '火神补录亲和草地/岩浆抵触水域，飞行异说维持 C 档');
+d = renderPage(path.join(OUT, 'pets', 'diudiu', 'index.html'), '?scene=pve');
+ok(d.includes('0.76–1.09 m') && d.includes('沙地附近'),
+  '卡瓦重补录身高体重与火山/沙地/雪山/草地地区形态标注');
+
 console.log(`PASS ${pass} / FAIL ${fail}`);
 process.exit(fail ? 1 : 0);
