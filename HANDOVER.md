@@ -2,7 +2,7 @@
 
 > 交接人：木央氾（原需求方）
 > 文档日期：2026-12-04
-> 最近更新：2026-12-04 20:30 — 已接入 **19 条线 / 17 首领页 / 37 页**，校验 **147/147 全绿**；双平台正式上线（GitHub Pages + Cloudflare Pages），push 后自动更新；新增**形态差异机制**（鸭吉吉 5 形态样板）。
+> 最近更新：2026-12-04 20:30 — 已接入 **19 条线 / 17 首领页 / 37 页**，校验 **149/149 全绿**；双平台正式上线（GitHub Pages + Cloudflare Pages），push 后自动更新；新增**形态差异机制**（鸭吉吉 5 形态样板）。
 > 接手前必读：**第 2 节（内容红线）**、**第 6 节（接入 SOP）**、**第 8 节（工具链命令）**为硬性要求，改任何内容前先通读。
 
 ---
@@ -20,7 +20,7 @@
 | 模板 | `web/site-template/app.js` | 渲染器（原生 JS，单文件无框架） |
 | 模板 | `web/site-template/style.css` | 样式（18 系官方配色 + 交互态） |
 | 工具 | `tools/build-site.js` | 构建 + 数据校验 → 产出 `site/` |
-| 工具 | `tools/check-site.js` | 147 项断言（链接完整性 + 模拟 DOM 渲染 + 交互口径） |
+| 工具 | `tools/check-site.js` | 149 项断言（链接完整性 + 模拟 DOM 渲染 + 交互口径） |
 | 工具 | `tools/serve-site.js` | 本地预览 `http://127.0.0.1:8090/` |
 | 产物 | `site/` | 纯静态 37 页，**不入 git**（CI 每次重新构建） |
 | 原型 | `web/growth-preview.html` | 仅当年验证用，**不再迭代**，新功能不要求同步 |
@@ -166,7 +166,7 @@ node -e "require('./data/spirits.json').natures.forEach(n=>console.log(n.name,n.
 
 ```bash
 node tools/build-site.js          # 构建产物到 site/（自带数据校验：必填字段/adds≤3/排行第1名对齐/属性键合法）
-node tools/check-site.js          # 147 项断言：37 页链接完整性 + 模拟 DOM 渲染 + 交互口径
+node tools/check-site.js          # 149 项断言：37 页链接完整性 + 模拟 DOM 渲染 + 交互口径
 node tools/serve-site.js          # 本地预览 http://127.0.0.1:8090/（可传端口参数）
 ```
 
@@ -196,7 +196,7 @@ push 后约 1 分钟，GitHub Pages 与 Cloudflare Pages **各自自动重建上
 | WorkBuddy 临时链接 | — | ❌ 已下线（2026-12-04 19:13） |
 
 - GitHub 账号：`muyangfan`；仓库：`https://github.com/muyangfan/roco-growth-dex`（Public）。
-- GitHub Pages 由 `.github/workflows/deploy-pages.yml` 驱动（构建 → 147 校验 → 上传产物 → 部署）。
+- GitHub Pages 由 `.github/workflows/deploy-pages.yml` 驱动（构建 → 149 校验 → 上传产物 → 部署）。
 - Cloudflare Pages 连接同一仓库，构建命令 `node tools/build-site.js`，输出目录 `site`，环境变量 `NODE_VERSION=20`。
 - 详细配置手册见 `DEPLOY.md`。
 
@@ -266,14 +266,15 @@ push 后约 1 分钟，GitHub Pages 与 Cloudflare Pages **各自自动重建上
 14. **断言失败先 dump 渲染文本**：用 `renderPage()` 打印页面片段定位是数据缺陷还是断言口径问题，再决定改哪边。
 15. **性格名必须在 30 性格表内**：`build-site.js` 只校验 plus/minus 属性键合法，**不校验 nature 名**。曾有形态 PVP 写「保守」（手游表无此名，应为「聪明」）漏检多日。写新线后用脚本比对 `data/spirits.json` 的 natures 全表复核；说明文字里保留社区叫法「保守/沉着」作映射注释是可以的，但 `nature` 字段必须合法。
 16. **分支进化 ≠ 形态差异**：矿晶虫六分支虽是真分支进化（不同矿石交互触发），但六形态种族值仅差 1-4 点、性格结论不变 → **不建 `forms[]`**，只在 refNote 如实标注。只有当种族值实质不同、性格结论随之改变时才建形态（如鸭吉吉睡不醒鸭魔攻 125 vs 基础 35）。
-17. **完整开发日志**：`.workbuddy/memory/2026-11-15.md` ~ `2026-12-04.md`（按日追加，含每次改动的动机与验证方式）。
+17. **技能石跨系机制（官方已确认，勿按系别推断）**：官方《洛个明白·精灵养成进阶攻略》（2026-04-02，腾讯新闻转载官方账号）明确——技能石可让精灵学会对应技能，**包括其他系别**（官方例：草系奇丽草学光系「闪光」）；但**每颗技能石有独立可学习精灵名单**，并非所有精灵都能用。一手图鉴 `rocokingdom.gg/zh/spirits/<编号>` 逐精灵记录技能石/血脉技能池（奇丽草技能石 17 项含光系 4 + 地系 4）。配套参考区已统一渲染一句机制说明（`app.js` 的 `refBox()` 内 `stone-note`），**不改配招数据**。若将来要扩充跨系技能石配招，须逐精灵按一手技能石池核对，不可按系别套用。
+18. **完整开发日志**：`.workbuddy/memory/2026-11-15.md` ~ `2026-12-04.md`（按日追加，含每次改动的动机与验证方式）。
 
 ---
 
 ## 13. 验收标准（每次改动的完成定义）
 
 - [ ] `node tools/build-site.js` 无报错
-- [ ] `node tools/check-site.js` **147/147** 全绿（新增功能须先加断言；断言数随新线递增）
+- [ ] `node tools/check-site.js` **149/149** 全绿（新增功能须先加断言；断言数随新线递增）
 - [ ] 无头浏览器抽查交互链路（性格筛选菜单弹出/点选/返回、队伍跟随切换/回落提示、形态切换）
 - [ ] 新数据来源已在页面如实标注；无编造数据
 - [ ] 术语全为手游口径（第 2 节红线）

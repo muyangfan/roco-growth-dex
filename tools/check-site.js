@@ -352,5 +352,13 @@ d = renderPage(path.join(OUT, 'pets', 'banbanke', 'index.html'), '?scene=pve');
 ok(d.includes('357→347') && d.includes('475→462') && d.includes('594→577'),
   '壳线三阶蜕皮形态种族值差异如实标注');
 
+/* 3y. 技能石跨系学习机制说明（2026-12-04，官方《洛个明白》进阶攻略） */
+d = renderPage(path.join(OUT, 'pets', 'qilicao', 'index.html'), '?scene=pve');
+ok(d.includes('技能石机制') && d.includes('包括其他系别') && d.includes('奇丽草学光系') && d.includes('独立可学名单'),
+  '配套参考区渲染技能石跨系机制说明（官方例子 + 非全精灵可用）');
+d = renderPage(path.join(OUT, 'leaders', 'fengbaozhanquan', 'index.html'));
+ok(d.includes('stone-note') && d.includes('以游戏内技能石详情页为准'),
+  '首领页配套参考区同样渲染技能石机制说明');
+
 console.log(`PASS ${pass} / FAIL ${fail}`);
 process.exit(fail ? 1 : 0);
