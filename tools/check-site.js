@@ -522,5 +522,27 @@ d = renderPage(path.join(OUT, 'pets', 'shuilanlan', 'index.html'), '?scene=pve')
 ok(d.includes('水系血脉') && d.includes('火系血脉'),
   '水灵标注配置示例含两种血脉，印证血脉可改不写默认');
 
+/* 3af. NO.032-034 毛毛线补齐（2026-12-05 用户指出图鉴序号断档） */
+d = renderPage(path.join(OUT, 'pets', 'maomao', 'index.html'), '?scene=pve');
+ok(d.includes('NO.032') && d.includes('爬爬') && d.includes('化蝶（平常的样子）'),
+  '毛毛线三阶进化链完整渲染（NO.032→033→034）');
+ok(d.includes('随机进化') && d.includes('每一只毛毛'),
+  '化蝶四分支按官方《洛个明白》原文标注随机进化');
+d = renderPage(path.join(OUT, 'pets', 'maomao', 'index.html'), '?scene=pve&form=youmingyan');
+ok(d.includes('369') && d.includes('开朗'),
+  '化蝶幽冥眼形态页渲染种族 369 与专属性格结论');
+d = renderPage(path.join(OUT, 'pets', 'maomao', 'index.html'), '?scene=pve&form=miaomiao');
+ok(d.includes('366') && d.includes('固执'),
+  '化蝶喵喵形态页渲染种族 366 与物攻向固执结论');
+d = renderPage(path.join(OUT, 'pets', 'maomao', 'index.html'), '?scene=pve&form=qilihua');
+ok(d.includes('362') && d.includes('冷静'),
+  '化蝶奇丽花形态页渲染种族 362 与魔攻站场冷静结论');
+ok(d.includes('虫+萌') && d.includes('异说'),
+  '系别取一手虫+萌，百度百科虫+翼按 C 档异说标注');
+ok(d.includes('化茧'),
+  '全形态特性化茧一致标注');
+ok(d.includes('飞行 550'),
+  '化蝶飞行 550 骑乘档位录入伙伴能力卡');
+
 console.log(`PASS ${pass} / FAIL ${fail}`);
 process.exit(fail ? 1 : 0);
