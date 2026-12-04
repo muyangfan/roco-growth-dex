@@ -427,8 +427,22 @@ ok(d.includes('伙伴能力 · 战斗之外的差异'), '首领页同样可见�
 d = renderPage(path.join(OUT, 'pets', 'xuerongniao', 'index.html'), '?scene=pve&form=xiatian');
 ok(d.includes('伙伴能力 · 战斗之外的差异'), '形态页同样可见伙伴能力卡');
 d = renderPage(path.join(OUT, 'pets', 'dudubao', 'index.html'), '?scene=pve');
-ok(d.includes('本线暂未录入一手伙伴能力数据') && d.includes('以游戏内精灵详情'),
-  '无一手伙伴数据的线留白并指向游戏内，不臆测');
+ok(d.includes('复方汤剂') && d.includes('0.65–0.8 m') && d.includes('可骑乘'),
+  '嘟嘟煲伙伴能力：一手身高体重/复方汤剂/可骑乘，未收录档位如实留白');
+d = renderPage(path.join(OUT, 'pets', 'lversongshu', 'index.html'), '?scene=pve');
+ok(d.includes('普通系血脉') && d.includes('草地') && d.includes('雪地'),
+  '绿耳松鼠伙伴能力：一手亲和/抵触与普通系血脉');
+d = renderPage(path.join(OUT, 'pets', 'xiaolinggu', 'index.html'), '?scene=pve');
+ok(d.includes('20/秒') && d.includes('夜晚') && d.includes('晴天'),
+  '小灵菇线伙伴能力：一手省体 20/秒档与夜晚/晴天场地');
+
+/* 3ab. 全量覆盖：每条精灵线必须录入伙伴能力数据（新线接入时同步补录） */
+const petDirs = fs.readdirSync(path.join(OUT, 'pets'))
+  .filter(n => fs.statSync(path.join(OUT, 'pets', n)).isDirectory());
+const utilData = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'site', 'utility.json'), 'utf8'));
+petDirs.forEach(k => {
+  ok(!!(utilData.lines && utilData.lines[k]), `${k} 线已录入伙伴能力数据`);
+});
 
 console.log(`PASS ${pass} / FAIL ${fail}`);
 process.exit(fail ? 1 : 0);
