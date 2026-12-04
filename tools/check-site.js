@@ -548,7 +548,7 @@ ok(d.includes('飞行 550'),
  * 规则：1) 全站编号不得重复（同一精灵只属于一条线）；2) 已覆盖区块内部不得断档；
  * 3) 覆盖清单必须与 EXPECTED_BLOCKS 精确一致——扩量加线或撤线时必须显式更新此清单，
  *    防止序号断档再次被漏掉。 */
-const EXPECTED_BLOCKS = [[1, 84], [168, 170], [203, 204], [224, 225]]; // 扩量后在此登记新区块
+const EXPECTED_BLOCKS = [[1, 87], [168, 170], [203, 204], [224, 225]]; // 扩量后在此登记新区块
 const dexOwner = {};
 const lineDir = path.join(ROOT, 'data', 'site', 'lines');
 fs.readdirSync(lineDir).filter(f => f.endsWith('.json')).forEach(f => {
@@ -570,7 +570,7 @@ nums.slice(1).forEach(n => {
 if (nums.length) blocks.push([start, prev]);
 ok(JSON.stringify(blocks) === JSON.stringify(EXPECTED_BLOCKS),
   `图鉴编号覆盖区块应为 ${JSON.stringify(EXPECTED_BLOCKS)}，实际 ${JSON.stringify(blocks)}（扩量后更新 EXPECTED_BLOCKS）`);
-ok(nums.length === 91, `图鉴编号总数应为 91（37 线），实际 ${nums.length}`);
+ok(nums.length === 94, `图鉴编号总数应为 94（38 线），实际 ${nums.length}`);
 
 /* 3ah. NO.054-058 小灵面线 + 梦游线（2026-12-05 扩量：时间分支进化 + 双地区形态） */
 d = renderPage(path.join(OUT, 'pets', 'xiaolingmian', 'index.html'), '?scene=pve');
@@ -797,6 +797,17 @@ ok(d.includes('捆缚') && d.includes('虫茧') && d.includes('翅刃'),
 d = renderPage(path.join(OUT, 'leaders', 'nwangfeng', 'index.html'));
 ok(d.includes('女王蜂') && d.includes('虫群突袭') && d.includes('364'),
   '女王蜂首领页渲染 364 与特性升级（虫系队友攻防速 +15%）');
+
+/* 3as. NO.085-087 小夜线（2026-12-05 扩量：恶系雌性专属嫁祸吸血循环） */
+d = renderPage(path.join(OUT, 'pets', 'xiaoye', 'index.html'));
+ok(d.includes('NO.085') && d.includes('NO.086') && d.includes('NO.087') && d.includes('嫁祸'),
+  '小夜线三阶进化链完整渲染（NO.085→086→087）与特性嫁祸');
+d = renderPage(path.join(OUT, 'pets', 'xiaoye', 'index.html'), '?scene=pvp');
+ok(d.includes('贪婪') && d.includes('下注') && d.includes('撕咬') && d.includes('蝙蝠'),
+  'PVP 结论：嫁祸残血连击吸血循环（下注自损掉血 + 蝙蝠吸血拉回）');
+d = renderPage(path.join(OUT, 'pets', 'xiaoye', 'index.html'), '?scene=pve');
+ok(d.includes('力量增效') && d.includes('开朗'),
+  'PVE 结论：开朗物攻速攻（力量增效+100% 叠攻 + 下注残血威力+100）');
 
 console.log(`PASS ${pass} / FAIL ${fail}`);
 process.exit(fail ? 1 : 0);
