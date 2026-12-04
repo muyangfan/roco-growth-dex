@@ -2,7 +2,7 @@
 
 > 交接人：木央氾（原需求方）
 > 文档日期：2026-12-03
-> 最近更新：2026-12-04 19:30 — 已接入 13 条线 / 12 首领页 / 26 页，校验 **92/92 全绿**；**双平台正式上线**：GitHub Pages `https://muyangfan.github.io/roco-growth-dex/` + Cloudflare Pages `https://roco-growth-dex.pages.dev/`，push 后两边自动更新。本地预览服务已关闭，接手后按需重启。
+> 最近更新：2026-12-04 19:30 — 已接入 13 条线 / 12 首领页 / 26 页，校验 **99/99 全绿**；**双平台正式上线**：GitHub Pages `https://muyangfan.github.io/roco-growth-dex/` + Cloudflare Pages `https://roco-growth-dex.pages.dev/`，push 后两边自动更新。本地预览服务已关闭，接手后按需重启。
 > 接手前必读：第 2 节（内容红线）、第 6 节（接入 SOP）、第 9 节（工具链命令）为硬性要求，改任何内容前先通读。
 
 ---
