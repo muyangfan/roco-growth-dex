@@ -28,6 +28,12 @@ const lines = lineFiles.map(f => JSON.parse(fs.readFileSync(path.join(LINES_DIR,
 /* 伙伴能力与个体差异：全局机制口径 + 逐线一手数据（战斗结论之外的维度） */
 const utilityPath = path.join(SITE_DATA, 'utility.json');
 const utility = JSON.parse(fs.readFileSync(utilityPath, 'utf8'));
+/* 30 性格表：nature → 增减方向（data/spirits.json 一手），用于校验所有配置的映射正确性 */
+const spiritsData = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'spirits.json'), 'utf8'));
+const NATURE_ARR = Array.isArray(spiritsData.natures) ? spiritsData.natures : Object.values(spiritsData.natures);
+const NATURE_MAP = {};
+NATURE_ARR.forEach(x => { NATURE_MAP[x.name] = { plus: x.plus, minus: x.minus }; });
+const STATS6 = ['hp', 'atk', 'def', 'spa', 'spd', 'spe'];
 /* 按官方图鉴编号排序（取每条线第一阶编号） */
 lines.sort((a, b) =>
   parseInt(String(a.chain[0].no).replace(/\D/g, ''), 10) -
@@ -43,6 +49,20 @@ function needCfgFields(cfg, who) {
     if (cfg[k] === undefined) errors.push(`${who} 缺少 cfg.${k}`);
   });
   if (cfg.adds && cfg.adds.length > 3) errors.push(`${who} adds 超过 3 条（随机加成最多 3 条）`);
+  /* 计算机制硬校验：增减方向必须与 30 性格表一致；落点合法、不重复、不与减益重合 */
+  const n = NATURE_MAP[cfg.nature];
+  if (n) {
+    if (cfg.plus !== n.plus || cfg.minus !== n.minus)
+      errors.push(`${who}: ${cfg.nature} 增减写错（应为 ${n.plus}↑${n.minus}↓，实际 ${cfg.plus}↑${cfg.minus}↓）`);
+  } else if (cfg.nature) {
+    errors.push(`${who}: 性格「${cfg.nature}」不在 30 性格表`);
+  }
+  (cfg.adds || []).forEach(a => {
+    if (!STATS6.includes(a)) errors.push(`${who}: adds 含非法属性键 ${a}`);
+  });
+  if (cfg.adds && new Set(cfg.adds).size !== cfg.adds.length) errors.push(`${who}: adds 有重复`);
+  if (cfg.adds && cfg.adds.includes(cfg.minus))
+    errors.push(`${who}: adds 与性格减益重合（${cfg.minus}），随机加成落在被减属性上会被抵消`);
 }
 lines.forEach(l => {
   REQUIRED_LINE.forEach(k => { if (l[k] === undefined) errors.push(`${l.key || '?'} 缺少字段 ${k}`); });
@@ -60,7 +80,13 @@ lines.forEach(l => {
       arr.forEach((x, i) => {
         if (!x.nature || !STATS.includes(x.plus) || !STATS.includes(x.minus) || !x.why)
           errors.push(`${l.key}.natureRank.${sc}[${i}] 缺少 nature/plus/minus/why 或属性键非法`);
+        const n = NATURE_MAP[x.nature];
+        if (x.nature && !n) errors.push(`${l.key}.natureRank.${sc}[${i}] 性格「${x.nature}」不在 30 性格表`);
+        else if (n && (x.plus !== n.plus || x.minus !== n.minus))
+          errors.push(`${l.key}.natureRank.${sc}[${i}]: ${x.nature} 增减写错（应为 ${n.plus}↑${n.minus}↓）`);
       });
+      if (new Set(arr.map(x => x.nature)).size !== arr.length)
+        errors.push(`${l.key}.natureRank.${sc} 内性格重复`);
       const best = sc === 'pve' ? l.pve.nature : l.pvp[0].nature;
       if (arr[0].nature !== best)
         errors.push(`${l.key}.natureRank.${sc}[0]（${arr[0].nature}）必须等于该场景推荐性格（${best}）`);
@@ -71,6 +97,32 @@ lines.forEach(l => {
     if (ld.inherit === false) {
       if (!ld.cfg || !ld.choice || !ld.pageNotice) errors.push(`${l.key} 首领 ${ld.key}（非继承型）缺少 cfg/choice/pageNotice`);
       if (ld.cfg) needCfgFields(ld.cfg, `${l.key}.${ld.key}.cfg`);
+    }
+  });
+  /* 形态校验：配置走同一套硬校验；形态独立 Top3 的第 1 名必须等于该形态该场景结论 */
+  (l.forms || []).forEach(fm => {
+    if (!fm.key || !fm.name || !fm.pve || !fm.pvp) {
+      errors.push(`${l.key} 形态 ${fm.key || '?'} 缺少 key/name/pve/pvp`);
+      return;
+    }
+    needCfgFields(fm.pve, `${l.key}.form:${fm.key}.pve`);
+    needCfgFields(fm.pvp, `${l.key}.form:${fm.key}.pvp`);
+    if (fm.natureRank) {
+      ['pve', 'pvp'].forEach(sc => {
+        const arr = fm.natureRank[sc];
+        if (!Array.isArray(arr) || arr.length !== 3) { errors.push(`${l.key}.form:${fm.key}.natureRank.${sc} 必须为 3 条`); return; }
+        arr.forEach((x, i) => {
+          const n = NATURE_MAP[x.nature];
+          if (x.nature && !n) errors.push(`${l.key}.form:${fm.key}.natureRank.${sc}[${i}] 性格「${x.nature}」不在 30 性格表`);
+          else if (n && (x.plus !== n.plus || x.minus !== n.minus))
+            errors.push(`${l.key}.form:${fm.key}.natureRank.${sc}[${i}]: ${x.nature} 增减写错（应为 ${n.plus}↑${n.minus}↓）`);
+          if (!x.why) errors.push(`${l.key}.form:${fm.key}.natureRank.${sc}[${i}] 缺少 why`);
+        });
+        if (new Set(arr.map(x => x.nature)).size !== arr.length)
+          errors.push(`${l.key}.form:${fm.key}.natureRank.${sc} 内性格重复`);
+        if (arr[0].nature !== fm[sc].nature)
+          errors.push(`${l.key}.form:${fm.key}.natureRank.${sc}[0]（${arr[0].nature}）必须等于形态结论（${fm[sc].nature}）`);
+      });
     }
   });
 });

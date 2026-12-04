@@ -275,8 +275,8 @@
         "minus": "spa",
         "adds": [
           "hp",
-          "spa",
-          "spd"
+          "spd",
+          "def"
         ],
         "skills": [
           "魔法增效",
