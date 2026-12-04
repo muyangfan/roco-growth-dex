@@ -2,7 +2,7 @@
 
 > 交接人：木央氾（原需求方）
 > 文档日期：2026-12-03
-> 最近更新：2026-12-04 19:40 — 已接入 15 条线 / 13 首领页 / 29 页，校验 **110/110 全绿**；**双平台正式上线**：GitHub Pages `https://muyangfan.github.io/roco-growth-dex/` + Cloudflare Pages `https://roco-growth-dex.pages.dev/`，push 后两边自动更新。本地预览服务已关闭，接手后按需重启。
+> 最近更新：2026-12-04 19:50 — 已接入 16 条线 / 14 首领页 / 31 页，校验 **117/117 全绿**；**双平台正式上线**：GitHub Pages `https://muyangfan.github.io/roco-growth-dex/` + Cloudflare Pages `https://roco-growth-dex.pages.dev/`，push 后两边自动更新。本地预览服务已关闭，接手后按需重启。
 > 接手前必读：第 2 节（内容红线）、第 6 节（接入 SOP）、第 9 节（工具链命令）为硬性要求，改任何内容前先通读。
 
 ---
@@ -181,7 +181,7 @@ node tools/serve-site.js          # 本地预览 http://127.0.0.1:8090/（可传
 
 ## 11. 待办路线图
 
-1. **扩量**：官方图鉴 468 只（名录在 `build/spirits_research.json`，含 baseStats），当前已接 15 条线（NO.001-010、012-031、035-038、203-204、224-225）。按第 6 节 SOP 逐线接入，下一段从 **NO.039 矿晶虫 / NO.041 晶石蜗**起；NO.011 鸭吉吉与 NO.032 毛毛（35级四分支形态）因单体多形态待查证充分后再补。
+1. **扩量**：官方图鉴 468 只（名录在 `build/spirits_research.json`，含 baseStats），当前已接 16 条线（NO.001-011、012-031、035-038、203-204、224-225）。按第 6 节 SOP 逐线接入，下一段从 **NO.039 矿晶虫 / NO.041 晶石蜗**起；NO.011 鸭吉吉与 NO.032 毛毛（35级四分支形态）因单体多形态待查证充分后再补。
 2. **上线**：
    - **已完成（2026-12-04）**：站点已通过 WorkBuddy 内置发布能力上线，分享链接 `https://roco-growth-dex.app.workbuddy.host/?sharecode=WVCAUXUPYB`（当前可用于手机/电脑访问；分享码链接请勿公开传播）。后续本地内容更新后，需重新发布才会同步到线上。
    - **规划中（双平台正式托管，已与需求方对齐方案）**：同一仓库，Cloudflare Pages（主力，国内访问稳）+ GitHub Pages（备用镜像）同时挂；Cloudflare Pages 连仓库，构建命令 `node tools/build-site.js`，输出目录 `site`；GitHub Pages 用 GitHub Actions 跑同一构建命令。

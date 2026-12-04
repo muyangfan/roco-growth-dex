@@ -275,5 +275,17 @@ ok(d.includes('能量守恒') && d.includes('垂死反击'), '小鼠獭 PVP 防�
 ok(d.includes('慎重'), '小鼠獭 PVP 推荐慎重');
 ok(d.includes('异说如实标注'), '保守派阈值异说如实标注');
 
+/* 3s. 鸭吉吉线（NO.011，普通，单体+首领鸭吉吉国王） */
+d = renderPage(path.join(OUT, 'pets', 'yajiji', 'index.html'), '?scene=pve');
+ok(d.includes('NO.011') && d.includes('鸭吉吉国王'), '鸭吉吉链条编号与首领名');
+ok(d.includes('固执') && d.includes('挺起胸脯') && d.includes('吨位压制'), '鸭吉吉 PVE 固执 + 特性 + 吨位压制');
+ok(d.includes('图鉴暂无鸭吉吉线官方配置'), '鸭吉吉如实标注无官方配置');
+ok(d.includes('形态种族值差异如实标注'), '多形态种族差异如实标注');
+d = renderPage(path.join(OUT, 'pets', 'yajiji', 'index.html'), '?scene=pvp');
+ok(d.includes('乘风') && d.includes('开朗'), '鸭吉吉 PVP 先手流与开朗');
+ok(d.includes('异说如实标注'), '魔攻辅C异说如实标注');
+d = renderPage(path.join(OUT, 'leaders', 'yajijiguowang', 'index.html'));
+ok(d.includes('鸭吉吉国王') && d.includes('金色传说'), '鸭吉吉国王首领页信物标注');
+
 console.log(`PASS ${pass} / FAIL ${fail}`);
 process.exit(fail ? 1 : 0);
