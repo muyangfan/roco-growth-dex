@@ -9,12 +9,18 @@
 
 | 项 | 状态 | 说明 |
 |---|---|---|
-| 本地 git 仓库 | 已初始化 | 首次提交见本文末尾 |
-| GitHub 账号 | **待需求方提供/授权** | 需要建仓库并推送代码 |
-| Cloudflare 账号 | **待需求方提供/授权** | 需要导入仓库开启 Pages |
-| 站点源码 | 就绪 | `data/site/` + `web/site-template/` + `tools/build-site.js` |
-| CI 工作流 | 已写 | `.github/workflows/deploy-pages.yml` |
-| `.gitignore` | 已写 | 排除 dist / node_modules / build/python / 参考资料等约 2.2GB |
+| 本地 git 仓库 | ✅ 已初始化 | 首次提交 `a69cfed`（2026-12-04） |
+| GitHub 账号 | ✅ 已确认：`muyangfan` | 连接器已激活，但**无建仓库权限**（403） |
+| GitHub 仓库 | ✅ 已创建 | `https://github.com/muyangfan/roco-growth-dex`（Public） |
+| 代码推送 | ✅ 已完成 | 首次提交 `a69cfed` 已推送，139 个远端对象 |
+| GitHub Pages | ✅ 已上线 | `https://muyangfan.github.io/roco-growth-dex/`（Actions 构建成功，首页/详情页/首领页均 200） |
+| Cloudflare 账号 | ⏳ 待授权 | 需导入仓库开启 Pages（备用镜像） |
+| 站点源码 | ✅ 就绪 | `data/site/` + `web/site-template/` + `tools/build-site.js` |
+| CI 工作流 | ✅ 已写 | `.github/workflows/deploy-pages.yml` |
+| `.gitignore` | ✅ 已写 | 排除 dist / node_modules / build/python / 参考资料等约 2.2GB |
+
+> 权限说明：WorkBuddy GitHub 连接器为只读集成——`get_me` / `search_repositories` 可用，`create_repository` 返回 403。
+> 因此仓库创建必须由账号主人在 github.com 网页端完成；仓库建好后可用连接器推送文件，或在本地执行 `git push`。
 
 ---
 
