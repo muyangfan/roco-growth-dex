@@ -230,7 +230,7 @@
     return '<div class="vbox refbox"><div class="k">④ 配套参考 · 技能搭配</div>' +
       '<div class="ref-line"><span class="ref-label">技能</span>' +
       skills.map(function (s) { return '<span class="skill"><b>' + esc(s) + '</b></span>'; }).join('') + '</div>' +
-      '<div class="ref-note stone-note">技能石机制（官方《洛个明白》进阶攻略）：可让精灵主动学会对应技能，<b>包括其他系别</b>（官方示例：草系奇丽草学光系「闪光」）；但每颗技能石有独立可学名单，并非所有精灵都能使用，具体以游戏内技能石详情页为准。</div>' +
+      '<div class="ref-note stone-note">拓展技能的两条官方途径（《洛个明白》进阶攻略）：<b>技能石</b>可让精灵主动学会对应技能，<b>包括其他系别</b>（官方示例：草系奇丽草学光系「闪光」），但每颗技能石有独立可学名单，并非所有精灵都能用；<b>血脉秘药</b>可修改精灵血脉属性、解锁不同系别的血脉技能（如把火系血脉改为草系以反制水系）。具体可学范围以游戏内当前详情页为准。</div>' +
       '<div class="ref-note">' + esc(note) + '</div></div>';
   }
 

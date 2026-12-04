@@ -354,11 +354,39 @@ ok(d.includes('357→347') && d.includes('475→462') && d.includes('594→577')
 
 /* 3y. 技能石跨系学习机制说明（2026-12-04，官方《洛个明白》进阶攻略） */
 d = renderPage(path.join(OUT, 'pets', 'qilicao', 'index.html'), '?scene=pve');
-ok(d.includes('技能石机制') && d.includes('包括其他系别') && d.includes('奇丽草学光系') && d.includes('独立可学名单'),
-  '配套参考区渲染技能石跨系机制说明（官方例子 + 非全精灵可用）');
+ok(d.includes('拓展技能的两条官方途径') && d.includes('包括其他系别') && d.includes('奇丽草学光系') && d.includes('独立可学名单'),
+  '配套参考区渲染技能石跨系说明（官方例子 + 非全精灵可用）');
+ok(d.includes('血脉秘药') && d.includes('修改精灵血脉属性') && d.includes('解锁不同系别的血脉技能'),
+  '配套参考区渲染血脉秘药跨系说明（官方机制）');
 d = renderPage(path.join(OUT, 'leaders', 'fengbaozhanquan', 'index.html'));
-ok(d.includes('stone-note') && d.includes('以游戏内技能石详情页为准'),
-  '首领页配套参考区同样渲染技能石机制说明');
+ok(d.includes('stone-note') && d.includes('以游戏内当前详情页为准'),
+  '首领页配套参考区同样渲染两条跨系机制说明');
+
+/* 3z. 补齐三条线（2026-12-04）：丢丢线 / 绿耳松鼠线 / 嘟嘟煲线 */
+d = renderPage(path.join(OUT, 'pets', 'diudiu', 'index.html'), '?scene=pve');
+ok(d.includes('NO.044') && d.includes('NO.046') && d.includes('卡瓦重') && d.includes('诈死'),
+  '丢丢线 PVE 三阶编号/终态/特性按图鉴一手');
+ok(d.includes('开朗') && d.includes('筛管奔流') && d.includes('火山附近的样子') && d.includes('不建形态切换'),
+  '丢丢线开朗先手 + 一手火山形态口径 + 社区三形态分歧如实标注');
+d = renderPage(path.join(OUT, 'pets', 'diudiu', 'index.html'), '?scene=pvp');
+ok(d.includes('力量增效') && d.includes('摇篮曲') && d.includes('丰饶') && d.includes('性格推荐排行 · Top3'),
+  '丢丢线 PVP 一手技能配招 + Top3 排行卡');
+d = renderPage(path.join(OUT, 'pets', 'lversongshu', 'index.html'), '?scene=pve');
+ok(d.includes('NO.049') && d.includes('NO.051') && d.includes('囤积') && d.includes('抓挠'),
+  '绿耳松鼠线 PVE 三阶编号/特性/能量循环技能');
+ok(d.includes('开朗') && d.includes('555') && d.includes('576') && d.includes('异说'),
+  '绿耳松鼠种族值取图鉴 555 + 社区 576 异说如实标注');
+d = renderPage(path.join(OUT, 'pets', 'lversongshu', 'index.html'), '?scene=pvp');
+ok(d.includes('无畏之心') && d.includes('冲撞') && d.includes('锐利眼神'),
+  '绿耳松鼠 PVP 抗伤配招（含技能石锐利眼神）');
+d = renderPage(path.join(OUT, 'pets', 'dudubao', 'index.html'), '?scene=pve');
+ok(d.includes('NO.052') && d.includes('NO.053') && d.includes('复方汤剂') && d.includes('毒系'),
+  '嘟嘟煲线两阶编号/特性 + 属性按图鉴取毒');
+ok(d.includes('冷静') && d.includes('以毒攻毒') && d.includes('性格推荐排行 · Top3'),
+  '嘟嘟煲 PVE 冷静魔攻流 + Top3 排行卡');
+d = renderPage(path.join(OUT, 'pets', 'dudubao', 'index.html'), '?scene=pvp');
+ok(d.includes('毒雾') && d.includes('鸩毒') && d.includes('激怒') && d.includes('炎枪'),
+  '嘟嘟煲 PVP 中毒消耗流 + 跨系技能石如实标注');
 
 console.log(`PASS ${pass} / FAIL ${fail}`);
 process.exit(fail ? 1 : 0);
