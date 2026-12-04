@@ -548,7 +548,7 @@ ok(d.includes('飞行 550'),
  * 规则：1) 全站编号不得重复（同一精灵只属于一条线）；2) 已覆盖区块内部不得断档；
  * 3) 覆盖清单必须与 EXPECTED_BLOCKS 精确一致——扩量加线或撤线时必须显式更新此清单，
  *    防止序号断档再次被漏掉。 */
-const EXPECTED_BLOCKS = [[1, 91], [168, 170], [203, 204], [224, 225]]; // 扩量后在此登记新区块
+const EXPECTED_BLOCKS = [[1, 94], [168, 170], [203, 204], [224, 225]]; // 扩量后在此登记新区块
 const dexOwner = {};
 const lineDir = path.join(ROOT, 'data', 'site', 'lines');
 fs.readdirSync(lineDir).filter(f => f.endsWith('.json')).forEach(f => {
@@ -570,7 +570,7 @@ nums.slice(1).forEach(n => {
 if (nums.length) blocks.push([start, prev]);
 ok(JSON.stringify(blocks) === JSON.stringify(EXPECTED_BLOCKS),
   `图鉴编号覆盖区块应为 ${JSON.stringify(EXPECTED_BLOCKS)}，实际 ${JSON.stringify(blocks)}（扩量后更新 EXPECTED_BLOCKS）`);
-ok(nums.length === 98, `图鉴编号总数应为 98（39 线），实际 ${nums.length}`);
+ok(nums.length === 101, `图鉴编号总数应为 101（41 线），实际 ${nums.length}`);
 
 /* 3ah. NO.054-058 小灵面线 + 梦游线（2026-12-05 扩量：时间分支进化 + 双地区形态） */
 d = renderPage(path.join(OUT, 'pets', 'xiaolingmian', 'index.html'), '?scene=pve');
@@ -819,6 +819,23 @@ ok(d.includes('润泽') && d.includes('泡沫幻影') && d.includes('乘风'),
 d = renderPage(path.join(OUT, 'pets', 'guaiguaihu', 'index.html'), '?form=heiyu&scene=pvp');
 ok(d.includes('黑羽夫人') && d.includes('孤傲') && d.includes('栽赃'),
   '黑羽夫人形态页渲染恶血脉分支特性孤傲与栽赃重炮');
+
+d = renderPage(path.join(OUT, 'pets', 'chuitouguan', 'index.html'));
+ok(d.includes('NO.092') && d.includes('锤头鹳') && d.includes('快锤'),
+  '锤头鹳页渲染编号 NO.092 与特性快锤');
+d = renderPage(path.join(OUT, 'pets', 'chuitouguan', 'index.html'), '?scene=pve');
+ok(d.includes('风矢') && d.includes('潮涌') && d.includes('乘胜追击'),
+  'PVE 结论：迅捷双枪 + 乘胜追击滚雪球 + 水炮能耗递减收割');
+d = renderPage(path.join(OUT, 'pets', 'chuitouguan', 'index.html'), '?scene=pvp');
+ok(d.includes('咆哮') && d.includes('恶意逃离') && d.includes('开朗'),
+  'PVP 结论：迅捷消耗反制流（咆哮压制 + 恶意逃离能耗惩罚）');
+
+d = renderPage(path.join(OUT, 'pets', 'lcaojingling', 'index.html'));
+ok(d.includes('NO.093') && d.includes('绿草精灵') && d.includes('木桶戏法') && d.includes('NO.094'),
+  '绿草精灵页渲染 NO.093→094 两阶进化链与特性木桶戏法');
+d = renderPage(path.join(OUT, 'pets', 'lcaojingling', 'index.html'), '?scene=pvp');
+ok(d.includes('超维投射') && d.includes('多维击打') && d.includes('移花接木'),
+  'PVP 结论：星陨滚雪球接力流（超维投射铺 4 层 + 多维击打按层数连击）');
 
 console.log(`PASS ${pass} / FAIL ${fail}`);
 process.exit(fail ? 1 : 0);
