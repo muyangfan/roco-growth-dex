@@ -212,5 +212,34 @@ svg.radar{width:100%;max-width:520px;height:auto;overflow:visible}
 .ref-note{font-size:11px;color:var(--sub);line-height:1.6}
 .stone-note{margin:-1px 0 7px;padding:6px 9px;border-left:2px solid #6a5a35;background:#26251f;border-radius:0 4px 4px 0}
 .stone-note b{color:#cdb56a;font-weight:normal}
+/* 伙伴能力 · 战斗之外的个体差异 */
+.util-card{margin-top:14px}
+.util-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:8px}
+.u-item{background:var(--panel2);border:1px solid #454547;border-radius:8px;padding:8px 11px;display:flex;gap:10px;align-items:flex-start}
+.u-item .k{font-size:11px;color:var(--sub);min-width:66px;flex:none;padding-top:2px}
+.u-item .v{font-size:11.5px;color:#ddd8cf;line-height:1.55}
+.u-empty{grid-column:1/-1;font-size:11.5px;color:var(--sub);background:var(--panel2);border:1px dashed #555;border-radius:8px;padding:10px 12px}
+.u-pill{display:inline-block;font-size:11px;border:1px solid #555;border-radius:12px;padding:2px 9px;margin:0 5px 4px 0;color:#d8d4cc;background:#2f2f31}
+.u-pill.ride{border-color:#6d8fb0;color:#9fc7e8}
+.u-pill.good{border-color:#4e7d55;color:#8fd0a0}
+.u-pill.bad{border-color:#875355;color:#e59b9b}
+.u-pill.gold{border-color:var(--gold);color:var(--gold2);background:#3a3016}
+.u-note{font-size:11px;color:var(--sub);line-height:1.65;margin-top:8px;padding:7px 10px;background:#262628;border-left:2px solid #5a5a5c;border-radius:0 4px 4px 0}
+.u-note.gold-note{border-left-color:var(--gold);background:#2b281d}
+.u-note.warn-note{border-left-color:#c07b3a;background:#2e2620}
+.util-details{margin-top:9px;font-size:11px;color:var(--sub)}
+.util-details summary{cursor:pointer;color:#cdb56a;padding:5px 0;user-select:none}
+.util-details[open] summary{margin-bottom:7px}
+.mech-list{margin-bottom:8px}
+.mech-row{display:flex;gap:8px;align-items:baseline;padding:4px 0;border-bottom:1px solid #3a3a3c;line-height:1.6}
+.mech-row b{color:#d8d4cc;min-width:76px;flex:none}
+.mech-row span{flex:1}
+.mech-row .grade{display:inline-block;font-size:10px;color:#8fd0a0;border:1px solid #4e7d55;border-radius:4px;padding:0 5px;min-width:18px;text-align:center;flex:none}
+.sp-title{font-size:11px;color:var(--gold);margin:8px 0 4px}
+.sp-row{display:flex;gap:9px;align-items:baseline;padding:3px 0;font-size:11px;line-height:1.5}
+.sp-row b{color:#d8d4cc;min-width:66px;flex:none}
+.sp-row .rate{color:#cdb56a;min-width:54px;flex:none}
+.u-src{font-size:10.5px;color:#777;margin-top:9px;line-height:1.6}
+.u-src a{color:#8ec5ff;text-decoration:none}
 .foot{text-align:center;color:#666;font-size:10.5px;margin-top:14px;line-height:1.7}
 @media(max-width:900px){.card,.verdict{min-width:100%}}

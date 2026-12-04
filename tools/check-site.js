@@ -71,6 +71,7 @@ function renderPage(pageFile, search) {
     getElementById(id) {
       if (id === 'main') return {
         set innerHTML(v) { store.main = v; }, get innerHTML() { return store.main; },
+        insertAdjacentHTML(pos, v) { if (pos === 'beforeend') store.main += v; },
         querySelectorAll(s) { return findBySel(store.main, s); }
       };
       return { innerHTML: '', value: '', querySelectorAll() { return []; } };
@@ -131,7 +132,9 @@ ok(d.includes('开朗'), '迪莫推荐开朗');
 ok(d.includes('性格推荐排行 · Top3'), 'PVE 页含性格排行卡');
 ok(d.includes('当前推荐') && d.includes('备选'), '排行卡有当前推荐与备选标签');
 ok(d.includes('非官方排名') && !d.includes('使用率统计无关'), '排行卡注明非官方排名（使用率说明已删）');
-ok(!/nr-row[^>]*>[\s\S]*?\d+\.\d+\s*%/.test(d), '排行卡不展示使用率百分比');
+/* 只在 nr-row 行内判定，避免跨区块误命中伙伴能力卡的特长概率 */
+const nrRows = d.split('<div class="nr-row').slice(1).map(x => x.split('</div></div>')[0]);
+ok(nrRows.every(x => !/\d+\.\d+\s*%/.test(x)), '排行卡不展示使用率百分比');
 d = renderPage(path.join(OUT, 'pets', 'dimo', 'index.html'), '?scene=pvp&sel=0');
 ok(d.includes('固执') && d.includes('天真'), '迪莫 PVP 排行第 2/3 名');
 d = renderPage(path.join(OUT, 'pets', 'dimo', 'index.html'), '?scene=pve');
@@ -387,6 +390,45 @@ ok(d.includes('冷静') && d.includes('以毒攻毒') && d.includes('性格推�
 d = renderPage(path.join(OUT, 'pets', 'dudubao', 'index.html'), '?scene=pvp');
 ok(d.includes('毒雾') && d.includes('鸩毒') && d.includes('激怒') && d.includes('炎枪'),
   '嘟嘟煲 PVP 中毒消耗流 + 跨系技能石如实标注');
+
+/* 3aa. 伙伴能力与个体差异（2026-12-04）：社区三档采纳 + 一手骑乘/体型/血脉/特长 */
+d = renderPage(path.join(OUT, 'pets', 'huzhuquan', 'index.html'), '?scene=pve');
+ok(d.includes('伙伴能力 · 战斗之外的差异') && d.includes('1.13–1.62 m') && d.includes('专注力'),
+  '音速犬线渲染伙伴能力卡：一手身高体重与特性');
+ok(d.includes('游泳') && d.includes('亲和地形') && d.includes('草地') && d.includes('岩浆') && d.includes('抵触地形'),
+  '音速犬线渲染骑乘方式与一手亲和/抵触地形');
+ok(d.includes('疾行') && d.includes('个体随机') && d.includes('不是每只都有'),
+  '官方疾行实例按个体随机标注，未写成固定能力');
+ok(d.includes('血脉秘药') && d.includes('特长池（个体随机）') && d.includes('骑乘规则') && d.includes('精灵觉醒'),
+  '通用机制区渲染特长池/血脉/骑乘/觉醒官方口径');
+d = renderPage(path.join(OUT, 'pets', 'huohua', 'index.html'), '?scene=pve');
+ok(d.includes('一手飞行 47 只名单未收录火神') && d.includes('C 档仅作异说'),
+  '火神飞行骑乘社区说法按 C 档异说标注，不进结论');
+d = renderPage(path.join(OUT, 'pets', 'shuilanlan', 'index.html'), '?scene=pve');
+ok(d.includes('一手游泳 44 只名单收录水灵') && d.includes('B 档采纳'),
+  '水灵水域骑乘按 B 档机制核验后采纳并标注');
+d = renderPage(path.join(OUT, 'pets', 'diudiu', 'index.html'), '?scene=pve');
+ok(d.includes('异地形态') && d.includes('雪山附近的样子') && d.includes('草系和冰系'),
+  '卡瓦重异地形态按官方原文渲染，注明非异色');
+d = renderPage(path.join(OUT, 'pets', 'xiaoshuola', 'index.html'), '?scene=pve');
+ok(d.includes('游泳 1200') && d.includes('顶级档位'),
+  '卷胡巨獭水域速度取一手 1200 档');
+d = renderPage(path.join(OUT, 'pets', 'xuerongniao', 'index.html'), '?scene=pve');
+ok(d.includes('飞行 600') && d.includes('B 档采纳'),
+  '岚鸟飞行速度取一手 600 档，社区跑图结论按 B 档采纳');
+d = renderPage(path.join(OUT, 'pets', 'shifuxi', 'index.html'), '?scene=pve');
+ok(d.includes('攀爬 520') && d.includes('地形通过能力'),
+  '石冠王蜥攀爬能力按一手档位渲染，未写成战斗强度');
+d = renderPage(path.join(OUT, 'pets', 'qilicao', 'index.html'), '?scene=pve');
+ok(d.includes('首领血脉') && d.includes('临时进化为奇丽果'),
+  '奇丽花首领血脉机制按官方原文渲染');
+d = renderPage(path.join(OUT, 'leaders', 'fengbaozhanquan', 'index.html'));
+ok(d.includes('伙伴能力 · 战斗之外的差异'), '首领页同样可见伙伴能力卡');
+d = renderPage(path.join(OUT, 'pets', 'xuerongniao', 'index.html'), '?scene=pve&form=xiatian');
+ok(d.includes('伙伴能力 · 战斗之外的差异'), '形态页同样可见伙伴能力卡');
+d = renderPage(path.join(OUT, 'pets', 'dudubao', 'index.html'), '?scene=pve');
+ok(d.includes('本线暂未录入一手伙伴能力数据') && d.includes('以游戏内精灵详情'),
+  '无一手伙伴数据的线留白并指向游戏内，不臆测');
 
 console.log(`PASS ${pass} / FAIL ${fail}`);
 process.exit(fail ? 1 : 0);

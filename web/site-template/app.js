@@ -234,6 +234,68 @@
       '<div class="ref-note">' + esc(note) + '</div></div>';
   }
 
+  /* 伙伴能力 · 战斗之外的个体差异
+   * 数据来自 data/site/utility.json：官方《洛个明白》定机制，一手图鉴定逐精灵数值。
+   * 社区结论按 A（可验证）/ B（机制核验后采纳）/ C（仅异说）三档处理。 */
+  function utilItem(k, v) {
+    return '<div class="u-item"><span class="k">' + esc(k) + '</span><span class="v">' + v + '</span></div>';
+  }
+  function pillTags(arr, cls) {
+    return (arr || []).map(function (x) {
+      return '<span class="' + (cls || 'u-pill') + '">' + esc(x) + '</span>';
+    }).join('');
+  }
+  function utilityCard() {
+    var U = P.utility || {};
+    var u = P.utilityLine;
+    var ride = (u && u.ride) || {};
+    var speeds = ride.speeds || {};
+    var speedHtml = Object.keys(speeds).map(function (m) {
+      return '<span class="u-pill gold">' + esc(m) + ' ' + speeds[m] + '</span>';
+    }).join('');
+    var items = '';
+    if (u && (u.height || u.weight))
+      items += utilItem('体型', esc([u.height, u.weight].filter(Boolean).join(' · ')));
+    if (u && u.trait) items += utilItem('特性', esc(u.trait));
+    if (ride.modes && ride.modes.length)
+      items += utilItem('骑乘方式', pillTags(ride.modes, 'u-pill ride'));
+    if (speedHtml) items += utilItem('一手速度档', speedHtml);
+    if (ride.stamina !== undefined) items += utilItem('体力消耗', '<span class="u-pill">' + ride.stamina + ' / 秒</span>');
+    if (u && u.affinity && u.affinity.length) items += utilItem('亲和地形', pillTags(u.affinity, 'u-pill good'));
+    if (u && u.aversion && u.aversion.length) items += utilItem('抵触地形', pillTags(u.aversion, 'u-pill bad'));
+    if (u && u.blood) items += utilItem('血脉', esc(u.blood));
+    if (u && u.altForms) items += utilItem('异地形态', esc(u.altForms));
+    if (!items) items = '<div class="u-empty">本线暂未录入一手伙伴能力数据；以下为官方通用机制，具体数值以游戏内精灵详情与骑乘面板为准。</div>';
+
+    var specialty = (U.specialties || []).map(function (s) {
+      return '<div class="sp-row"><b>' + esc(s.name) + '</b><span class="rate">' + esc(s.rate) + '</span><span>' + esc(s.effect) + '</span></div>';
+    }).join('');
+    var mech = (U.officialMechanics || []).map(function (m) {
+      return '<div class="mech-row"><span class="grade">' + esc(m.grade) + '</span><b>' + esc(m.title) + '</b><span>' + esc(m.text) + '</span></div>';
+    }).join('');
+    var rules = U.rideRules || {};
+    var sources = (U.sources || []).map(function (s) {
+      return '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.name) + '</a>';
+    }).join(' · ');
+
+    return '<div class="card util-card">' +
+      '<h2><span>伙伴能力 · 战斗之外的差异</span><span class="src">一手图鉴 + 官方机制</span></h2>' +
+      '<div class="util-grid">' + items + '</div>' +
+      (u && u.speedNote ? '<div class="u-note">速度说明：' + esc(u.speedNote) + '</div>' : '') +
+      (u && u.highlightSpecialty ? '<div class="u-note gold-note">特长实例：' + esc(u.highlightSpecialty) + '</div>' : '') +
+      (u && u.note ? '<div class="u-note">采纳判据：' + esc(u.note) + '</div>' : '') +
+      '<div class="u-note warn-note"><b>个体差异：</b>特长、天分资质、血脉属性与异地形态都属于个体属性，不是每只精灵都相同。一手图鉴给出的特长为可出现的随机池（「无」约 64%，各特长多为 5.76%），页面不承诺某只精灵一定有某项特长；血脉可用血脉秘药修改；具体以游戏内为准。</div>' +
+      '<details class="util-details"><summary>展开通用机制：特长池 / 血脉 / 骑乘规则</summary>' +
+      '<div class="mech-list">' + mech + '</div>' +
+      '<div class="sp-title">特长池（个体随机）</div><div class="sp-list">' + specialty + '</div>' +
+      '<div class="sp-title">骑乘规则</div><div class="mech-list">' +
+      [['rideable', '可骑乘范围'], ['baseline', '速度与个体差异'], ['stamina', '体力消耗'], ['perception', '感知高亮']].map(function (pair) {
+        return rules[pair[0]] ? '<div class="mech-row"><b>' + esc(pair[1]) + '</b><span>' + esc(rules[pair[0]]) + '</span></div>' : '';
+      }).join('') + '</div></details>' +
+      '<div class="u-src">来源：' + sources + '　｜　社区方案按 A / B / C 三档采纳，异说只标注不进结论。</div>' +
+      '</div>';
+  }
+
   /* 性格推荐排行 Top3：第 1 名=培养结论最优；排序为本站分析推导，非官方排名、非使用率统计 */
   var STAT_ZH = { hp: '生命', atk: '物攻', def: '物防', spa: '魔攻', spd: '魔防', spe: '速度' };
   function natureRankCard(scene) {
@@ -517,6 +579,11 @@
     if (IS_INDEX) renderIndex();
     else if (P.type === 'pet') renderPet();
     else renderLeader();
+    /* 伙伴能力卡为所有详情页通用：形态页、本体页、首领继承页均可见 */
+    if (!IS_INDEX) {
+      var main = document.getElementById('main');
+      if (main && main.insertAdjacentHTML) main.insertAdjacentHTML('beforeend', utilityCard());
+    }
     bindNatureMenu();
   }
   render();

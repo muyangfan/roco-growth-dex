@@ -25,6 +25,9 @@ const OUT = path.join(ROOT, 'site');
 const site = JSON.parse(fs.readFileSync(path.join(SITE_DATA, 'site.json'), 'utf8'));
 const lineFiles = fs.readdirSync(LINES_DIR).filter(f => f.endsWith('.json')).sort();
 const lines = lineFiles.map(f => JSON.parse(fs.readFileSync(path.join(LINES_DIR, f), 'utf8')));
+/* 伙伴能力与个体差异：全局机制口径 + 逐线一手数据（战斗结论之外的维度） */
+const utilityPath = path.join(SITE_DATA, 'utility.json');
+const utility = JSON.parse(fs.readFileSync(utilityPath, 'utf8'));
 /* 按官方图鉴编号排序（取每条线第一阶编号） */
 lines.sort((a, b) =>
   parseInt(String(a.chain[0].no).replace(/\D/g, ''), 10) -
@@ -75,6 +78,34 @@ lines.forEach(l => {
   (l.leaders || []).forEach(ld => {
     if (lineMap[ld.line]) errors.push(`${ld.key}: line 字段不应写在首领里（首领内嵌于自己的线）`);
   });
+});
+
+/* ---------- 伙伴能力数据校验 ---------- */
+const UTIL_MODES = ['奔跑', '飞行', '游泳', '攀爬'];
+if (!utility || !utility.lines || typeof utility.lines !== 'object')
+  errors.push('utility.json 缺少 lines 对象');
+else {
+  Object.keys(utility.lines).forEach(key => {
+    if (!lineMap[key]) errors.push(`utility.lines.${key} 对应的精灵线不存在`);
+    const u = utility.lines[key];
+    if (u.ride) {
+      if (!Array.isArray(u.ride.modes) || !u.ride.modes.length)
+        errors.push(`utility.lines.${key}.ride.modes 必须为非空数组`);
+      else u.ride.modes.forEach(m => {
+        if (!UTIL_MODES.includes(m)) errors.push(`utility.lines.${key}.ride.modes 含非法方式「${m}」`);
+      });
+      Object.keys(u.ride.speeds || {}).forEach(m => {
+        if (!UTIL_MODES.includes(m)) errors.push(`utility.lines.${key}.ride.speeds 含非法方式「${m}」`);
+        if (typeof u.ride.speeds[m] !== 'number') errors.push(`utility.lines.${key}.ride.speeds.${m} 必须为数值`);
+      });
+      if (u.ride.stamina !== undefined && typeof u.ride.stamina !== 'number')
+        errors.push(`utility.lines.${key}.ride.stamina 必须为数值`);
+    }
+    if (u.note && typeof u.note !== 'string') errors.push(`utility.lines.${key}.note 必须为文本`);
+  });
+}
+(utility.officialMechanics || []).forEach((m, i) => {
+  if (!['A', 'B', 'C'].includes(m.grade)) errors.push(`utility.officialMechanics[${i}].grade 非法：${m.grade}`);
 });
 if (errors.length) {
   console.error('数据校验失败：');
@@ -135,13 +166,15 @@ lines.forEach(l => {
   const dir = path.join(OUT, 'pets', l.key);
   mkdirp(dir);
   fs.writeFileSync(path.join(dir, 'index.html'),
-    pageHtml(l.final + '（' + l.name + '线） · 精灵成长图鉴', { type: 'pet', site, line: l }, shellBody(), false));
+    pageHtml(l.final + '（' + l.name + '线） · 精灵成长图鉴',
+      { type: 'pet', site, line: l, utility, utilityLine: (utility.lines || {})[l.key] || null }, shellBody(), false));
   petCount++;
   (l.leaders || []).forEach(ld => {
     const ldir = path.join(OUT, 'leaders', ld.key);
     mkdirp(ldir);
     fs.writeFileSync(path.join(ldir, 'index.html'),
-      pageHtml(ld.name + ' · 精灵成长图鉴', { type: 'leader', site, line: l, leaderKey: ld.key }, shellBody(), false));
+      pageHtml(ld.name + ' · 精灵成长图鉴',
+        { type: 'leader', site, line: l, leaderKey: ld.key, utility, utilityLine: (utility.lines || {})[l.key] || null }, shellBody(), false));
     leaderCount++;
   });
 });
