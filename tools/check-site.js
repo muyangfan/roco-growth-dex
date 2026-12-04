@@ -548,7 +548,7 @@ ok(d.includes('飞行 550'),
  * 规则：1) 全站编号不得重复（同一精灵只属于一条线）；2) 已覆盖区块内部不得断档；
  * 3) 覆盖清单必须与 EXPECTED_BLOCKS 精确一致——扩量加线或撤线时必须显式更新此清单，
  *    防止序号断档再次被漏掉。 */
-const EXPECTED_BLOCKS = [[1, 58], [203, 204], [224, 225]]; // 扩量后在此登记新区块
+const EXPECTED_BLOCKS = [[1, 62], [203, 204], [224, 225]]; // 扩量后在此登记新区块
 const dexOwner = {};
 const lineDir = path.join(ROOT, 'data', 'site', 'lines');
 fs.readdirSync(lineDir).filter(f => f.endsWith('.json')).forEach(f => {
@@ -570,7 +570,7 @@ nums.slice(1).forEach(n => {
 if (nums.length) blocks.push([start, prev]);
 ok(JSON.stringify(blocks) === JSON.stringify(EXPECTED_BLOCKS),
   `图鉴编号覆盖区块应为 ${JSON.stringify(EXPECTED_BLOCKS)}，实际 ${JSON.stringify(blocks)}（扩量后更新 EXPECTED_BLOCKS）`);
-ok(nums.length === 62, `图鉴编号总数应为 62（25 线），实际 ${nums.length}`);
+ok(nums.length === 66, `图鉴编号总数应为 66（27 线），实际 ${nums.length}`);
 
 /* 3ah. NO.054-058 小灵面线 + 梦游线（2026-12-05 扩量：时间分支进化 + 双地区形态） */
 d = renderPage(path.join(OUT, 'pets', 'xiaolingmian', 'index.html'), '?scene=pve');
@@ -640,6 +640,35 @@ d = renderPage(path.join(OUT, 'pets', 'mengyou', 'index.html'), '?scene=pvp&form
 ok(d.includes('本形态推荐性格 · Top3') && d.includes('警惕'), '旧睡衣梦悠悠 PVP Top3（胆小/聪明/警惕）');
 d = renderPage(path.join(OUT, 'pets', 'maomao', 'index.html'), '?scene=pvp&form=miaomiao');
 ok(d.includes('本形态推荐性格 · Top3') && d.includes('开朗'), '喵喵样子 PVP Top3（固执/开朗/调皮）');
+
+/* 3aj. NO.059 兽花蕾（单体不可进化）+ NO.060-062 伏地兽线（2026-12-05 扩量：编号连续补至 62） */
+d = renderPage(path.join(OUT, 'pets', 'shouhualei', 'index.html'), '?scene=pve');
+ok(d.includes('NO.059') && d.includes('兽花蕾') && d.includes('光系') && d.includes('草系'),
+  '兽花蕾页渲染编号 NO.059 与光/草系别徽章');
+ok(d.includes('513') && d.includes('胆小') && d.includes('叶绿光束'),
+  '兽花蕾 PVE 渲染种族 513 与胆小魔攻速攻结论（叶绿光束主力）');
+ok(d.includes('稀兽花宝') && d.includes('血脉'),
+  '特性稀兽花宝按血脉入场生效如实标注');
+d = renderPage(path.join(OUT, 'pets', 'shouhualei', 'index.html'), '?scene=pvp');
+ok(d.includes('过曝') && d.includes('芳香诱引'),
+  '兽花蕾 PVP 结论：光能成长速攻（过曝叠层 + 芳香诱引控场）');
+ok(d.includes('不可同乘'), '兽花蕾伙伴能力卡标注 RocoDex 一手「不可同乘」');
+ok(d.includes('放晴') && d.includes('两源记载不一'),
+  '放晴加成两源差异（50%/100% vs 40%/80%）按 C 档异说留档');
+d = renderPage(path.join(OUT, 'pets', 'fudishou', 'index.html'), '?scene=pve');
+ok(d.includes('NO.060') && d.includes('贪食鼹') && d.includes('巨噬针鼹'),
+  '伏地兽线三阶进化链完整渲染（NO.060→061→062）');
+ok(d.includes('562') && d.includes('固执') && d.includes('吞噬'),
+  '巨噬针鼹 PVE 渲染种族 562 与固执物攻结论（吞噬收割）');
+ok(d.includes('神经兴奋') && d.includes('虫系队友'),
+  '三阶特性神经兴奋一致标注（虫系队友触发 +50% 攻）');
+ok(d.includes('Lv.20') && d.includes('3 只虫系') && d.includes('Lv.32'),
+  '进化条件按一手图鉴原文标注（Lv.20+击败3虫 / Lv.32）');
+d = renderPage(path.join(OUT, 'pets', 'fudishou', 'index.html'), '?scene=pvp');
+ok(d.includes('能耗压制收割') && d.includes('摇篮曲'),
+  'PVP 结论：能耗压制收割流（摇篮曲掐能耗 + 吞噬收割回能）');
+ok(d.includes('普通') && d.includes('武系'),
+  '全普通系被武系 2 倍克制如实标注');
 
 console.log(`PASS ${pass} / FAIL ${fail}`);
 process.exit(fail ? 1 : 0);
