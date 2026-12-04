@@ -116,6 +116,12 @@ body{margin:0;font-family:"Microsoft YaHei","PingFang SC",system-ui,sans-serif;
 .ranknote{font-size:11.5px;color:#b9b4aa;background:#242428;border:1px solid #3d3d3f;border-radius:8px;padding:7px 11px;margin-bottom:10px;line-height:1.6}
 .ranknote b{color:#e0d6c0}
 .ranknote.warn{color:#ffcf9e;background:rgba(160,104,32,.14);border-color:#7a5a22}
+.formbar{background:#242016;border:1px solid #4d4020;border-radius:10px;padding:9px 12px;margin:10px 0}
+.formbar .fb-lbl{font-size:12px;color:#b9b4aa}
+.formbar .fb-lbl a{display:inline-block;margin-left:6px;padding:3px 9px;border:1px solid #5a4a24;border-radius:6px;color:#d8c79a;background:#2e2718;text-decoration:none;font-size:11.5px}
+.formbar .fb-lbl a:hover{border-color:var(--gold)}
+.formbar .fb-lbl a.on{background:#6b5518;color:#fff1c9;border-color:var(--gold);font-weight:bold}
+.formbar .fb-hint{display:block;margin-top:6px;font-size:10.5px;color:#8f8a80}
 /* 首领化信物条：成长分析主体顶部的醒目信息带 */
 .leadinfo{display:flex;gap:11px;align-items:flex-start;width:100%;margin-bottom:12px;
   background:linear-gradient(135deg,#2b2416,#221f18);border:1px solid #6b5518;border-radius:10px;

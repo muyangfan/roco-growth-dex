@@ -287,5 +287,18 @@ ok(d.includes('异说如实标注'), '魔攻辅C异说如实标注');
 d = renderPage(path.join(OUT, 'leaders', 'yajijiguowang', 'index.html'));
 ok(d.includes('鸭吉吉国王') && d.includes('金色传说'), '鸭吉吉国王首领页信物标注');
 
+/* 3t. 形态差异：形态不同 → 性格与配招结论不同 */
+d = renderPage(path.join(OUT, 'pets', 'yajiji', 'index.html'), '?scene=pve');
+ok(d.includes('class="formbar"') && d.includes('form=shuibuxing'), '鸭吉吉有形态切换条，含睡不醒鸭链接');
+ok(d.includes('固执') && d.includes('力量增效'), '本体 PVE 固执物攻流');
+d = renderPage(path.join(OUT, 'pets', 'yajiji', 'index.html'), '?scene=pve&form=shuibuxing');
+ok(d.includes('睡不醒鸭') && d.includes('聪明') && d.includes('魔攻125'), '睡不醒鸭 PVE 改推聪明（魔攻 125）');
+ok(d.includes('魔法增效') && d.includes('蓄能轰击'), '睡不醒鸭配招为魔攻流');
+ok(!d.includes('<span class="skill"><b>力量增效</b>'), '睡不醒鸭配招区不含本体物攻技能');
+d = renderPage(path.join(OUT, 'pets', 'yajiji', 'index.html'), '?scene=pvp&form=shou');
+ok(d.includes('瘦鸭吉吉') && d.includes('保守') && d.includes('魔攻95'), '瘦鸭吉吉 PVP 保守魔攻流（魔攻 95）');
+d = renderPage(path.join(OUT, 'pets', 'yajiji', 'index.html'), '?scene=pve&form=ranle');
+ok(d.includes('燃了鸭') && d.includes('开朗') && d.includes('速度115'), '燃了鸭 PVE 开朗（速度 115）');
+
 console.log(`PASS ${pass} / FAIL ${fail}`);
 process.exit(fail ? 1 : 0);

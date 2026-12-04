@@ -51,13 +51,45 @@
   var stage = qs.get('stg') || null;
   /* rn：雷达卡左下角性格框显示排行中第几名（0=配置自身性格，1..3=性格排行对应名次） */
   var rn = Math.min(3, Math.max(0, parseInt(qs.get('rn') || '0', 10) || 0));
+  /* form：形态 key（仅当该线有 forms[] 时生效；空=本体基础配置） */
+  var formKey = qs.get('form') || '';
 
-  /* 当前页自跳转（切换性格排行用），保留场景 / 配队 / 阶段参数 */
+  /* 当前形态对象（无则 null）；形态只在有独立面板/性格结论时使用 */
+  function curForm() {
+    var arr = (P.line && P.line.forms) || [];
+    for (var i = 0; i < arr.length; i++) if (arr[i].key === formKey) return arr[i];
+    return null;
+  }
+  /* 当前形态下的显示名（形态页标题用） */
+  function dispName(sp) {
+    var f = curForm();
+    return f ? f.name : (stage || sp.chain[0].name);
+  }
+  /* 形态切换条：形态不同→性格/配招整页跟随；点选保留场景与 rn */
+  function formBar(sp) {
+    var arr = sp.forms || [];
+    if (!arr.length) return '';
+    function href(k) {
+      var q = [];
+      if (scene === 'pvp') q.push('scene=pvp');
+      if (k) q.push('form=' + encodeURIComponent(k));
+      if (rn > 0) q.push('rn=' + rn);
+      return '?' + q.join('&');
+    }
+    return '<div class="formbar"><span class="fb-lbl">形态：' +
+      '<a class="' + (formKey ? '' : 'on') + '" href="' + href('') + '">本体</a>' +
+      arr.map(function (f) {
+        return '<a class="' + (formKey === f.key ? 'on' : '') + '" href="' + href(f.key) + '">' + esc(f.name.replace(/^鸭吉吉（|）$/g, '')) + '</a>';
+      }).join('') + '</span><span class="fb-hint">形态种族值不同 → 最优性格与配招不同</span></div>';
+  }
+
+  /* 当前页自跳转（切换性格排行用），保留场景 / 配队 / 阶段 / 形态参数 */
   function urlSelf(nextRn) {
     var q = [];
     if (scene === 'pvp') q.push('scene=pvp');
     if (sel > 0) q.push('sel=' + sel);
     if (nextRn > 0) q.push('rn=' + nextRn);
+    if (formKey) q.push('form=' + encodeURIComponent(formKey));
     if (stage) q.push('stg=' + encodeURIComponent(stage));
     return '?' + q.join('&');
   }
@@ -343,7 +375,30 @@
   /* ============ 普通形态详情 ============ */
   function renderPet() {
     var sp = P.line;
+    var f = curForm();
     if (sel >= (sp.pvp || []).length) sel = 0;
+    /* 形态页：配置来自形态自己的 pve/pvp（单套，无队伍榜），性格/配招整页跟随形态 */
+    if (f) {
+      var fc = scene === 'pvp' ? f.pvp : f.pve;
+      var fWhy = scene === 'pvp' ? fc.why : fc.why;
+      var fRank = fc.nature ? [{ nature: fc.nature, plus: fc.plus, minus: fc.minus, why: fWhy }] : null;
+      var fNote = '<div class="ranknote"><b>形态差异：</b>' + esc(f.stats) + '。' +
+        (scene === 'pvp' ? esc(sp.refNotePvp) : esc(sp.refNotePve)) + '</div>';
+      var fExtra = '<div class="vbox"><div class="k">③ 本形态与本体培养结论不同</div><div class="why">' +
+        '本形态种族值与本体不同，性格与配招按本形态面板重新推导，不沿用本体结论。' + esc(f.trait) + '。</div></div>';
+      document.getElementById('main').innerHTML =
+        pageHead(dispName(sp), elemBadges(sp.el, 'ftag elem'), '图鉴编号 ' + sp.chain[0].no) +
+        chainHtml(null, stage) + formBar(sp) + sceneBar() + fNote +
+        '<div class="layout">' + chartCard(dispCfgOf(fc, fRank), f.name + ' · ' + (scene === 'pvp' ? 'PVP' : 'PVE'),
+          (scene === 'pvp' ? 'PVP 闪耀大赛' : 'PVE 冒险挑战'), f.name, sp.el) +
+          verdictCard(fc, fWhy, fExtra, refBox(fc.skills, '技能按手游图鉴一手技能表（详见本线来源说明）')) + '</div>' +
+        (fRank ? '<div class="nrank"><div class="nr-h">本形态推荐性格</div><div class="nr-row top1"><span class="no">1</span>' +
+          '<span class="nm">' + esc(fc.nature) + '</span><span class="up">↑' + STAT_ZH[fc.plus] + '</span>' +
+          '<span class="dn">↓' + STAT_ZH[fc.minus] + '</span><span class="tag">本形态最优</span>' +
+          '<div class="nr-why">' + esc(fWhy) + '</div></div></div>' : '');
+      bindNatureMenu();
+      return;
+    }
     if (scene === 'pvp') {
       var ctx = pvpCtx(sp), t = ctx.t;
       var extra = '<div class="vbox"><div class="k">③ ' + esc(sp.final) + ' 在这套队伍里的角色</div>' +
@@ -354,7 +409,7 @@
         : '<div class="ranknote"><b>关于来源：</b>' + esc(sp.sourceNotePvp) + '。</div>';
       document.getElementById('main').innerHTML =
         pageHead(stage || sp.chain[0].name, elemBadges(sp.el, 'ftag elem'), stageNoOf(sp, stage || sp.chain[0].name)) +
-        chainHtml(null, stage) + sceneBar() + note + ctx.warn + teamList(sp, ctx.tIdx) +
+        chainHtml(null, stage) + formBar(sp) + sceneBar() + note + ctx.warn + teamList(sp, ctx.tIdx) +
         '<div class="layout">' + chartCard(dispCfgOf(t, (sp.natureRank || {}).pvp), t.name, (sp.dex ? '第三方图鉴收录配置 · ' : '社区攻略归纳 · ') + t.tag,
           sp.chain.map(function (c) { return esc(c.name); }).join(' / '), sp.el) +
           verdictCard(t, '在「' + t.name + '」中：' + t.role + '。', extra, refBox(t.skills, sp.refNotePvp)) + '</div>' +
@@ -365,7 +420,7 @@
         'PVE 的 BOSS 行为固定、无速度压制，重续航、机制应对与持续输出；PVP 讲究先手权、控制与驱散。同一只精灵在两个场景下性格可以不同，<b>技能配招同理</b>：技能可自由更换，社区惯例是 PVE / PVP 分开配两套（PVE 求稳续航，PVP 带先手控制）。</div></div>';
       document.getElementById('main').innerHTML =
         pageHead(stage || sp.chain[0].name, elemBadges(sp.el, 'ftag elem'), stageNoOf(sp, stage || sp.chain[0].name)) +
-        chainHtml(null, stage) + sceneBar() +
+        chainHtml(null, stage) + formBar(sp) + sceneBar() +
         '<div class="ranknote"><b>关于来源：</b>' + esc(sp.sourceNotePve) + '。</div>' +
         '<div class="layout">' + chartCard(dispCfgOf(c, (sp.natureRank || {}).pve), c.nature + ' · PVE 向', 'PVE 冒险挑战',
           sp.chain.map(function (c2) { return esc(c2.name); }).join(' / '), sp.el) +
