@@ -548,7 +548,7 @@ ok(d.includes('飞行 550'),
  * 规则：1) 全站编号不得重复（同一精灵只属于一条线）；2) 已覆盖区块内部不得断档；
  * 3) 覆盖清单必须与 EXPECTED_BLOCKS 精确一致——扩量加线或撤线时必须显式更新此清单，
  *    防止序号断档再次被漏掉。 */
-const EXPECTED_BLOCKS = [[1, 65], [203, 204], [224, 225]]; // 扩量后在此登记新区块
+const EXPECTED_BLOCKS = [[1, 70], [168, 170], [203, 204], [224, 225]]; // 扩量后在此登记新区块
 const dexOwner = {};
 const lineDir = path.join(ROOT, 'data', 'site', 'lines');
 fs.readdirSync(lineDir).filter(f => f.endsWith('.json')).forEach(f => {
@@ -570,7 +570,7 @@ nums.slice(1).forEach(n => {
 if (nums.length) blocks.push([start, prev]);
 ok(JSON.stringify(blocks) === JSON.stringify(EXPECTED_BLOCKS),
   `图鉴编号覆盖区块应为 ${JSON.stringify(EXPECTED_BLOCKS)}，实际 ${JSON.stringify(blocks)}（扩量后更新 EXPECTED_BLOCKS）`);
-ok(nums.length === 69, `图鉴编号总数应为 69（28 线），实际 ${nums.length}`);
+ok(nums.length === 77, `图鉴编号总数应为 77（31 线），实际 ${nums.length}`);
 
 /* 3ah. NO.054-058 小灵面线 + 梦游线（2026-12-05 扩量：时间分支进化 + 双地区形态） */
 d = renderPage(path.join(OUT, 'pets', 'xiaolingmian', 'index.html'), '?scene=pve');
@@ -689,6 +689,44 @@ ok(d.includes('579') && d.includes('蜡质膜'),
 d = renderPage(path.join(OUT, 'leaders', 'bengbengguo', 'index.html'));
 ok(d.includes('蹦蹦果') && d.includes('高浓生物碱') && d.includes('NO1015'),
   '蹦蹦果首领页渲染 NO1015 与特性升级（全部技能附带中毒）');
+
+/* 3al. NO.066-068 电咩咩线（2026-12-05 扩量：纯电系三阶 + 双轨配招） */
+d = renderPage(path.join(OUT, 'pets', 'dianmiemie', 'index.html'), '?scene=pve');
+ok(d.includes('NO.066') && d.includes('NO.067') && d.includes('NO.068'),
+  '电咩咩线三阶进化链完整渲染（NO.066→067→068）');
+ok(d.includes('553') && d.includes('125'),
+  '电球咩咩 PVE 渲染种族 553 与速度 125 核心资本');
+ok(d.includes('胆小') && d.includes('感电') && d.includes('落雷') && d.includes('强制重启'),
+  'PVE 结论：胆小魔攻流（感电/落雷双叠层 + 强制重启 90 主伤）');
+ok(d.includes('快充') && d.includes('离场时回复 10 能量'),
+  '特性快充（离场回 10 能量）一致标注');
+d = renderPage(path.join(OUT, 'pets', 'dianmiemie', 'index.html'), '?scene=pvp');
+ok(d.includes('开朗') && d.includes('闪击折返') && d.includes('加大功率'),
+  'PVP 结论：开朗闪击换场游击流（快充回能 + 队友供能）');
+const _dmNr = (d.match(/nr-row/g) || []).length;
+ok(_dmNr >= 3, `性格排行卡至少 3 行可点击链接，实际 ${_dmNr}`);
+
+/* 3am. NO.069-070 蒲公英线 + NO.168-170 圆眼蜘蛛线（2026-12-05 扩量：特性玩法双线） */
+d = renderPage(path.join(OUT, 'pets', 'pugongying', 'index.html'), '?scene=pve');
+ok(d.includes('NO.069') && d.includes('NO.070'),
+  '蒲公英线两阶进化链完整渲染（NO.069→070）');
+ok(d.includes('642') && d.includes('勇敢') && d.includes('仙人掌刺击'),
+  '蒲公英娃娃 PVE 渲染种族 642 与勇敢特性重炮结论（210 威力）');
+ok(d.includes('能耗大于 3'),
+  '特性勇敢（能耗>3 技能威力+40%）触发阈值如实标注');
+d = renderPage(path.join(OUT, 'pets', 'pugongying', 'index.html'), '?scene=pvp');
+ok(d.includes('调皮') && d.includes('生日蛋糕'),
+  'PVP 结论：调皮增益翻倍爆发流（丰饶 + 生日蛋糕翻倍）');
+d = renderPage(path.join(OUT, 'pets', 'yuanyanzhizhu', 'index.html'), '?scene=pve');
+ok(d.includes('NO.168') && d.includes('NO.169') && d.includes('NO.170'),
+  '圆眼蜘蛛线三阶进化链完整渲染（NO.168→169→170）');
+ok(d.includes('560') && d.includes('毒腺') && d.includes('以毒攻毒'),
+  '芋香巨角蛛 PVE 渲染种族 560 与毒腺中毒循环结论');
+ok(d.includes('胆小') && d.includes('毒液渗透'),
+  'PVE 结论：胆小魔攻流（落星触发毒腺 + 以毒攻毒 + 毒液渗透主伤）');
+d = renderPage(path.join(OUT, 'pets', 'yuanyanzhizhu', 'index.html'), '?scene=pvp');
+ok(d.includes('落井下毒') && d.includes('应激反应'),
+  'PVP 结论：中毒滚雪球流（落井下毒翻倍 + 应激回复站场）');
 
 console.log(`PASS ${pass} / FAIL ${fail}`);
 process.exit(fail ? 1 : 0);
