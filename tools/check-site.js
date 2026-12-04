@@ -132,8 +132,8 @@ ok(d.includes('开朗'), '迪莫推荐开朗');
 ok(d.includes('性格推荐排行 · Top3'), 'PVE 页含性格排行卡');
 ok(d.includes('当前推荐') && d.includes('备选'), '排行卡有当前推荐与备选标签');
 ok(d.includes('非官方排名') && !d.includes('使用率统计无关'), '排行卡注明非官方排名（使用率说明已删）');
-/* 只在 nr-row 行内判定，避免跨区块误命中伙伴能力卡的特长概率 */
-const nrRows = d.split('<div class="nr-row').slice(1).map(x => x.split('</div></div>')[0]);
+/* 只在 nr-row 行内判定，避免跨区块误命中伙伴能力卡的特长概率（行可为 div 或可点击 a） */
+const nrRows = d.split(/class="nr-row/).slice(1).map(x => x.split('</a>')[0].split('</div></div>')[0]);
 ok(nrRows.every(x => !/\d+\.\d+\s*%/.test(x)), '排行卡不展示使用率百分比');
 d = renderPage(path.join(OUT, 'pets', 'dimo', 'index.html'), '?scene=pvp&sel=0');
 ok(d.includes('固执') && d.includes('天真'), '迪莫 PVP 排行第 2/3 名');
@@ -602,6 +602,44 @@ ok(d.includes('618') && d.includes('魔攻157'),
   '梦悠悠旧睡衣形态页渲染种族 618 与魔攻特化结论');
 ok(d.includes('原始形态') && d.includes('进化条件一手未展示'),
   '旧睡衣形态如实标注原始形态与一手未展示进化条件');
+
+/* 3ai. 排行卡 Top3 整行可点击 + 全部形态独立 Top3（2026-12-05） */
+d = renderPage(path.join(OUT, 'pets', 'dimo', 'index.html'), '?scene=pve');
+ok(/<a class="nr-row[^"]*" href="\?[^"]*rn=2"/.test(d), '本体排行卡第 2/3 行为可点击链接（rn 参数切换面板）');
+ok(d.includes('点击任一名次可查看该性格的面板图'), '排行卡注明可点击查看面板');
+const rankRowLinks = d.split('class="nr-row').slice(1).map(x => (x.match(/href="([^"]+)"/) || [])[1]).filter(Boolean);
+ok(rankRowLinks.length >= 3 && rankRowLinks.every(x => /rn=[123]/.test(x)),
+  '本体排行卡 3 行全部带 rn 跳转链接');
+d = renderPage(path.join(OUT, 'pets', 'dimo', 'index.html'), '?scene=pve&rn=2');
+ok(d.includes('No.2'), 'rn=2 时雷达卡性格框标注 No.2（点击排行后面板确实切换）');
+
+/* 形态页：16 个形态全部有独立 Top3（数据级） */
+let formRankCount = 0, formRankBad = [];
+petDirs.forEach(k => {
+  const l = JSON.parse(fs.readFileSync(path.join(lineDir, k + '.json'), 'utf8'));
+  (l.forms || []).forEach(fm => {
+    const r = fm.natureRank;
+    const okList = s => r && Array.isArray(r[s]) && r[s].length === 3 &&
+      r[s][0].nature === (fm[s] || {}).nature;
+    if (okList('pve') && okList('pvp')) formRankCount++;
+    else formRankBad.push(k + ':' + fm.key);
+  });
+});
+ok(formRankCount === 16 && !formRankBad.length,
+  `16 个形态全部有独立 PVE/PVP Top3（Top1=培养结论），实际 ${formRankCount}${formRankBad.length ? ' 缺:' + formRankBad.join(',') : ''}`);
+
+d = renderPage(path.join(OUT, 'pets', 'yajiji', 'index.html'), '?scene=pve&form=dengyideng');
+ok(d.includes('本形态推荐性格 · Top3'), '形态页渲染「本形态推荐性格 · Top3」卡');
+ok(d.includes('沉默') && d.includes('比减魔攻少伤输出'), '等一等鸭形态 Top3 含沉默且注明减项更优');
+const formRankLinks = d.split('class="nr-row').slice(1).map(x => (x.match(/href="([^"]+)"/) || [])[1]).filter(Boolean);
+ok(formRankLinks.length >= 3 && formRankLinks.every(x => /form=dengyideng/.test(x) && /rn=[123]/.test(x)),
+  '形态页排行行链接保留 form 参数并带 rn');
+d = renderPage(path.join(OUT, 'pets', 'xuerongniao', 'index.html'), '?scene=pve&form=xiatian');
+ok(d.includes('本形态推荐性格 · Top3') && d.includes('固执'), '岚鸟夏季形态 PVE Top3（开朗/固执/勇敢）');
+d = renderPage(path.join(OUT, 'pets', 'mengyou', 'index.html'), '?scene=pvp&form=jiushuiyi-final');
+ok(d.includes('本形态推荐性格 · Top3') && d.includes('警惕'), '旧睡衣梦悠悠 PVP Top3（胆小/聪明/警惕）');
+d = renderPage(path.join(OUT, 'pets', 'maomao', 'index.html'), '?scene=pvp&form=miaomiao');
+ok(d.includes('本形态推荐性格 · Top3') && d.includes('开朗'), '喵喵样子 PVP Top3（固执/开朗/调皮）');
 
 console.log(`PASS ${pass} / FAIL ${fail}`);
 process.exit(fail ? 1 : 0);

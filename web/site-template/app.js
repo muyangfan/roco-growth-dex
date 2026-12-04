@@ -296,25 +296,38 @@
       '</div>';
   }
 
-  /* 性格推荐排行 Top3：第 1 名=培养结论最优；排序为本站分析推导，非官方排名、非使用率统计 */
+  /* 性格推荐排行 Top3：第 1 名=培养结论最优；排序为本站分析推导，非官方排名、非使用率统计。
+     整行可点击：跳转对应名次性格的面板图（与雷达图性格框筛选菜单同口径） */
   var STAT_ZH = { hp: '生命', atk: '物攻', def: '物防', spa: '魔攻', spd: '魔防', spe: '速度' };
-  function natureRankCard(scene) {
-    var r = P.line.natureRank;
-    if (!r) return '';
-    var list = r[scene] || [];
-    var rows = list.map(function (x, i) {
-      return '<div class="nr-row' + (i === 0 ? ' top1' : '') + '">' +
+  function rankRowsHtml(list) {
+    return list.map(function (x, i) {
+      return '<a class="nr-row' + (i === 0 ? ' top1' : '') + '" href="' + urlSelf(i + 1) +
+        '" title="点击查看「' + esc(x.nature) + '」性格面板">' +
         '<span class="no">' + (i + 1) + '</span>' +
         '<span class="nm">' + esc(x.nature) + '</span>' +
         '<span class="up">↑' + STAT_ZH[x.plus] + '</span>' +
         '<span class="dn">↓' + STAT_ZH[x.minus] + '</span>' +
         '<span class="tag">' + (i === 0 ? '当前推荐' : '备选') + '</span>' +
-        '<div class="nr-why">' + esc(x.why) + '</div></div>';
+        '<div class="nr-why">' + esc(x.why) + '</div></a>';
     }).join('');
+  }
+  function natureRankCard(scene) {
+    var r = P.line.natureRank;
+    if (!r) return '';
+    var list = r[scene] || [];
     var notePvp = (scene === 'pvp' && r.notePvp) ? '<div class="nr-note warn">' + esc(r.notePvp) + '</div>' : '';
     return '<div class="nrank"><div class="nr-h">性格推荐排行 · Top3</div>' +
-      '<div class="nr-note">第 1 名为培养结论最优性格，第 2 / 3 名为同方向备选。排序为本站按图鉴配置与机制分析推导，<b>非官方排名</b>。</div>' +
-      notePvp + rows + '</div>';
+      '<div class="nr-note">第 1 名为培养结论最优性格，第 2 / 3 名为同方向备选；<b>点击任一名次可查看该性格的面板图</b>。排序为本站按图鉴配置与机制分析推导，<b>非官方排名</b>。</div>' +
+      notePvp + rankRowsHtml(list) + '</div>';
+  }
+  /* 形态页排行卡：按形态自己的 natureRank（pve/pvp 各 Top3）渲染，数据缺失时回落到单条最优 */
+  function formNatureRankCard(fc, f, scene) {
+    var r = f.natureRank;
+    if (!r || !(r[scene] || []).length) return '';
+    var notePvp = (scene === 'pvp' && r.notePvp) ? '<div class="nr-note warn">' + esc(r.notePvp) + '</div>' : '';
+    return '<div class="nrank"><div class="nr-h">本形态推荐性格 · Top3</div>' +
+      '<div class="nr-note">按「' + esc(f.name) + '」的种族值与专属技能池单独推导，不沿用本体结论；第 1 名为本形态最优，<b>点击任一名次可查看该性格的面板图</b>。</div>' +
+      notePvp + rankRowsHtml(r[scene]) + '</div>';
   }
 
   function pageHead(title, tagsHtml, sub) {
@@ -446,7 +459,11 @@
     if (f) {
       var fc = scene === 'pvp' ? f.pvp : f.pve;
       var fWhy = scene === 'pvp' ? fc.why : fc.why;
-      var fRank = fc.nature ? [{ nature: fc.nature, plus: fc.plus, minus: fc.minus, why: fWhy }] : null;
+      /* 形态推荐性格：优先形态自己的 natureRank（Top3），缺失时回落为单条最优 */
+      var fRankList = (f.natureRank && (f.natureRank[scene] || []).length) ?
+        f.natureRank[scene] :
+        (fc.nature ? [{ nature: fc.nature, plus: fc.plus, minus: fc.minus, why: fWhy }] : null);
+      var fRank = fRankList;
       var fNote = '<div class="ranknote"><b>形态差异：</b>' + esc(f.stats) + '。' +
         (scene === 'pvp' ? esc(sp.refNotePvp) : esc(sp.refNotePve)) + '</div>';
       var fExtra = '<div class="vbox"><div class="k">③ 本形态的面板与配招</div><div class="why">' +
@@ -457,10 +474,12 @@
         '<div class="layout">' + chartCard(dispCfgOf(fc, fRank), f.name + ' · ' + (scene === 'pvp' ? 'PVP' : 'PVE'),
           (scene === 'pvp' ? 'PVP 闪耀大赛' : 'PVE 冒险挑战'), f.name, sp.el) +
           verdictCard(fc, fWhy, fExtra, refBox(fc.skills, '技能按手游图鉴一手技能表（详见本线来源说明）')) + '</div>' +
-        (fRank ? '<div class="nrank"><div class="nr-h">本形态推荐性格</div><div class="nr-row top1"><span class="no">1</span>' +
-          '<span class="nm">' + esc(fc.nature) + '</span><span class="up">↑' + STAT_ZH[fc.plus] + '</span>' +
-          '<span class="dn">↓' + STAT_ZH[fc.minus] + '</span><span class="tag">本形态最优</span>' +
-          '<div class="nr-why">' + esc(fWhy) + '</div></div></div>' : '');
+        (formNatureRankCard(fc, f, scene) ||
+          (fRank ? '<div class="nrank"><div class="nr-h">本形态推荐性格</div><a class="nr-row top1" href="' + urlSelf(1) +
+            '" title="点击查看该性格面板"><span class="no">1</span>' +
+            '<span class="nm">' + esc(fc.nature) + '</span><span class="up">↑' + STAT_ZH[fc.plus] + '</span>' +
+            '<span class="dn">↓' + STAT_ZH[fc.minus] + '</span><span class="tag">本形态最优</span>' +
+            '<div class="nr-why">' + esc(fWhy) + '</div></a></div>' : ''));
       bindNatureMenu();
       return;
     }

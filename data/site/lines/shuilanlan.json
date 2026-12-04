@@ -3,52 +3,179 @@
   "name": "水蓝蓝",
   "el": "水",
   "dex": true,
-  "chain": [{"name": "水蓝蓝", "no": "NO.008"}, {"name": "波波拉", "no": "NO.009"}, {"name": "水灵", "no": "NO.010"}],
+  "chain": [
+    {
+      "name": "水蓝蓝",
+      "no": "NO.008"
+    },
+    {
+      "name": "波波拉",
+      "no": "NO.009"
+    },
+    {
+      "name": "水灵",
+      "no": "NO.010"
+    }
+  ],
   "final": "水灵",
   "sourceNotePve": "PVE 方向为攻略归纳，非图鉴官方配置；PVP 页列出的是图鉴配置原文",
   "refNotePvp": "技能为该配置原文；队伍为图鉴列出的成员。首领血脉的进化用法未纳入本图",
   "refNotePve": "技能为 PVE 方向推荐，非图鉴配置原文",
   "pvp": [
     {
-      "name": "水萌强化队", "tag": "热门搭配", "blood": "火系血脉",
-      "nature": "聪明", "plus": "spa", "minus": "atk", "adds": ["hp", "spa", "spe"],
-      "skills": ["水泡盾", "水炮", "水波术", "寒风吹"],
-      "team": ["芋香巨角蛛", "水灵", "尖嘴狐仙", "卡洛儿", "蹦床松鼠", "菊花梨"],
+      "name": "水萌强化队",
+      "tag": "热门搭配",
+      "blood": "火系血脉",
+      "nature": "聪明",
+      "plus": "spa",
+      "minus": "atk",
+      "adds": [
+        "hp",
+        "spa",
+        "spe"
+      ],
+      "skills": [
+        "水泡盾",
+        "水炮",
+        "水波术",
+        "寒风吹"
+      ],
+      "team": [
+        "芋香巨角蛛",
+        "水灵",
+        "尖嘴狐仙",
+        "卡洛儿",
+        "蹦床松鼠",
+        "菊花梨"
+      ],
       "role": "魔攻主输出，靠火系血脉扩克制面"
     },
     {
-      "name": "幻系星陨队", "tag": "新手推荐 · 国服", "guofu": true, "blood": "水系血脉",
-      "nature": "聪明", "plus": "spa", "minus": "atk", "adds": ["def", "hp", "spa"],
-      "skills": ["潮汐", "多维击打", "水炮", "寒风吹"],
-      "team": ["水灵", "怖哭菇", "晶石蜗", "落陨星兔", "仪式巨像", "魔草巫灵"],
+      "name": "幻系星陨队",
+      "tag": "新手推荐 · 国服",
+      "guofu": true,
+      "blood": "水系血脉",
+      "nature": "聪明",
+      "plus": "spa",
+      "minus": "atk",
+      "adds": [
+        "def",
+        "hp",
+        "spa"
+      ],
+      "skills": [
+        "潮汐",
+        "多维击打",
+        "水炮",
+        "寒风吹"
+      ],
+      "team": [
+        "水灵",
+        "怖哭菇",
+        "晶石蜗",
+        "落陨星兔",
+        "仪式巨像",
+        "魔草巫灵"
+      ],
       "role": "水系血脉稳魔攻，带物防站场"
     },
     {
-      "name": "愿力帕尔队", "tag": "新手推荐 · 国服", "guofu": true, "blood": "火系血脉",
-      "nature": "聪明", "plus": "spa", "minus": "atk", "adds": ["hp", "spa", "spe"],
-      "skills": ["洗礼", "潮汐", "水炮", "天洪"],
-      "team": ["罗隐", "燃薪虫", "蹦蹦花", "水灵", "龙息帕尔", "黑猫巫师"],
+      "name": "愿力帕尔队",
+      "tag": "新手推荐 · 国服",
+      "guofu": true,
+      "blood": "火系血脉",
+      "nature": "聪明",
+      "plus": "spa",
+      "minus": "atk",
+      "adds": [
+        "hp",
+        "spa",
+        "spe"
+      ],
+      "skills": [
+        "洗礼",
+        "潮汐",
+        "水炮",
+        "天洪"
+      ],
+      "team": [
+        "罗隐",
+        "燃薪虫",
+        "蹦蹦花",
+        "水灵",
+        "龙息帕尔",
+        "黑猫巫师"
+      ],
       "role": "魔攻输出外加洗礼续航"
     }
   ],
   "pve": {
-    "nature": "聪明", "plus": "spa", "minus": "atk", "adds": ["hp", "spa", "def"],
-    "skills": ["水泡盾", "水炮", "潮汐", "寒风吹"],
+    "nature": "聪明",
+    "plus": "spa",
+    "minus": "atk",
+    "adds": [
+      "hp",
+      "spa",
+      "def"
+    ],
+    "skills": [
+      "水泡盾",
+      "水炮",
+      "潮汐",
+      "寒风吹"
+    ],
     "why": "水灵是魔攻手，物攻用不到；PVE 堆魔攻与站场。攻略推荐「魔攻↑物攻↓」= 手游「聪明」；此方向为攻略归纳，非图鉴配置。"
   },
   "natureRank": {
     "pve": [
-      {"nature": "聪明", "plus": "spa", "minus": "atk", "why": "第 1 名＝本页培养结论：魔攻↑物攻↓，魔攻控场主 C，减物攻零损失"},
-      {"nature": "沉默", "plus": "hp", "minus": "atk", "why": "同样减物攻不损输出，改加生命，长线 BOSS 战续航更稳"},
-      {"nature": "稳重", "plus": "def", "minus": "atk", "why": "物防↑物攻↓，物理抗压站场，应对物攻型 BOSS"}
+      {
+        "nature": "聪明",
+        "plus": "spa",
+        "minus": "atk",
+        "why": "第 1 名＝本页培养结论：魔攻↑物攻↓，魔攻控场主 C，减物攻零损失"
+      },
+      {
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "why": "同样减物攻不损输出，改加生命，长线 BOSS 战续航更稳"
+      },
+      {
+        "nature": "稳重",
+        "plus": "def",
+        "minus": "atk",
+        "why": "物防↑物攻↓，物理抗压站场，应对物攻型 BOSS"
+      }
     ],
     "pvp": [
-      {"nature": "聪明", "plus": "spa", "minus": "atk", "why": "第 1 名＝图鉴队伍主流：魔攻↑物攻↓，输出上限最高"},
-      {"nature": "胆小", "plus": "spe", "minus": "atk", "why": "速度↑物攻↓，需要抢先手（内卷速度线或控场先出手）时选它"},
-      {"nature": "沉默", "plus": "hp", "minus": "atk", "why": "生命↑物攻↓，容错站位，适合被集火的位置"}
+      {
+        "nature": "聪明",
+        "plus": "spa",
+        "minus": "atk",
+        "why": "第 1 名＝图鉴队伍主流：魔攻↑物攻↓，输出上限最高"
+      },
+      {
+        "nature": "胆小",
+        "plus": "spe",
+        "minus": "atk",
+        "why": "速度↑物攻↓，需要抢先手（内卷速度线或控场先出手）时选它"
+      },
+      {
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "why": "生命↑物攻↓，容错站位，适合被集火的位置"
+      }
     ]
   },
   "leaders": [
-    {"key": "shengshui", "name": "圣水守护", "el": "水", "from": "水灵", "via": "命运钥匙", "inherit": true}
+    {
+      "key": "shengshui",
+      "name": "圣水守护",
+      "el": "水",
+      "from": "水灵",
+      "via": "命运钥匙",
+      "inherit": true
+    }
   ]
 }

@@ -80,6 +80,10 @@ body{margin:0;font-family:"Microsoft YaHei","PingFang SC",system-ui,sans-serif;
 .nr-row .tag{margin-left:auto;font-size:11px;color:var(--gold);border:1px solid #6b5518;background:#3a3016;padding:1px 9px;border-radius:20px;flex:none}
 .nr-row:not(.top1) .tag{color:#9a958a;border-color:#4a4a4e;background:#26262a}
 .nr-why{flex-basis:100%;font-size:11.5px;color:#c9c4b8;line-height:1.55;padding-left:30px}
+/* 排行卡整行可点击（a 元素复用 nr-row 样式） */
+a.nr-row{color:inherit;text-decoration:none;cursor:pointer;transition:border-color .15s,transform .15s}
+a.nr-row:hover{border-color:#ffc23d}
+a.nr-row:hover .nm{color:var(--gold)}
 
 /* ===== 详情页 ===== */
 .pagehead{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px;
