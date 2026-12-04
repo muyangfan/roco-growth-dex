@@ -548,7 +548,7 @@ ok(d.includes('飞行 550'),
  * 规则：1) 全站编号不得重复（同一精灵只属于一条线）；2) 已覆盖区块内部不得断档；
  * 3) 覆盖清单必须与 EXPECTED_BLOCKS 精确一致——扩量加线或撤线时必须显式更新此清单，
  *    防止序号断档再次被漏掉。 */
-const EXPECTED_BLOCKS = [[1, 62], [203, 204], [224, 225]]; // 扩量后在此登记新区块
+const EXPECTED_BLOCKS = [[1, 65], [203, 204], [224, 225]]; // 扩量后在此登记新区块
 const dexOwner = {};
 const lineDir = path.join(ROOT, 'data', 'site', 'lines');
 fs.readdirSync(lineDir).filter(f => f.endsWith('.json')).forEach(f => {
@@ -570,7 +570,7 @@ nums.slice(1).forEach(n => {
 if (nums.length) blocks.push([start, prev]);
 ok(JSON.stringify(blocks) === JSON.stringify(EXPECTED_BLOCKS),
   `图鉴编号覆盖区块应为 ${JSON.stringify(EXPECTED_BLOCKS)}，实际 ${JSON.stringify(blocks)}（扩量后更新 EXPECTED_BLOCKS）`);
-ok(nums.length === 66, `图鉴编号总数应为 66（27 线），实际 ${nums.length}`);
+ok(nums.length === 69, `图鉴编号总数应为 69（28 线），实际 ${nums.length}`);
 
 /* 3ah. NO.054-058 小灵面线 + 梦游线（2026-12-05 扩量：时间分支进化 + 双地区形态） */
 d = renderPage(path.join(OUT, 'pets', 'xiaolingmian', 'index.html'), '?scene=pve');
@@ -625,8 +625,8 @@ petDirs.forEach(k => {
     else formRankBad.push(k + ':' + fm.key);
   });
 });
-ok(formRankCount === 16 && !formRankBad.length,
-  `16 个形态全部有独立 PVE/PVP Top3（Top1=培养结论），实际 ${formRankCount}${formRankBad.length ? ' 缺:' + formRankBad.join(',') : ''}`);
+ok(formRankCount === 19 && !formRankBad.length,
+  `19 个形态全部有独立 PVE/PVP Top3（Top1=培养结论），实际 ${formRankCount}${formRankBad.length ? ' 缺:' + formRankBad.join(',') : ''}`);
 
 d = renderPage(path.join(OUT, 'pets', 'yajiji', 'index.html'), '?scene=pve&form=dengyideng');
 ok(d.includes('本形态推荐性格 · Top3'), '形态页渲染「本形态推荐性格 · Top3」卡');
@@ -669,6 +669,26 @@ ok(d.includes('能耗压制收割') && d.includes('摇篮曲'),
   'PVP 结论：能耗压制收割流（摇篮曲掐能耗 + 吞噬收割回能）');
 ok(d.includes('普通') && d.includes('武系'),
   '全普通系被武系 2 倍克制如实标注');
+
+/* 3ak. NO.063-065 蹦蹦种子家族（2026-12-05 扩量：四地区形态共享编号 + 首领 NO1015） */
+d = renderPage(path.join(OUT, 'pets', 'bengbeng', 'index.html'), '?scene=pve');
+ok(d.includes('NO.063') && d.includes('NO.064') && d.includes('NO.065'),
+  '蹦蹦线三阶进化链完整渲染（NO.063→064→065 海神球主链）');
+ok(d.includes('580') && d.includes('聪明') && d.includes('毒液渗透'),
+  '蹦蹦花 PVE 渲染种族 580 与聪明魔攻结论（双 120 主力）');
+ok(d.includes('生物碱') && d.includes('2 层中毒'),
+  '特性生物碱（草系技能敌方 2 层中毒）一致标注');
+ok(d.includes('地区形态') && d.includes('海神球'),
+  '四地区形态共享编号与海神球原始形态如实标注');
+d = renderPage(path.join(OUT, 'pets', 'bengbeng', 'index.html'), '?scene=pvp');
+ok(d.includes('中毒叠层压制') && d.includes('腐化'),
+  'PVP 结论：中毒叠层压制流（毒雾转增益 + 腐化削双攻）');
+d = renderPage(path.join(OUT, 'pets', 'bengbeng', 'index.html'), '?scene=pve&form=duanmaoqiu');
+ok(d.includes('579') && d.includes('蜡质膜'),
+  '短毛球形态页渲染种族 579 与耐久站场结论');
+d = renderPage(path.join(OUT, 'leaders', 'bengbengguo', 'index.html'));
+ok(d.includes('蹦蹦果') && d.includes('高浓生物碱') && d.includes('NO1015'),
+  '蹦蹦果首领页渲染 NO1015 与特性升级（全部技能附带中毒）');
 
 console.log(`PASS ${pass} / FAIL ${fail}`);
 process.exit(fail ? 1 : 0);
