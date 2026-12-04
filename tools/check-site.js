@@ -548,7 +548,7 @@ ok(d.includes('飞行 550'),
  * 规则：1) 全站编号不得重复（同一精灵只属于一条线）；2) 已覆盖区块内部不得断档；
  * 3) 覆盖清单必须与 EXPECTED_BLOCKS 精确一致——扩量加线或撤线时必须显式更新此清单，
  *    防止序号断档再次被漏掉。 */
-const EXPECTED_BLOCKS = [[1, 87], [168, 170], [203, 204], [224, 225]]; // 扩量后在此登记新区块
+const EXPECTED_BLOCKS = [[1, 91], [168, 170], [203, 204], [224, 225]]; // 扩量后在此登记新区块
 const dexOwner = {};
 const lineDir = path.join(ROOT, 'data', 'site', 'lines');
 fs.readdirSync(lineDir).filter(f => f.endsWith('.json')).forEach(f => {
@@ -570,7 +570,7 @@ nums.slice(1).forEach(n => {
 if (nums.length) blocks.push([start, prev]);
 ok(JSON.stringify(blocks) === JSON.stringify(EXPECTED_BLOCKS),
   `图鉴编号覆盖区块应为 ${JSON.stringify(EXPECTED_BLOCKS)}，实际 ${JSON.stringify(blocks)}（扩量后更新 EXPECTED_BLOCKS）`);
-ok(nums.length === 94, `图鉴编号总数应为 94（38 线），实际 ${nums.length}`);
+ok(nums.length === 98, `图鉴编号总数应为 98（39 线），实际 ${nums.length}`);
 
 /* 3ah. NO.054-058 小灵面线 + 梦游线（2026-12-05 扩量：时间分支进化 + 双地区形态） */
 d = renderPage(path.join(OUT, 'pets', 'xiaolingmian', 'index.html'), '?scene=pve');
@@ -625,7 +625,7 @@ petDirs.forEach(k => {
     else formRankBad.push(k + ':' + fm.key);
   });
 });
-ok(formRankCount === 20 && !formRankBad.length,
+ok(formRankCount === 21 && !formRankBad.length,
   `20 个形态全部有独立 PVE/PVP Top3（Top1=培养结论），实际 ${formRankCount}${formRankBad.length ? ' 缺:' + formRankBad.join(',') : ''}`);
 
 d = renderPage(path.join(OUT, 'pets', 'yajiji', 'index.html'), '?scene=pve&form=dengyideng');
@@ -808,6 +808,17 @@ ok(d.includes('贪婪') && d.includes('下注') && d.includes('撕咬') && d.inc
 d = renderPage(path.join(OUT, 'pets', 'xiaoye', 'index.html'), '?scene=pve');
 ok(d.includes('力量增效') && d.includes('开朗'),
   'PVE 结论：开朗物攻速攻（力量增效+100% 叠攻 + 下注残血威力+100）');
+
+/* 3at. NO.088-091 乖乖鹄线（2026-12-05 扩量：洁癖增益接力 + 恶血脉分支孤傲） */
+d = renderPage(path.join(OUT, 'pets', 'guaiguaihu', 'index.html'));
+ok(d.includes('NO.088') && d.includes('NO.089') && d.includes('NO.090') && d.includes('洁癖'),
+  '乖乖鹄线进化链完整渲染（NO.088→089→090）与特性洁癖');
+d = renderPage(path.join(OUT, 'pets', 'guaiguaihu', 'index.html'), '?scene=pvp');
+ok(d.includes('润泽') && d.includes('泡沫幻影') && d.includes('乘风'),
+  'PVP 结论：洁癖增益接力流（润泽拉攻 + 泡沫幻影脱离 + 乘风提速）');
+d = renderPage(path.join(OUT, 'pets', 'guaiguaihu', 'index.html'), '?form=heiyu&scene=pvp');
+ok(d.includes('黑羽夫人') && d.includes('孤傲') && d.includes('栽赃'),
+  '黑羽夫人形态页渲染恶血脉分支特性孤傲与栽赃重炮');
 
 console.log(`PASS ${pass} / FAIL ${fail}`);
 process.exit(fail ? 1 : 0);
