@@ -548,7 +548,7 @@ ok(d.includes('飞行 550'),
  * 规则：1) 全站编号不得重复（同一精灵只属于一条线）；2) 已覆盖区块内部不得断档；
  * 3) 覆盖清单必须与 EXPECTED_BLOCKS 精确一致——扩量加线或撤线时必须显式更新此清单，
  *    防止序号断档再次被漏掉。 */
-const EXPECTED_BLOCKS = [[1, 53], [203, 204], [224, 225]]; // 扩量后在此登记新区块
+const EXPECTED_BLOCKS = [[1, 58], [203, 204], [224, 225]]; // 扩量后在此登记新区块
 const dexOwner = {};
 const lineDir = path.join(ROOT, 'data', 'site', 'lines');
 fs.readdirSync(lineDir).filter(f => f.endsWith('.json')).forEach(f => {
@@ -570,7 +570,38 @@ nums.slice(1).forEach(n => {
 if (nums.length) blocks.push([start, prev]);
 ok(JSON.stringify(blocks) === JSON.stringify(EXPECTED_BLOCKS),
   `图鉴编号覆盖区块应为 ${JSON.stringify(EXPECTED_BLOCKS)}，实际 ${JSON.stringify(blocks)}（扩量后更新 EXPECTED_BLOCKS）`);
-ok(nums.length === 57, `图鉴编号总数应为 57（23 线），实际 ${nums.length}`);
+ok(nums.length === 62, `图鉴编号总数应为 62（25 线），实际 ${nums.length}`);
+
+/* 3ah. NO.054-058 小灵面线 + 梦游线（2026-12-05 扩量：时间分支进化 + 双地区形态） */
+d = renderPage(path.join(OUT, 'pets', 'xiaolingmian', 'index.html'), '?scene=pve');
+ok(d.includes('NO.054') && d.includes('暗影灵面（睁眼的样子）') && d.includes('幽冥眼（睁眼的样子）'),
+  '小灵面线三阶进化链完整渲染（NO.054→055→056）');
+ok(d.includes('游戏内时间') && d.includes('18 点～次日 6 点') && d.includes('6 点～18 点'),
+  '时间分支进化按一手图鉴原文标注（夜晚睁眼 / 白天闭眼）');
+ok(d.includes('惊吓') && d.includes('无法对自己造成伤害'),
+  '全形态特性惊吓一致标注');
+d = renderPage(path.join(OUT, 'pets', 'xiaolingmian', 'index.html'), '?scene=pvp');
+ok(d.includes('能量压制消耗') && d.includes('背袭'),
+  'PVP 结论：能量压制消耗流（惊吓 + 背袭闭环）');
+d = renderPage(path.join(OUT, 'pets', 'xiaolingmian', 'index.html'), '?scene=pve&form=biyan');
+ok(d.includes('473') && d.includes('生命84'),
+  '暗影灵面闭眼形态页渲染种族 473 与防御分布结论');
+d = renderPage(path.join(OUT, 'pets', 'xiaolingmian', 'index.html'), '?scene=pve&form=biyan-final');
+ok(d.includes('592') && d.includes('生命105'),
+  '幽冥眼闭眼形态页渲染种族 592 与硬抗面板结论');
+d = renderPage(path.join(OUT, 'pets', 'mengyou', 'index.html'), '?scene=pve');
+ok(d.includes('NO.057') && d.includes('梦悠悠（穿星星睡衣的样子）'),
+  '梦游线两阶进化链完整渲染（NO.057→058）');
+ok(d.includes('做噩梦') && d.includes('更换入场的精灵失去 3 能量'),
+  '全形态特性做噩梦一致标注');
+d = renderPage(path.join(OUT, 'pets', 'mengyou', 'index.html'), '?scene=pvp');
+ok(d.includes('换人惩罚') && d.includes('摇篮曲'),
+  'PVP 结论：换人惩罚控制流（做噩梦 + 摇篮曲 + 操控）');
+d = renderPage(path.join(OUT, 'pets', 'mengyou', 'index.html'), '?scene=pve&form=jiushuiyi-final');
+ok(d.includes('618') && d.includes('魔攻157'),
+  '梦悠悠旧睡衣形态页渲染种族 618 与魔攻特化结论');
+ok(d.includes('原始形态') && d.includes('进化条件一手未展示'),
+  '旧睡衣形态如实标注原始形态与一手未展示进化条件');
 
 console.log(`PASS ${pass} / FAIL ${fail}`);
 process.exit(fail ? 1 : 0);
