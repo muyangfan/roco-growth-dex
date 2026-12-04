@@ -2,7 +2,7 @@
 
 > 交接人：木央氾（原需求方）
 > 文档日期：2026-12-04
-> 最近更新：2026-12-04 00:30 — 二轮复核补齐概览区字段（8 线），伙伴能力 22 线全覆盖，已接入 **22 条线 / 17 首领页 / 40 页**，校验 **213/213 全绿**，新增「每线必有伙伴能力数据」断言；双平台正式上线（GitHub Pages + Cloudflare Pages），push 后自动更新；新增**形态差异机制**（鸭吉吉 5 形态样板）与**伙伴能力机制**（骑乘/游泳/飞行/攀爬、体型、特性、特长、血脉、异地形态；社区 A/B/C 三档采纳）。
+> 最近更新：2026-12-04 01:00 — 三轮换源复核补齐 9 线缺口，伙伴能力 22 线全覆盖，已接入 **22 条线 / 17 首领页 / 40 页**，校验 **221/221 全绿**，新增「每线必有伙伴能力数据」断言；双平台正式上线（GitHub Pages + Cloudflare Pages），push 后自动更新；新增**形态差异机制**（鸭吉吉 5 形态样板）与**伙伴能力机制**（骑乘/游泳/飞行/攀爬、体型、特性、特长、血脉、异地形态；社区 A/B/C 三档采纳）。
 > 接手前必读：**第 2 节（内容红线）**、**第 6 节（接入 SOP）**、**第 8 节（工具链命令）**为硬性要求，改任何内容前先通读。
 
 ---
@@ -21,7 +21,7 @@
 | 模板 | `web/site-template/app.js` | 渲染器（原生 JS，单文件无框架） |
 | 模板 | `web/site-template/style.css` | 样式（18 系官方配色 + 交互态） |
 | 工具 | `tools/build-site.js` | 构建 + 数据校验 → 产出 `site/` |
-| 工具 | `tools/check-site.js` | 213 项断言（链接完整性 + 模拟 DOM 渲染 + 交互口径 + 伙伴能力） |
+| 工具 | `tools/check-site.js` | 221 项断言（链接完整性 + 模拟 DOM 渲染 + 交互口径 + 伙伴能力） |
 | 工具 | `tools/serve-site.js` | 本地预览 `http://127.0.0.1:8090/` |
 | 产物 | `site/` | 纯静态 40 页，**不入 git**（CI 每次重新构建） |
 | 原型 | `web/growth-preview.html` | 仅当年验证用，**不再迭代**，新功能不要求同步 |
@@ -195,7 +195,7 @@ node -e "require('./data/spirits.json').natures.forEach(n=>console.log(n.name,n.
 
 ```bash
 node tools/build-site.js          # 构建产物到 site/（自带数据校验：必填字段/adds≤3/排行第1名对齐/属性键合法）
-node tools/check-site.js          # 213 项断言：40 页链接完整性 + 模拟 DOM 渲染 + 交互口径 + 伙伴能力
+node tools/check-site.js          # 221 项断言：40 页链接完整性 + 模拟 DOM 渲染 + 交互口径 + 伙伴能力
 node tools/serve-site.js          # 本地预览 http://127.0.0.1:8090/（可传端口参数）
 ```
 
@@ -225,7 +225,7 @@ push 后约 1 分钟，GitHub Pages 与 Cloudflare Pages **各自自动重建上
 | WorkBuddy 临时链接 | — | ❌ 已下线（2026-12-04 19:13） |
 
 - GitHub 账号：`muyangfan`；仓库：`https://github.com/muyangfan/roco-growth-dex`（Public）。
-- GitHub Pages 由 `.github/workflows/deploy-pages.yml` 驱动（构建 → 213 校验 → 上传产物 → 部署）。
+- GitHub Pages 由 `.github/workflows/deploy-pages.yml` 驱动（构建 → 221 校验 → 上传产物 → 部署）。
 - Cloudflare Pages 连接同一仓库，构建命令 `node tools/build-site.js`，输出目录 `site`，环境变量 `NODE_VERSION=20`。
 - 详细配置手册见 `DEPLOY.md`。
 

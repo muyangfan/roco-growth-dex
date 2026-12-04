@@ -496,5 +496,31 @@ d = renderPage(path.join(OUT, 'pets', 'xuerongniao', 'index.html'), '?scene=pve'
 ok(d.includes('未成功抓取') || d.includes('以游戏内为准'),
   '岚鸟概览未抓取字段如实留白标注');
 
+/* 3ae. 三轮复核补齐（2026-12-05 凌晨三轮复核：换源 + 换提示词） */
+d = renderPage(path.join(OUT, 'pets', 'xuerongniao', 'index.html'), '?scene=pve');
+ok(d.includes('1.43–2.04 m') && d.includes('27.08–32.7 kg') && !d.includes('未成功抓取'),
+  '岚鸟身高体重经 rocokingdomworld.org 一手补齐，撤回留白标注');
+d = renderPage(path.join(OUT, 'pets', 'yajiji', 'index.html'), '?scene=pve');
+ok(d.includes('0.69–0.98 m') && d.includes('燃了鸭'),
+  '鸭吉吉身高体重按 BiliWiki 一手补录并标注形态来源');
+d = renderPage(path.join(OUT, 'pets', 'xiaoshuola', 'index.html'), '?scene=pve');
+ok(d.includes('保守派') && d.includes('0.76–1.08 m'),
+  '卷胡巨獭补录特性保守派与身高体重');
+d = renderPage(path.join(OUT, 'pets', 'youyingshu', 'index.html'), '?scene=pve');
+ok(d.includes('小偷小摸') && d.includes('0.64–0.92 m'),
+  '幽影树补录特性小偷小摸与身高体重');
+d = renderPage(path.join(OUT, 'pets', 'shifuxi', 'index.html'), '?scene=pve');
+ok(d.includes('刺肤'),
+  '石冠王蜥补录特性刺肤');
+d = renderPage(path.join(OUT, 'pets', 'diudiu', 'index.html'), '?scene=pve');
+ok(d.includes('草地') && d.includes('岩浆'),
+  '卡瓦重补录场地亲和草地/水域、抵触岩浆/雪地');
+d = renderPage(path.join(OUT, 'pets', 'lversongshu', 'index.html'), '?scene=pve');
+ok(d.includes('0.78–1.12 m') && d.includes('蹦床松鼠'),
+  '蹦床松鼠补录身高体重（一手 3 阶概览）');
+d = renderPage(path.join(OUT, 'pets', 'shuilanlan', 'index.html'), '?scene=pve');
+ok(d.includes('水系血脉') && d.includes('火系血脉'),
+  '水灵标注配置示例含两种血脉，印证血脉可改不写默认');
+
 console.log(`PASS ${pass} / FAIL ${fail}`);
 process.exit(fail ? 1 : 0);
