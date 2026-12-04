@@ -330,5 +330,27 @@ ok(d.includes('开朗') && d.includes('当头棒喝') && d.includes('闪燃') &&
 d = renderPage(path.join(OUT, 'leaders', 'fengbaozhanquan', 'index.html'));
 ok(d.includes('风暴战犬') && d.includes('全神贯注') && d.includes('562'), '风暴战犬首领页特性 + 种族值不变说明');
 
+/* 3x. 全量形态排查补漏（2026-12-04）：岚鸟三季 + 水泡壳蜕皮 */
+d = renderPage(path.join(OUT, 'pets', 'xuerongniao', 'index.html'), '?scene=pve');
+ok(d.includes('class="formbar"') && d.includes('form=chuntian') && d.includes('form=xiatian') && d.includes('form=qiutian'),
+  '岚鸟本体页有形态条，含春/夏/秋三形态链接');
+ok(d.includes('春天的样子') && d.includes('夏天的样子') && d.includes('秋天的样子') && !d.includes('form=yuantian'),
+  '形态短名通用化（不再写死鸭吉吉）+ 无一手未收录的冬季形态');
+d = renderPage(path.join(OUT, 'pets', 'xuerongniao', 'index.html'), '?scene=pve&form=xiatian');
+ok(d.includes('夏天的样子') && d.includes('物攻 133') && d.includes('开朗') && d.includes('力量增效'),
+  '岚鸟夏季形态页种族值/性格/技能整页跟随');
+d = renderPage(path.join(OUT, 'pets', 'xuerongniao', 'index.html'), '?scene=pvp&form=qiutian');
+ok(d.includes('秋天的样子') && d.includes('开朗') && d.includes('闪击'),
+  '岚鸟秋季形态 PVP 页性格跟随（社区末位推荐仍按一手技能配招）');
+d = renderPage(path.join(OUT, 'pets', 'xuerongniao', 'index.html'), '?scene=pve');
+ok(d.includes('一手图鉴未收录') && d.includes('冬天'), '岚鸟社区「冬天形态」异说如实标注不采纳');
+d = renderPage(path.join(OUT, 'pets', 'banbanke', 'index.html'), '?scene=pve');
+ok(d.includes('class="formbar"') && d.includes('form=tuipi') && d.includes('蜕皮时的样子'), '板板壳线本体页有蜕皮形态切换条');
+d = renderPage(path.join(OUT, 'pets', 'banbanke', 'index.html'), '?scene=pve&form=tuipi');
+ok(d.includes('生命 146') && d.includes('聪明') && d.includes('水泡盾'), '水泡壳蜕皮形态页面板/性格/技能整页跟随');
+d = renderPage(path.join(OUT, 'pets', 'banbanke', 'index.html'), '?scene=pve');
+ok(d.includes('357→347') && d.includes('475→462') && d.includes('594→577'),
+  '壳线三阶蜕皮形态种族值差异如实标注');
+
 console.log(`PASS ${pass} / FAIL ${fail}`);
 process.exit(fail ? 1 : 0);

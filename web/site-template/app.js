@@ -79,7 +79,9 @@
     return '<div class="formbar"><span class="fb-lbl">形态：' +
       '<a class="' + (formKey ? '' : 'on') + '" href="' + href('') + '">本体</a>' +
       arr.map(function (f) {
-        return '<a class="' + (formKey === f.key ? 'on' : '') + '" href="' + href(f.key) + '">' + esc(f.name.replace(/^鸭吉吉（|）$/g, '')) + '</a>';
+        /* 形态短名：优先 formName 字段（通用），否则按「（xxx）」提取，最后才整名 */
+        var short = f.formName || ((f.name.match(/（(.+)）/) || [])[1]) || f.name;
+        return '<a class="' + (formKey === f.key ? 'on' : '') + '" href="' + href(f.key) + '">' + esc(short) + '</a>';
       }).join('') + '</span><span class="fb-hint">形态种族值不同 → 最优性格与配招不同</span></div>';
   }
 
@@ -384,8 +386,8 @@
       var fRank = fc.nature ? [{ nature: fc.nature, plus: fc.plus, minus: fc.minus, why: fWhy }] : null;
       var fNote = '<div class="ranknote"><b>形态差异：</b>' + esc(f.stats) + '。' +
         (scene === 'pvp' ? esc(sp.refNotePvp) : esc(sp.refNotePve)) + '</div>';
-      var fExtra = '<div class="vbox"><div class="k">③ 本形态与本体培养结论不同</div><div class="why">' +
-        '本形态种族值与本体不同，性格与配招按本形态面板重新推导，不沿用本体结论。' + esc(f.trait) + '。</div></div>';
+      var fExtra = '<div class="vbox"><div class="k">③ 本形态的面板与配招</div><div class="why">' +
+        '本形态种族值与本体不同，性格与配招按本形态面板与专属技能池给出，不沿用本体结论。' + esc(f.trait) + '。</div></div>';
       document.getElementById('main').innerHTML =
         pageHead(dispName(sp), elemBadges(sp.el, 'ftag elem'), '图鉴编号 ' + sp.chain[0].no) +
         chainHtml(null, stage) + formBar(sp) + sceneBar() + fNote +
