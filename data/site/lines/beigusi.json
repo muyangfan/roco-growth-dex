@@ -104,5 +104,90 @@
    }
   ]
  },
- "leaders": []
+ "leaders": [],
+ "forms": [
+  {
+   "key": "jinglingbeise",
+   "name": "精灵贝瑟",
+   "formName": "精灵贝瑟（噩梦污染形态）",
+   "stats": "待查证 · 噩梦污染形态，种族值待查证",
+   "trait": "贪心算法：1号位技能获得传动1，且使用后使敌方获得6层灼烧（污染形态继承）",
+   "pve": {
+    "nature": "聪明",
+    "plus": "spa",
+    "minus": "atk",
+    "adds": [
+     "spa",
+     "hp",
+     "spd"
+    ],
+    "skills": [
+     "魔法增效",
+     "引燃",
+     "充分燃烧",
+     "阳火增辉"
+    ],
+    "why": "噩梦污染形态，特性与基础形态相同。聪明主推。"
+   },
+   "pvp": {
+    "nature": "聪明",
+    "plus": "spa",
+    "minus": "atk",
+    "adds": [
+     "spa",
+     "hp",
+     "spd"
+    ],
+    "skills": [
+     "魔法增效",
+     "引燃",
+     "充分燃烧",
+     "阳火增辉"
+    ],
+    "why": "噩梦污染形态，特性与基础形态相同。聪明主推。"
+   },
+   "natureRank": {
+    "pve": [
+     {
+      "nature": "聪明",
+      "plus": "spa",
+      "minus": "atk",
+      "why": "聪明主推"
+     },
+     {
+      "nature": "胆小",
+      "plus": "spe",
+      "minus": "atk",
+      "why": "速度备选"
+     },
+     {
+      "nature": "平和",
+      "plus": "hp",
+      "minus": "spa",
+      "why": "站场备选"
+     }
+    ],
+    "pvp": [
+     {
+      "nature": "聪明",
+      "plus": "spa",
+      "minus": "atk",
+      "why": "聪明主推"
+     },
+     {
+      "nature": "胆小",
+      "plus": "spe",
+      "minus": "atk",
+      "why": "速度备选"
+     },
+     {
+      "nature": "平和",
+      "plus": "hp",
+      "minus": "spa",
+      "why": "站场备选"
+     }
+    ]
+   }
+  }
+ ]
 }

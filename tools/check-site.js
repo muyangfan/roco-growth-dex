@@ -625,8 +625,8 @@ petDirs.forEach(k => {
     else formRankBad.push(k + ':' + fm.key);
   });
 });
-ok(formRankCount === 25 && !formRankBad.length,
-  `25 个形态全部有独立 PVE/PVP Top3（Top1=培养结论），实际 ${formRankCount}${formRankBad.length ? ' 缺:' + formRankBad.join(',') : ''}`);
+ok(formRankCount === 31 && !formRankBad.length,
+  `31 个形态全部有独立 PVE/PVP Top3（Top1=培养结论），实际 ${formRankCount}${formRankBad.length ? ' 缺:' + formRankBad.join(',') : ''}`);
 
 d = renderPage(path.join(OUT, 'pets', 'yajiji', 'index.html'), '?scene=pve&form=dengyideng');
 ok(d.includes('本形态推荐性格 · Top3'), '形态页渲染「本形态推荐性格 · Top3」卡');
