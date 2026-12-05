@@ -1776,6 +1776,128 @@
    "affinity": [],
    "aversion": [],
    "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。"
+  },
+  "liehuoshouhu": {
+   "height": "0.99–1.42 m",
+   "weight": "76.5–87.5 kg",
+   "trait": "蒸汽膨胀：己方精灵每使用1次火系技能，自己入场时获得全技能威力+10",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [
+    "岩浆"
+   ],
+   "aversion": [
+    "水域"
+   ],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。"
+  },
+  "wuzheji": {
+   "height": "待查证",
+   "weight": "待查证",
+   "trait": "斗技：应对成功后获得全技能威力永久+20",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [
+    "岩浆"
+   ],
+   "aversion": [
+    "水域"
+   ],
+   "note": "一手图鉴 omniwiki 收录特性。"
+  },
+  "shenlanjing": {
+   "height": "2–2.65 m",
+   "weight": "645–700 kg",
+   "trait": "倾轧：携带的技能受能耗变化效果的影响翻倍",
+   "ride": {
+    "modes": [
+     "奔跑",
+     "游泳"
+    ],
+    "stamina": 20
+   },
+   "affinity": [
+    "水域"
+   ],
+   "aversion": [
+    "草"
+   ],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。"
+  },
+  "hailianzhangchuan": {
+   "height": "待查证",
+   "weight": "待查证",
+   "trait": "身经百练：己方精灵每触发1次应对，入场时本系技能威力提升20%",
+   "ride": {
+    "modes": [
+     "奔跑",
+     "游泳"
+    ],
+    "stamina": 20
+   },
+   "affinity": [
+    "水域"
+   ],
+   "aversion": [],
+   "note": "百度百科收录特性。"
+  },
+  "lilayao": {
+   "height": "0.94–1.1 m",
+   "weight": "38.6–49.5 kg",
+   "trait": "吟游之弦：赋予的印记不会替换其他印记，而是同时生效",
+   "ride": {
+    "modes": [
+     "奔跑",
+     "游泳"
+    ],
+    "stamina": 20
+   },
+   "affinity": [
+    "水域"
+   ],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。"
+  },
+  "hunluanyucai": {
+   "height": "1.36–1.54 m",
+   "weight": "36.9–48.2 kg",
+   "trait": "涂鸦：使用非本系技能时威力+50%",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "BiliWiki 收录身高体重与特性。"
+  },
+  "caidiesha": {
+   "height": "待查证",
+   "weight": "待查证",
+   "trait": "水翼推进：己方精灵每使用1次水系技能，自己入场时获得全技能能耗-1",
+   "ride": {
+    "modes": [
+     "奔跑",
+     "游泳"
+    ],
+    "stamina": 20
+   },
+   "affinity": [
+    "水域"
+   ],
+   "aversion": [
+    "草"
+   ],
+   "note": "一手图鉴 rocokingdomworld.org 收录特性。进化链风铃鲨→蓝蝶鲨→彩蝶鲨。"
   }
  }
 }
