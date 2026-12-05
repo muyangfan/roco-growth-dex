@@ -548,7 +548,7 @@ ok(d.includes('飞行 550'),
  * 规则：1) 全站编号不得重复（同一精灵只属于一条线）；2) 已覆盖区块内部不得断档；
  * 3) 覆盖清单必须与 EXPECTED_BLOCKS 精确一致——扩量加线或撤线时必须显式更新此清单，
  *    防止序号断档再次被漏掉。 */
-const EXPECTED_BLOCKS = [[1, 107], [115, 117], [131, 131], [133, 133], [136, 136], [138, 138], [141, 141], [144, 144], [158, 158], [162, 162], [168, 170], [173, 173], [175, 175], [179, 179], [203, 204], [213, 213], [224, 225], [251, 251], [264, 264], [282, 282], [288, 288], [290, 290], [292, 292], [295, 295], [297, 297], [321, 321], [324, 324]]; // 扩量后在此登记新区块
+const EXPECTED_BLOCKS = [[1, 107], [115, 117], [128, 128], [131, 131], [133, 133], [136, 136], [138, 138], [141, 141], [144, 144], [158, 158], [162, 162], [168, 170], [173, 173], [175, 175], [179, 179], [203, 204], [213, 213], [224, 225], [251, 251], [264, 264], [282, 282], [288, 288], [290, 290], [292, 292], [295, 295], [297, 297], [305, 306], [321, 321], [324, 324], [364, 364], [416, 416]]; // 扩量后在此登记新区块
 const dexOwner = {};
 const lineDir = path.join(ROOT, 'data', 'site', 'lines');
 fs.readdirSync(lineDir).filter(f => f.endsWith('.json')).forEach(f => {
@@ -570,7 +570,7 @@ nums.slice(1).forEach(n => {
 if (nums.length) blocks.push([start, prev]);
 ok(JSON.stringify(blocks) === JSON.stringify(EXPECTED_BLOCKS),
   `图鉴编号覆盖区块应为 ${JSON.stringify(EXPECTED_BLOCKS)}，实际 ${JSON.stringify(blocks)}（扩量后更新 EXPECTED_BLOCKS）`);
-ok(nums.length === 139, `图鉴编号总数应为 139（72 线），实际 ${nums.length}`);
+ok(nums.length === 144, `图鉴编号总数应为 144（77 线），实际 ${nums.length}`);
 
 /* 3ah. NO.054-058 小灵面线 + 梦游线（2026-12-05 扩量：时间分支进化 + 双地区形态） */
 d = renderPage(path.join(OUT, 'pets', 'xiaolingmian', 'index.html'), '?scene=pve');
@@ -991,6 +991,33 @@ ok(d.includes('NO.115') && d.includes('仪式巨像') && d.includes('观星'),
   '仪式巨像渲染 NO.115 与特性观星');
 ok(d.includes('星轨裂变') && d.includes('稳重'),
   '仪式巨像 PVE 稳重物防星陨流');
+
+/* 3x. 批次4：NO.128-416 扩量（2026-12-05） */
+d = renderPage(path.join(OUT, 'pets', 'kukuguo', 'index.html'), '?scene=pve');
+ok(d.includes('NO.128') && d.includes('哭哭菇') && d.includes('吸积盘'),
+  '哭哭菇渲染 NO.128 与特性吸积盘');
+ok(d.includes('心灵洞悉') && d.includes('胆小'),
+  '哭哭菇 PVE 胆小星陨消耗流');
+d = renderPage(path.join(OUT, 'pets', 'gujuzheng', 'index.html'), '?scene=pvp');
+ok(d.includes('NO.305') && d.includes('古卷执政官') && d.includes('图书守卫者'),
+  '古卷执政官渲染 NO.305 与特性图书守卫者');
+ok(d.includes('蓄能轰击') && d.includes('聪明'),
+  '古卷执政官 PVP 聪明魔攻反制流');
+d = renderPage(path.join(OUT, 'pets', 'gujuxiaomoxiang', 'index.html'), '?scene=pve');
+ok(d.includes('NO.306') && d.includes('古卷匣魔像') && d.includes('构装契约者'),
+  '古卷匣魔像渲染 NO.306 与特性构装契约者');
+ok(d.includes('魔能爆') && d.includes('聪明'),
+  '古卷匣魔像 PVE 聪明魔攻反制流');
+d = renderPage(path.join(OUT, 'pets', 'xiaochougongjue', 'index.html'), '?scene=pvp');
+ok(d.includes('NO.364') && d.includes('小丑公爵') && d.includes('戏耍'),
+  '小丑公爵渲染 NO.364 与特性戏耍');
+ok(d.includes('蝙蝠') && d.includes('开朗'),
+  '小丑公爵 PVP 开朗物攻爆发流');
+d = renderPage(path.join(OUT, 'pets', 'jiaer', 'index.html'), '?scene=pve');
+ok(d.includes('NO.416') && d.includes('加尔') && d.includes('有求必应'),
+  '加尔渲染 NO.416 与特性有求必应');
+ok(d.includes('许愿星') && d.includes('胆小'),
+  '加尔 PVE 胆小魔攻控场流');
 
 console.log(`PASS ${pass} / FAIL ${fail}`);
 process.exit(fail ? 1 : 0);

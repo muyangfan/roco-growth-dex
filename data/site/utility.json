@@ -1326,6 +1326,76 @@
    "affinity": [],
    "aversion": [],
    "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。"
+  },
+  "kukuguo": {
+   "height": "待查证",
+   "weight": "待查证",
+   "trait": "吸积盘：回合结束时敌方获得2层星陨印记",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 omniwiki 收录特性。"
+  },
+  "gujuzheng": {
+   "height": "1.91–2.21 m",
+   "weight": "98.8–135.5 kg",
+   "trait": "图书守卫者：入场时若自己魔力值为1，获得双攻+100%",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。"
+  },
+  "gujuxiaomoxiang": {
+   "height": "待查证",
+   "weight": "待查证",
+   "trait": "构装契约者：入场时若敌方魔力值为1，自己获得双防+50%",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 omniwiki 收录特性。"
+  },
+  "xiaochougongjue": {
+   "height": "1.24–1.63 m",
+   "weight": "38.5–47.6 kg",
+   "trait": "戏耍：自己无法回复生命，将回复生命变为敌方扣除等量生命",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。"
+  },
+  "jiaer": {
+   "height": "0.71–1.01 m",
+   "weight": "19.2–21.5 kg",
+   "trait": "有求必应：使用「选择」技能后额外使用1次另一种「选择」效果",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。S3赛季传说精灵。"
   }
  }
 }
