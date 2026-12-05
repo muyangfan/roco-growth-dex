@@ -570,7 +570,7 @@ nums.slice(1).forEach(n => {
 if (nums.length) blocks.push([start, prev]);
 ok(JSON.stringify(blocks) === JSON.stringify(EXPECTED_BLOCKS),
   `图鉴编号覆盖区块应为 ${JSON.stringify(EXPECTED_BLOCKS)}，实际 ${JSON.stringify(blocks)}（扩量后更新 EXPECTED_BLOCKS）`);
-ok(nums.length === 240, `图鉴编号总数应为 240（126 线），实际 ${nums.length}`);
+ok(nums.length === 242, `图鉴编号总数应为 242（126 线），实际 ${nums.length}`);
 
 /* 3ah. NO.054-058 小灵面线 + 梦游线（2026-12-05 扩量：时间分支进化 + 双地区形态） */
 d = renderPage(path.join(OUT, 'pets', 'xiaolingmian', 'index.html'), '?scene=pve');
