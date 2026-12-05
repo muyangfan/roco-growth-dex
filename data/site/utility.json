@@ -1070,6 +1070,155 @@
     "水域"
    ],
    "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。"
+  },
+  "gongpingge": {
+   "height": "0.45–0.6 m",
+   "weight": "2.5–3.94 kg",
+   "trait": "衡量：入场时复制敌方增益，在场时敌方获得增益自己也会获得",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。"
+  },
+  "shiboluo": {
+   "height": "1.2–1.6 m",
+   "weight": "86.8–113 kg",
+   "trait": "消波块：每携带1个水系技能进入战斗，地系技能能耗-1",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [
+    "水域"
+   ],
+   "aversion": [
+    "岩浆"
+   ],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。"
+  },
+  "jiemiegulong": {
+   "height": "待查证",
+   "weight": "待查证",
+   "trait": "不朽：力竭3回合后复活",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 omniwiki 收录特性，身世体重待查证。"
+  },
+  "liduxiuluo": {
+   "height": "1.45–1.55 m",
+   "weight": "33.75–41.6 kg",
+   "trait": "侵蚀：敌方每有1层中毒效果，自己获得连击数+1",
+   "ride": {
+    "modes": [
+     "奔跑",
+     "飞行"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。"
+  },
+  "longxipuer": {
+   "height": "1.93–2.4 m",
+   "weight": "96.5–115 kg",
+   "trait": "付给恶魔的赎价：击败敌方精灵时敌方额外损失1点魔力",
+   "ride": {
+    "modes": [
+     "奔跑",
+     "游泳",
+     "飞行"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "百度百科收录身高体重与特性。S1赛季传说精灵。"
+  },
+  "lidengyu": {
+   "height": "0.62–0.89 m",
+   "weight": "26.8–31.5 kg",
+   "trait": "对流：自己的能耗增加变为能耗降低，能耗降低变为能耗增加",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [
+    "水域"
+   ],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。"
+  },
+  "qieguangwen": {
+   "height": "待查证",
+   "weight": "待查证",
+   "trait": "血型吸引：敌方每携带1种系别的技能，自己攻击时威力+10",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 omniwiki 收录特性。S1赛季奇遇精灵。"
+  },
+  "zhixuyoumo": {
+   "height": "1.59–1.72 m",
+   "weight": "45.6–60.1 kg",
+   "trait": "绝对秩序：受到非敌方系别的技能攻击时伤害-50%",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。"
+  },
+  "duocaifangfang": {
+   "height": "待查证",
+   "weight": "待查证",
+   "trait": "盲拧：回合开始时技能顺序打乱，4号位的技能能耗-4",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 omniwiki 收录特性。"
+  },
+  "shengjiajishi": {
+   "height": "待查证",
+   "weight": "待查证",
+   "trait": "正位宝剑：仅能用1号位技能（首领化后解锁全技能）",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "社区攻略收录特性与配招，身高体重待查证。"
   }
  }
 }

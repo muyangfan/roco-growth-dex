@@ -548,7 +548,7 @@ ok(d.includes('飞行 550'),
  * 规则：1) 全站编号不得重复（同一精灵只属于一条线）；2) 已覆盖区块内部不得断档；
  * 3) 覆盖清单必须与 EXPECTED_BLOCKS 精确一致——扩量加线或撤线时必须显式更新此清单，
  *    防止序号断档再次被漏掉。 */
-const EXPECTED_BLOCKS = [[1, 107], [133, 133], [136, 136], [138, 138], [141, 141], [144, 144], [158, 158], [168, 170], [203, 204], [224, 225], [297, 297]]; // 扩量后在此登记新区块
+const EXPECTED_BLOCKS = [[1, 107], [133, 133], [136, 136], [138, 138], [141, 141], [144, 144], [158, 158], [162, 162], [168, 170], [173, 173], [175, 175], [203, 204], [224, 225], [264, 264], [282, 282], [290, 290], [292, 292], [295, 295], [297, 297], [321, 321], [324, 324]]; // 扩量后在此登记新区块
 const dexOwner = {};
 const lineDir = path.join(ROOT, 'data', 'site', 'lines');
 fs.readdirSync(lineDir).filter(f => f.endsWith('.json')).forEach(f => {
@@ -570,7 +570,7 @@ nums.slice(1).forEach(n => {
 if (nums.length) blocks.push([start, prev]);
 ok(JSON.stringify(blocks) === JSON.stringify(EXPECTED_BLOCKS),
   `图鉴编号覆盖区块应为 ${JSON.stringify(EXPECTED_BLOCKS)}，实际 ${JSON.stringify(blocks)}（扩量后更新 EXPECTED_BLOCKS）`);
-ok(nums.length === 121, `图鉴编号总数应为 121（55 线），实际 ${nums.length}`);
+ok(nums.length === 131, `图鉴编号总数应为 131（65 线），实际 ${nums.length}`);
 
 /* 3ah. NO.054-058 小灵面线 + 梦游线（2026-12-05 扩量：时间分支进化 + 双地区形态） */
 d = renderPage(path.join(OUT, 'pets', 'xiaolingmian', 'index.html'), '?scene=pve');
@@ -902,6 +902,58 @@ ok(d.includes('NO.158') && d.includes('炽心勇狮') && d.includes('圣火骑�
   '炽心勇狮渲染 NO.158 与特性圣火骑士');
 ok(d.includes('叠势') && d.includes('聪明'),
   '炽心勇狮 PVE 聪明魔攻暴击流');
+
+/* 3v. 批次2：NO.162-324 扩量（2026-12-05） */
+d = renderPage(path.join(OUT, 'pets', 'gongpingge', 'index.html'), '?scene=pve');
+ok(d.includes('NO.162') && d.includes('公平鸽') && d.includes('衡量'),
+  '公平鸽渲染 NO.162 与特性衡量');
+ok(d.includes('魔法增效') && d.includes('聪明'),
+  '公平鸽 PVE 聪明魔攻反制流');
+d = renderPage(path.join(OUT, 'pets', 'shiboluo', 'index.html'), '?scene=pvp');
+ok(d.includes('NO.173') && d.includes('嗜波螺') && d.includes('消波块'),
+  '嗜波螺渲染 NO.173 与特性消波块');
+ok(d.includes('岩石爆') && d.includes('稳重'),
+  '嗜波螺 PVP 稳重物防坦克流');
+d = renderPage(path.join(OUT, 'pets', 'shengjiajishi', 'index.html'), '?scene=pve');
+ok(d.includes('NO.175') && d.includes('圣剑') && d.includes('正位宝剑'),
+  '圣剑-X渲染 NO.175 与特性正位宝剑');
+ok(d.includes('齿轮扭矩') && d.includes('固执'),
+  '圣剑-X PVE 固执物攻坦克流');
+d = renderPage(path.join(OUT, 'pets', 'jiemiegulong', 'index.html'), '?scene=pvp');
+ok(d.includes('NO.290') && d.includes('寂灭骨龙') && d.includes('不朽'),
+  '寂灭骨龙渲染 NO.290 与特性不朽');
+ok(d.includes('穿膛') && d.includes('固执'),
+  '寂灭骨龙 PVP 固执物攻爆发流');
+d = renderPage(path.join(OUT, 'pets', 'liduxiuluo', 'index.html'), '?scene=pve');
+ok(d.includes('NO.292') && d.includes('厉毒修萝') && d.includes('侵蚀'),
+  '厉毒修萝渲染 NO.292 与特性侵蚀');
+ok(d.includes('连续毒针') && d.includes('开朗'),
+  '厉毒修萝 PVE 开朗连击中毒流');
+d = renderPage(path.join(OUT, 'pets', 'longxipuer', 'index.html'), '?scene=pvp');
+ok(d.includes('NO.295') && d.includes('龙息帕尔') && d.includes('付给恶魔的赎价'),
+  '龙息帕尔渲染 NO.295 与特性付给恶魔的赎价');
+ok(d.includes('龙吟') && d.includes('固执'),
+  '龙息帕尔 PVP 固执物攻爆发流');
+d = renderPage(path.join(OUT, 'pets', 'lidengyu', 'index.html'), '?scene=pve');
+ok(d.includes('NO.321') && d.includes('利灯鱼') && d.includes('对流'),
+  '利灯鱼渲染 NO.321 与特性对流');
+ok(d.includes('涌泉') && d.includes('聪明'),
+  '利灯鱼 PVE 聪明魔攻能耗流');
+d = renderPage(path.join(OUT, 'pets', 'qieguangwen', 'index.html'), '?scene=pvp');
+ok(d.includes('NO.324') && d.includes('窃光蚊') && d.includes('血型吸引'),
+  '窃光蚊渲染 NO.324 与特性血型吸引');
+ok(d.includes('光之矛') && d.includes('开朗'),
+  '窃光蚊 PVP 开朗物攻多段流');
+d = renderPage(path.join(OUT, 'pets', 'zhixuyoumo', 'index.html'), '?scene=pve');
+ok(d.includes('NO.282') && d.includes('秩序鱿墨') && d.includes('绝对秩序'),
+  '秩序鱿墨渲染 NO.282 与特性绝对秩序');
+ok(d.includes('超级糖果') && d.includes('开朗'),
+  '秩序鱿墨 PVE 开朗物攻控场流');
+d = renderPage(path.join(OUT, 'pets', 'duocaifangfang', 'index.html'), '?scene=pvp');
+ok(d.includes('NO.264') && d.includes('多彩方方') && d.includes('盲拧'),
+  '多彩方方渲染 NO.264 与特性盲拧');
+ok(d.includes('金属噪音') && d.includes('胆小'),
+  '多彩方方 PVP 胆小魔攻能耗流');
 
 console.log(`PASS ${pass} / FAIL ${fail}`);
 process.exit(fail ? 1 : 0);
