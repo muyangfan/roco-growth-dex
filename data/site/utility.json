@@ -1989,6 +1989,39 @@
     "地"
    ],
    "note": "一手图鉴 omniwiki 收录特性。"
+  },
+  "bingzuanbulusi": {
+   "height": "1.21–1.72 m",
+   "weight": "49.5–58.6 kg",
+   "trait": "冰钻：敌方携带技能总能耗每有1点，自己攻击时威力+10%",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [
+    "雪山"
+   ],
+   "aversion": [
+    "岩浆"
+   ],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。进化链布鲁斯→雪顶布鲁斯→冰钻布鲁斯。"
+  },
+  "gaojiaoyu": {
+   "height": "0.81–1.16 m",
+   "weight": "18–24.91 kg",
+   "trait": "起飞加速：本场战斗首次使用的技能获得迅捷",
+   "ride": {
+    "modes": [
+     "奔跑",
+     "飞行"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。进化链小鹬→鄙目鹬→高脚鹬。"
   }
  }
 }
