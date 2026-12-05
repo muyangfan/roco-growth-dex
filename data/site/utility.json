@@ -1396,6 +1396,96 @@
    "affinity": [],
    "aversion": [],
    "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。S3赛季传说精灵。"
+  },
+  "yashemousi": {
+   "height": "待查证",
+   "weight": "待查证",
+   "trait": "思维之盾：应对成功后下次行动技能能耗-5",
+   "ride": {
+    "modes": [
+     "奔跑",
+     "游泳"
+    ],
+    "stamina": 20
+   },
+   "affinity": [
+    "水域"
+   ],
+   "aversion": [],
+   "note": "一手图鉴 omniwiki 收录特性。雨天队成员。"
+  },
+  "numengcat": {
+   "height": "待查证",
+   "weight": "待查证",
+   "trait": "威慑：成功打断敌方技能后限制其2回合内无法使用该技能",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "百度百科收录特性与种族值。"
+  },
+  "jiuyougu": {
+   "height": "1.55–1.65 m",
+   "weight": "42–58 kg",
+   "trait": "多人宿舍：自己的能量可以超过能量上限",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。"
+  },
+  "banxiao": {
+   "height": "0.68–0.81 m",
+   "weight": "15.9–23.8 kg",
+   "trait": "逐魂鸟：能耗≤1的攻击技能无法对自己造成伤害",
+   "ride": {
+    "modes": [
+     "奔跑",
+     "飞行"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。"
+  },
+  "emohongzuan": {
+   "height": "1.32–1.55 m",
+   "weight": "42.5–62 kg",
+   "trait": "振奋虫心：主动击败敌方后己方队伍获得5次随机奉献",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。"
+  },
+  "chunhuatu": {
+   "height": "待查证",
+   "weight": "待查证",
+   "trait": "系统发育：获得能量或生命时将等量随机分配给场下精灵",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [
+    "草地"
+   ],
+   "aversion": [],
+   "note": "一手图鉴 omniwiki 收录特性。共创精灵。"
   }
  }
 }
