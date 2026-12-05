@@ -2137,6 +2137,104 @@
     "岩浆"
    ],
    "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。进化链雪灵兽→幻雪兽→饮雪狂兽。"
+  },
+  "kabo": {
+   "height": "0.47–0.67 m",
+   "weight": "2.6–3.77 kg",
+   "trait": "诅咒：每受到1次技能攻击不含连击，敌方获得1层暗涌印记",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。进化链卡波→卡拉波斯。"
+  },
+  "wulata": {
+   "height": "1.85–2.1 m",
+   "weight": "48.8–63.29 kg",
+   "trait": "恶魔的晚宴：主动击败敌方精灵时自己永久获得双攻+50%",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。进化链乌达→迷你乌→乌拉塔。"
+  },
+  "jiguangqianshou": {
+   "height": "待查证",
+   "weight": "待查证",
+   "trait": "月光审判：攻击时若敌方血脉是首领血脉技能威力+100%",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org/omniwiki 收录特性。S1赛季战令精灵。进化链犀角鸟→光纤兽→疾光千兽。"
+  },
+  "shuaishuaimoou": {
+   "height": "0.89–1.27 m",
+   "weight": "15.1–21.2 kg",
+   "trait": "盲从：可携带多个复写/借用/取念技能，非幻系技能能耗-2",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。进化链牵线木偶→帅帅魔偶。"
+  },
+  "poeryou": {
+   "height": "0.71–1.01 m",
+   "weight": "10.3–17.1 kg",
+   "trait": "迎宾：自己或其他精灵离场时更换入场的精灵获得萌化",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。进化链点点→珀尔鼬。"
+  },
+  "mengxiangsan": {
+   "height": "待查证",
+   "weight": "待查证",
+   "trait": "鼓气：使用能耗为3的技能时获得攻防+20%",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 omniwiki 收录特性。"
+  },
+  "gudemaomao": {
+   "height": "待查证",
+   "weight": "待查证",
+   "trait": "全场巧变：双方技能随机变为同系别其他技能",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "百度百科收录特性。S2赛季马戏团奇遇精灵。进化链咕咕帽→咕德帽帽。"
   }
  }
 }
