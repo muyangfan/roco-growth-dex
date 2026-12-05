@@ -1898,6 +1898,97 @@
     "草"
    ],
    "note": "一手图鉴 rocokingdomworld.org 收录特性。进化链风铃鲨→蓝蝶鲨→彩蝶鲨。"
+  },
+  "kula": {
+   "height": "0.99–1.24 m",
+   "weight": "19.5–23.5 kg",
+   "trait": "噼啪！入场后首次行动所选技能使用次数+1",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。首领化风暴酷拉。"
+  },
+  "jingjidianhuan": {
+   "height": "待查证",
+   "weight": "待查证",
+   "trait": "防过载保护：每次行动后脱离",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [
+    "地"
+   ],
+   "note": "一手图鉴 omniwiki 收录特性。"
+  },
+  "shenyuanwa": {
+   "height": "0.87–1.15 m",
+   "weight": "6–9.05 kg",
+   "trait": "王子的诺言：每回合各1次，获得增益时全技能能耗-1，获得减益时全技能能耗+1",
+   "ride": {
+    "modes": [
+     "奔跑",
+     "游泳"
+    ],
+    "stamina": 20
+   },
+   "affinity": [
+    "水域"
+   ],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。"
+  },
+  "pilididi": {
+   "height": "1.6–1.87 m",
+   "weight": "66.8–89.3 kg",
+   "trait": "安可：使用光系技能后回合结束时自己返场",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。S2赛季奇遇精灵。"
+  },
+  "leishenzhizi": {
+   "height": "1.44–1.73 m",
+   "weight": "77–91.3 kg",
+   "trait": "电子音乐：天气为雷鸣时使用电系技能后敌方获得引电",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。"
+  },
+  "dongdongchangjinglu": {
+   "height": "待查证",
+   "weight": "待查证",
+   "trait": "蓄电池：每入场1次永久获得双攻+20%",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [
+    "地"
+   ],
+   "note": "一手图鉴 omniwiki 收录特性。"
   }
  }
 }
