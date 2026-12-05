@@ -2378,6 +2378,111 @@
    ],
    "aversion": [],
    "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。进化链翡翠水母→琉璃水母。"
+  },
+  "xuegui": {
+   "height": "待查证",
+   "weight": "待查证",
+   "trait": "雪天使者：每使用两次冰系技能使敌方获得5层冻结，叠至10层造成敌方50%生命值伤害",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [
+    "雪山"
+   ],
+   "aversion": [
+    "岩浆"
+   ],
+   "note": "S2赛季战令精灵。进化链圆胖雪兽→裹冰棱草叶→巨型雪怪。"
+  },
+  "juguxiang": {
+   "height": "0.93–1.2 m",
+   "weight": "35.6–59.1 kg",
+   "trait": "合拍：回合内自身与敌方技能系别类型或能耗有一项相同，回合结束时物攻与物防永久提升20%",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "S2赛季奇遇精灵。进化链小鼓象→巨鼓象。"
+  },
+  "yanhuajue": {
+   "height": "0.6–0.88 m",
+   "weight": "10.5–22.5 kg",
+   "trait": "焰色反应：在场时将衰减的灼烧效果转化为相同层数的中毒",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [
+    "岩浆"
+   ],
+   "aversion": [],
+   "note": "S2赛季奇遇精灵。进化链烟火团→烟花伯爵。"
+  },
+  "heimaowushi": {
+   "height": "0.85–0.97 m",
+   "weight": "约8–9 kg",
+   "trait": "预警：若敌方技能足够击败自己回合开始时自己获得速度+50",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "百度百科收录身高体重与特性。进化链小黑猫→黑猫巫师。"
+  },
+  "beikuguo": {
+   "height": "待查证",
+   "weight": "待查证",
+   "trait": "吸积盘：回合结束时敌方获得2层星陨印记",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 omniwiki 收录特性。名录记恶系一手记幻系以一手为准。"
+  },
+  "yeyoumo": {
+   "height": "1.38–1.75 m",
+   "weight": "49.3–71.3 kg",
+   "trait": "异类：携带的翼系攻击技能获得选择能耗+1攻击时吸血50%",
+   "ride": {
+    "modes": [
+     "奔跑",
+     "飞行"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。进化链觅觅蝠→翻翻蝠→夜游魔。"
+  },
+  "jueshiju": {
+   "height": "待查证",
+   "weight": "待查证",
+   "trait": "瞳中倒影：自身退场时强制与下一只入场的精灵按当前生命值百分比交换血量",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "S3赛季精灵。进化链瑰眼仔→耳翎瑰魅→邪眼巨魔。"
   }
  }
 }
