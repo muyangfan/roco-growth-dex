@@ -1580,6 +1580,84 @@
     "岩浆"
    ],
    "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。多种口味形态种族值相同。"
+  },
+  "amiyate": {
+   "height": "0.57–0.79 m",
+   "weight": "38.5–49.2 kg",
+   "trait": "石头大餐：能量不足时消耗5%生命代替1能量",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [
+    "沙漠"
+   ],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。进化链阿米亚特→阿米樱→罗隐。"
+  },
+  "lifangren": {
+   "height": "待查证",
+   "weight": "待查证",
+   "trait": "盲拧：回合开始时技能顺序打乱，4号位的技能能耗-4",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 omniwiki 收录特性。"
+  },
+  "beigusi": {
+   "height": "1.55–1.8 m",
+   "weight": "248–286 kg",
+   "trait": "贪心算法：1号位技能获得传动1且使用后使敌方获得6层灼烧",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [
+    "岩浆"
+   ],
+   "aversion": [
+    "水域"
+   ],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。S1赛季奇遇精灵。"
+  },
+  "kaluoer": {
+   "height": "0.7–1 m",
+   "weight": "21.4–25.6 kg",
+   "trait": "守护者：己方其他精灵每有1层萌化，自己入场时全技能能耗-1",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [
+    "水域"
+   ],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。雌性100%。"
+  },
+  "shengbotita": {
+   "height": "1.05–1.2 m",
+   "weight": "71.5–78.5 kg",
+   "trait": "向心力：1号和2号位技能获得传动1和威力+30",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。"
   }
  }
 }
