@@ -104,5 +104,90 @@
    }
   ]
  },
- "leaders": []
+ "leaders": [],
+ "forms": [
+  {
+   "key": "heihuajiaer",
+   "name": "黑化加尔",
+   "formName": "黑化加尔（幽系血脉分支）",
+   "stats": "待查证 · 幽系血脉分支形态，种族值待查证",
+   "trait": "有求必应：使用「选择」技能后额外使用1次另一种「选择」效果（幽系血脉分支）",
+   "pve": {
+    "nature": "胆小",
+    "plus": "spe",
+    "minus": "atk",
+    "adds": [
+     "spe",
+     "spa",
+     "hp"
+    ],
+    "skills": [
+     "魔法增效",
+     "心灵洞悉",
+     "超维投射",
+     "防反"
+    ],
+    "why": "幽系血脉平行分支，特性与萌系分支相同。胆小先手叠星陨。"
+   },
+   "pvp": {
+    "nature": "胆小",
+    "plus": "spe",
+    "minus": "atk",
+    "adds": [
+     "spe",
+     "spa",
+     "hp"
+    ],
+    "skills": [
+     "魔法增效",
+     "心灵洞悉",
+     "超维投射",
+     "防反"
+    ],
+    "why": "幽系血脉平行分支，胆小先手消耗流。"
+   },
+   "natureRank": {
+    "pve": [
+     {
+      "nature": "胆小",
+      "plus": "spe",
+      "minus": "atk",
+      "why": "速度先手主推"
+     },
+     {
+      "nature": "聪明",
+      "plus": "spa",
+      "minus": "atk",
+      "why": "魔攻备选"
+     },
+     {
+      "nature": "平和",
+      "plus": "hp",
+      "minus": "spa",
+      "why": "站场备选"
+     }
+    ],
+    "pvp": [
+     {
+      "nature": "胆小",
+      "plus": "spe",
+      "minus": "atk",
+      "why": "速度先手主推"
+     },
+     {
+      "nature": "聪明",
+      "plus": "spa",
+      "minus": "atk",
+      "why": "魔攻备选"
+     },
+     {
+      "nature": "平和",
+      "plus": "hp",
+      "minus": "spa",
+      "why": "站场备选"
+     }
+    ]
+   }
+  }
+ ]
 }

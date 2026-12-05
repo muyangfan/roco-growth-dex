@@ -821,11 +821,22 @@
    "note": "圆眼蜘蛛野外捕捉（一手 Obtain）；进化条件一手：Lv.24 → 尖角蜘蛛、Lv.40 → 芋香巨角蛛。特长池含奇袭/亲密/灵巧/疾行/无畏 6.91%（一手特长概率表），无同乘，不可载洛克；虫+毒被火/翼/地 2 倍克制面大。"
   },
   "yibeier": {
-   "height": "伊贝儿 0.44-0.62 m / 伊贝粉粉 1.03-1.47 m",
-   "weight": "伊贝儿 3.3-4.2 kg / 伊贝粉粉 9.3-12.5 kg",
-   "trait": "腐植循环：每回复 1 能量，同时回复 5% 生命——两阶一致；回能即回血（藤绞回 5 能量=25% 生命、补觉回 8 能量=40% 生命），能量循环与生命循环合一是本线玩法核心",
-   "eggGroup": "植物组、软体组",
-   "note": "伊贝儿野外捕捉（一手 Obtain）；rocodex 标注复活祭台出没、不可同乘（C 档，以游戏内面板为准）；进化条件一手：Lv.28 → 伊贝粉粉，两阶即止。种族值两源冲突：一手 487/607 vs omniwiki/rocodex/百科 453，主取一手。特长池无同乘；纯草系被火/冰/毒/虫/翼 2 倍克制面大。"
+   "height": "0.44-0.62 m",
+   "weight": "3.3-4.2 kg",
+   "trait": "腐植循环：每回复1能量，同时回复5%生命",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [
+    "草地"
+   ],
+   "aversion": [
+    "水域"
+   ],
+   "note": "一手图鉴收录身高体重与特性。无进化链（另有伊贝粉粉分支形态）。"
   },
   "baifalanren": {
    "height": "白发懒人 0.72-1.03 m / 动力猿 1.2-1.71 m / 瞌睡王 1.61-2.31 m",
@@ -2799,6 +2810,197 @@
    "affinity": [],
    "aversion": [],
    "note": "一手图鉴收录身高体重与特性。S3赛季奇遇精灵。进化链蝴蝶陶陶→铆钉毛毛→徘徊爪爪。"
+  },
+  "jiayouxie": {
+   "height": "0.51-0.78 m",
+   "weight": "6.75-11.7 kg",
+   "trait": "拉拉队长：若自己在萌化状态下再获得萌化会解除萌化",
+   "ride": {
+    "modes": [
+     "奔跑",
+     "游泳"
+    ],
+    "stamina": 20
+   },
+   "affinity": [
+    "水域"
+   ],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。进化链加油海葵→加油蟹（他人世界/联机进化）。"
+  },
+  "liao": {
+   "height": "0.35-0.45 m",
+   "weight": "4.8-5.9 kg",
+   "trait": "飓风：对本精灵的技能，若其他翼系精灵携带相同技能，则获得迅捷；被敌方精灵击败时，自己额外损失1点魔力",
+   "ride": {
+    "modes": [
+     "奔跑",
+     "飞行"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。进化链里奥→灵羽勇士→圣羽翼王（翼系精灵王）。"
+  },
+  "xueguai": {
+   "height": "1.75-2.33 m",
+   "weight": "120-187.4 kg",
+   "trait": "大雪球：自己使用2次不同的冰系技能后，对手获得4层冻结，随后特性重置",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [
+    "雪山"
+   ],
+   "aversion": [
+    "岩浆"
+   ],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。进化链小雪人→雪怪（生涯使用滚雪球15次）。"
+  },
+  "fenggunmuchong": {
+   "height": "0.6-0.7 m",
+   "weight": "1.45-3.43 kg",
+   "trait": "共鸣：携带的「虫鸣」技能威力+20",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。进化链旋叶虫→蓬叶虫→风滚暮虫（枯叶地区形态）。"
+  },
+  "mengxingchong": {
+   "height": "待查证",
+   "weight": "待查证",
+   "trait": "契约的形状：根据捕捉所用的咕噜球，入场时获得不同效果",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴收录特性。无进化链。"
+  },
+  "zhangyanmo": {
+   "height": "1.49-1.8 m",
+   "weight": "66.5-89 kg",
+   "trait": "滴眼液：天气为雨天时，使用水系攻击技能时吸血50%",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。进化链芽眼魔→叶眼魔→障眼魔。"
+  },
+  "qiuka": {
+   "height": "1.25-1.79 m",
+   "weight": "49.5-58.6 kg",
+   "trait": "蚀刻：回合结束时，敌方每2层中毒转化为1层中毒印记",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。进化链裘洛→裘力→裘卡。"
+  },
+  "yuexingchen": {
+   "height": "1.85-2.05 m",
+   "weight": "7.5-10.5 kg",
+   "trait": "守望星：触发星陨印记时仅消耗一半层数，仍造成满层伤害",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。进化链幽星光→曜星光→暮星辰。"
+  },
+  "rongguangyouyou": {
+   "height": "0.69-0.85 m",
+   "weight": "13.5-19.6 kg",
+   "trait": "哨兵：回合开始时若敌方技能足够击败自己，自己获得速度+50，行动后脱离",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。进化链优优→绒光优优。"
+  },
+  "quanzhangv": {
+   "height": "0.95-1.05 m",
+   "weight": "98-108 kg",
+   "trait": "机械变式：若回合内自己携带的技能位置发生变化，该技能能耗永久-1",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。进化链权杖-Ⅱ→权杖-V。"
+  },
+  "xingyunlvzhe": {
+   "height": "1.85-2.3 m",
+   "weight": "58.5-80 kg",
+   "trait": "与星星同行：攻击时，将敌方所有印记变为相同层数的星陨印记",
+   "ride": {
+    "modes": [
+     "奔跑",
+     "飞行"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。无进化链。"
+  },
+  "shanganwa": {
+   "height": "0.65-0.87 m",
+   "weight": "5.8-8.1 kg",
+   "trait": "张弛有度：周末时自己获得双攻+40%，其他时间获得双防+40%",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。进化链布瓜蝌→上岸蛙。"
+  },
+  "jichuzixiao": {
+   "height": "待查证",
+   "weight": "待查证",
+   "trait": "四轴机床：若释放的4号位技能为该精灵未使用过的技能，该技能能耗-3",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴收录特性。进化链齿轮小子→机甲小子。"
   }
  }
 }
