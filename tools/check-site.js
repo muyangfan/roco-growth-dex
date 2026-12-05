@@ -548,7 +548,7 @@ ok(d.includes('飞行 550'),
  * 规则：1) 全站编号不得重复（同一精灵只属于一条线）；2) 已覆盖区块内部不得断档；
  * 3) 覆盖清单必须与 EXPECTED_BLOCKS 精确一致——扩量加线或撤线时必须显式更新此清单，
  *    防止序号断档再次被漏掉。 */
-const EXPECTED_BLOCKS = [[1, 107], [115, 117], [128, 128], [131, 131], [133, 133], [136, 136], [138, 138], [141, 141], [144, 144], [158, 158], [161, 162], [164, 164], [168, 170], [173, 173], [175, 176], [178, 179], [203, 204], [213, 213], [215, 215], [224, 225], [251, 251], [264, 264], [282, 282], [288, 288], [290, 290], [292, 292], [295, 295], [297, 297], [305, 306], [321, 321], [324, 324], [344, 344], [364, 364], [416, 416]]; // 扩量后在此登记新区块
+const EXPECTED_BLOCKS = [[1, 107], [115, 117], [124, 124], [128, 128], [131, 131], [133, 133], [136, 136], [138, 138], [141, 141], [144, 144], [158, 158], [161, 162], [164, 164], [167, 170], [173, 173], [175, 176], [178, 179], [203, 204], [211, 211], [213, 213], [215, 215], [224, 225], [236, 236], [251, 251], [264, 264], [282, 282], [284, 284], [288, 288], [290, 290], [292, 292], [295, 295], [297, 297], [305, 306], [321, 322], [324, 324], [344, 344], [364, 364], [416, 416]]; // 扩量后在此登记新区块
 const dexOwner = {};
 const lineDir = path.join(ROOT, 'data', 'site', 'lines');
 fs.readdirSync(lineDir).filter(f => f.endsWith('.json')).forEach(f => {
@@ -570,7 +570,7 @@ nums.slice(1).forEach(n => {
 if (nums.length) blocks.push([start, prev]);
 ok(JSON.stringify(blocks) === JSON.stringify(EXPECTED_BLOCKS),
   `图鉴编号覆盖区块应为 ${JSON.stringify(EXPECTED_BLOCKS)}，实际 ${JSON.stringify(blocks)}（扩量后更新 EXPECTED_BLOCKS）`);
-ok(nums.length === 150, `图鉴编号总数应为 150（83 线），实际 ${nums.length}`);
+ok(nums.length === 156, `图鉴编号总数应为 156（89 线），实际 ${nums.length}`);
 
 /* 3ah. NO.054-058 小灵面线 + 梦游线（2026-12-05 扩量：时间分支进化 + 双地区形态） */
 d = renderPage(path.join(OUT, 'pets', 'xiaolingmian', 'index.html'), '?scene=pve');
@@ -1050,6 +1050,38 @@ ok(d.includes('NO.344') && d.includes('春花兔') && d.includes('系统发育')
   '春花兔渲染 NO.344 与特性系统发育');
 ok(d.includes('砂糖弹球') && d.includes('开朗'),
   '春花兔 PVP 开朗物攻速攻流');
+
+/* 3z. 批次6：NO.124-236 扩量（2026-12-05） */
+d = renderPage(path.join(OUT, 'pets', 'yingli', 'index.html'), '?scene=pve');
+ok(d.includes('NO.124') && d.includes('影狸') && d.includes('下黑手'),
+  '影狸渲染 NO.124 与特性下黑手');
+ok(d.includes('暗突袭') && d.includes('开朗'),
+  '影狸 PVE 开朗物攻中毒流');
+d = renderPage(path.join(OUT, 'pets', 'huangjiajishi', 'index.html'), '?scene=pvp');
+ok(d.includes('NO.167') && d.includes('皇家狮鹫'),
+  '皇家狮鹫渲染 NO.167');
+ok(d.includes('风之打击') && d.includes('开朗'),
+  '皇家狮鹫 PVP 开朗魔攻速攻流');
+d = renderPage(path.join(OUT, 'pets', 'kaijiachong', 'index.html'), '?scene=pve');
+ok(d.includes('NO.284') && d.includes('铠甲虫') && d.includes('坚韧铠甲'),
+  '铠甲虫渲染 NO.284 与特性坚韧铠甲');
+ok(d.includes('气势一击') && d.includes('稳重'),
+  '铠甲虫 PVE 稳重物防控场流');
+d = renderPage(path.join(OUT, 'pets', 'mimixiangguai', 'index.html'), '?scene=pvp');
+ok(d.includes('NO.211') && d.includes('迷迷箱怪') && d.includes('虚假宝箱'),
+  '迷迷箱怪渲染 NO.211 与特性虚假宝箱');
+ok(d.includes('压扁') && d.includes('固执'),
+  '迷迷箱怪 PVP 固执物攻爆发流');
+d = renderPage(path.join(OUT, 'pets', 'yueyaexiong', 'index.html'), '?scene=pve');
+ok(d.includes('NO.322') && d.includes('月牙雪熊') && d.includes('月牙雪糕'),
+  '月牙雪熊渲染 NO.322 与特性月牙雪糕');
+ok(d.includes('压扁') && d.includes('固执'),
+  '月牙雪熊 PVE 固执物攻星陨流');
+d = renderPage(path.join(OUT, 'pets', 'shengdaitiantian', 'index.html'), '?scene=pvp');
+ok(d.includes('NO.236') && d.includes('圣代甜甜') && d.includes('加个雪球'),
+  '圣代甜甜渲染 NO.236 与特性加个雪球');
+ok(d.includes('霜降') && d.includes('聪明'),
+  '圣代甜甜 PVP 聪明魔攻冻结流');
 
 console.log(`PASS ${pass} / FAIL ${fail}`);
 process.exit(fail ? 1 : 0);

@@ -1486,6 +1486,100 @@
    ],
    "aversion": [],
    "note": "一手图鉴 omniwiki 收录特性。共创精灵。"
+  },
+  "yingli": {
+   "height": "待查证",
+   "weight": "待查证",
+   "trait": "下黑手：敌方精灵离场后更换入场的精灵获得5层中毒",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 omniwiki 收录特性。"
+  },
+  "huangjiajishi": {
+   "height": "待查证",
+   "weight": "待查证",
+   "trait": "被动：生命低于15%时暴击率最高提升至250%",
+   "ride": {
+    "modes": [
+     "奔跑",
+     "飞行"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "百度百科收录特性。可骑乘跑图。"
+  },
+  "kaijiachong": {
+   "height": "1.17–1.68 m",
+   "weight": "83–96 kg",
+   "trait": "坚韧铠甲：每受到1次攻击伤害己方队伍获得1次随机奉献",
+   "ride": {
+    "modes": [
+     "奔跑",
+     "飞行"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。"
+  },
+  "mimixiangguai": {
+   "height": "0.64–0.72 m",
+   "weight": "18.02–24.4 kg",
+   "trait": "虚假宝箱：自己力竭时敌方获得攻防+20%",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。"
+  },
+  "yueyaexiong": {
+   "height": "待查证",
+   "weight": "待查证",
+   "trait": "月牙雪糕：使用攻击技能时敌方每层冻结视为1层额外星陨印记",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [
+    "雪山"
+   ],
+   "aversion": [
+    "岩浆"
+   ],
+   "note": "一手图鉴 omniwiki 收录特性。S1赛季奇遇精灵。"
+  },
+  "shengdaitiantian": {
+   "height": "0.7–1 m",
+   "weight": "16.5–22.75 kg",
+   "trait": "加个雪球：使敌方获得冻结时也会使其获得2层冻结",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [
+    "雪山"
+   ],
+   "aversion": [
+    "岩浆"
+   ],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。多种口味形态种族值相同。"
   }
  }
 }
