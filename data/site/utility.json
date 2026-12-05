@@ -2022,6 +2022,20 @@
    "affinity": [],
    "aversion": [],
    "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。进化链小鹬→鄙目鹬→高脚鹬。"
+  },
+  "guladuo": {
+   "height": "0.69–0.99 m",
+   "weight": "43.5–58.6 kg",
+   "trait": "毒牙：使敌方获得中毒时也会使其获得物攻-40%和速度-40",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。进化链多多→多啦多→古啦多。"
   }
  }
 }
