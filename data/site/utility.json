@@ -1714,6 +1714,68 @@
    "affinity": [],
    "aversion": [],
    "note": "一手图鉴 rocodex 收录特性。S3赛季精灵。"
+  },
+  "shenshiji": {
+   "height": "1.31–1.87 m",
+   "weight": "46.8–58.2 kg",
+   "trait": "指挥家：应对成功后永久获得双攻+20%",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [
+    "草地",
+    "岩浆"
+   ],
+   "aversion": [
+    "水域"
+   ],
+   "note": "一手图鉴 rocodex/rocokingdomtools 收录身高体重与特性。"
+  },
+  "qiqihou": {
+   "height": "1.66–1.81 m",
+   "weight": "30.01–41.02 kg",
+   "trait": "渗透：己方精灵每使用1次武系或地系技能，自己入场时获得攻防+5%",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org/rocodex 收录身高体重与特性。首领化棋契陛下种族值761。"
+  },
+  "youaixingfei": {
+   "height": "0.45–0.69 m",
+   "weight": "7.65–11.08 kg",
+   "trait": "友谊之果：回合结束时双方队伍中的所有精灵回复1能量",
+   "ride": {
+    "modes": [
+     "奔跑",
+     "飞行"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。"
+  },
+  "lixinwuzhe": {
+   "height": "1.67–2.01 m",
+   "weight": "36.7–59.3 kg",
+   "trait": "和弦共振：双方场上每有1种不同的印记，自己获得魔攻+50%",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。"
   }
  }
 }
