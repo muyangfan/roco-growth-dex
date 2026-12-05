@@ -548,7 +548,7 @@ ok(d.includes('飞行 550'),
  * 规则：1) 全站编号不得重复（同一精灵只属于一条线）；2) 已覆盖区块内部不得断档；
  * 3) 覆盖清单必须与 EXPECTED_BLOCKS 精确一致——扩量加线或撤线时必须显式更新此清单，
  *    防止序号断档再次被漏掉。 */
-const EXPECTED_BLOCKS = [[1, 107], [133, 133], [136, 136], [138, 138], [141, 141], [144, 144], [158, 158], [162, 162], [168, 170], [173, 173], [175, 175], [203, 204], [224, 225], [264, 264], [282, 282], [290, 290], [292, 292], [295, 295], [297, 297], [321, 321], [324, 324]]; // 扩量后在此登记新区块
+const EXPECTED_BLOCKS = [[1, 107], [115, 117], [131, 131], [133, 133], [136, 136], [138, 138], [141, 141], [144, 144], [158, 158], [162, 162], [168, 170], [173, 173], [175, 175], [179, 179], [203, 204], [213, 213], [224, 225], [251, 251], [264, 264], [282, 282], [288, 288], [290, 290], [292, 292], [295, 295], [297, 297], [321, 321], [324, 324]]; // 扩量后在此登记新区块
 const dexOwner = {};
 const lineDir = path.join(ROOT, 'data', 'site', 'lines');
 fs.readdirSync(lineDir).filter(f => f.endsWith('.json')).forEach(f => {
@@ -570,7 +570,7 @@ nums.slice(1).forEach(n => {
 if (nums.length) blocks.push([start, prev]);
 ok(JSON.stringify(blocks) === JSON.stringify(EXPECTED_BLOCKS),
   `图鉴编号覆盖区块应为 ${JSON.stringify(EXPECTED_BLOCKS)}，实际 ${JSON.stringify(blocks)}（扩量后更新 EXPECTED_BLOCKS）`);
-ok(nums.length === 131, `图鉴编号总数应为 131（65 线），实际 ${nums.length}`);
+ok(nums.length === 139, `图鉴编号总数应为 139（72 线），实际 ${nums.length}`);
 
 /* 3ah. NO.054-058 小灵面线 + 梦游线（2026-12-05 扩量：时间分支进化 + 双地区形态） */
 d = renderPage(path.join(OUT, 'pets', 'xiaolingmian', 'index.html'), '?scene=pve');
@@ -954,6 +954,43 @@ ok(d.includes('NO.264') && d.includes('多彩方方') && d.includes('盲拧'),
   '多彩方方渲染 NO.264 与特性盲拧');
 ok(d.includes('金属噪音') && d.includes('胆小'),
   '多彩方方 PVP 胆小魔攻能耗流');
+
+/* 3w. 批次3：NO.115-251 扩量（2026-12-05） */
+d = renderPage(path.join(OUT, 'pets', 'emolang', 'index.html'), '?scene=pve');
+ok(d.includes('NO.131') && d.includes('恶魔狼') && d.includes('悲悯'),
+  '恶魔狼渲染 NO.131 与特性悲悯');
+ok(d.includes('怒火') && d.includes('开朗'),
+  '恶魔狼 PVE 开朗物攻消耗流');
+d = renderPage(path.join(OUT, 'pets', 'xiaojudy', 'index.html'), '?scene=pvp');
+ok(d.includes('NO.116') && d.includes('白金独角兽') && d.includes('目空'),
+  '小独角兽线渲染 NO.116→117 与特性目空');
+ok(d.includes('虹光冲击') && d.includes('聪明'),
+  '小独角兽 PVP 聪明魔攻爆发流');
+d = renderPage(path.join(OUT, 'pets', 'yanhuoyuan', 'index.html'), '?scene=pve');
+ok(d.includes('NO.251') && d.includes('火焰猿') && d.includes('散热'),
+  '火焰猿渲染 NO.251 与特性散热');
+ok(d.includes('压扁') && d.includes('固执'),
+  '火焰猿 PVE 固执物攻爆发流');
+d = renderPage(path.join(OUT, 'pets', 'caotouya', 'index.html'), '?scene=pvp');
+ok(d.includes('NO.179') && d.includes('草头鸭') && d.includes('得寸进尺'),
+  '草头鸭渲染 NO.179 与特性得寸进尺');
+ok(d.includes('力量增效') && d.includes('开朗'),
+  '草头鸭 PVP 开朗物攻速攻流');
+d = renderPage(path.join(OUT, 'pets', 'hanyinshe', 'index.html'), '?scene=pve');
+ok(d.includes('NO.213') && d.includes('寒音蛇') && d.includes('拨浪鼓'),
+  '寒音蛇渲染 NO.213 与特性拨浪鼓');
+ok(d.includes('魔法增效') && d.includes('聪明'),
+  '寒音蛇 PVE 聪明魔攻消耗流');
+d = renderPage(path.join(OUT, 'pets', 'nihiyaya', 'index.html'), '?scene=pvp');
+ok(d.includes('NO.288') && d.includes('泥吼牙') && d.includes('无差别过滤'),
+  '泥吼牙渲染 NO.288 与特性无差别过滤');
+ok(d.includes('地陷') && d.includes('稳重'),
+  '泥吼牙 PVP 稳重物防控场流');
+d = renderPage(path.join(OUT, 'pets', 'yishijuxiang', 'index.html'), '?scene=pve');
+ok(d.includes('NO.115') && d.includes('仪式巨像') && d.includes('观星'),
+  '仪式巨像渲染 NO.115 与特性观星');
+ok(d.includes('星轨裂变') && d.includes('稳重'),
+  '仪式巨像 PVE 稳重物防星陨流');
 
 console.log(`PASS ${pass} / FAIL ${fail}`);
 process.exit(fail ? 1 : 0);

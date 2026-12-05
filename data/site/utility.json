@@ -1219,6 +1219,113 @@
    "affinity": [],
    "aversion": [],
    "note": "社区攻略收录特性与配招，身高体重待查证。"
+  },
+  "emolang": {
+   "height": "待查证",
+   "weight": "待查证",
+   "trait": "悲悯：己方队伍中每有1只力竭的精灵，自己获得双攻+30%",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 omniwiki 收录特性。"
+  },
+  "xiaojudy": {
+   "height": "待查证",
+   "weight": "待查证",
+   "trait": "目空：携带的非光系技能威力+25%",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [
+    "草地"
+   ],
+   "aversion": [],
+   "note": "一手图鉴 omniwiki 收录特性。进化链小独角兽→白金独角兽。"
+  },
+  "yanhuoyuan": {
+   "height": "待查证",
+   "weight": "待查证",
+   "trait": "散热：初始能量为0，入场前己方精灵每放1次火系技能回复3能量",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [
+    "岩浆"
+   ],
+   "aversion": [
+    "水域"
+   ],
+   "note": "一手图鉴 omniwiki 收录特性。"
+  },
+  "caotouya": {
+   "height": "0.5–0.72 m",
+   "weight": "4.9–6.57 kg",
+   "trait": "得寸进尺：天气为雨天或水系环境时获得双攻+100%",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [
+    "草地"
+   ],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。"
+  },
+  "hanyinshe": {
+   "height": "1.85–2 m",
+   "weight": "65–78 kg",
+   "trait": "拨浪鼓：己方精灵每使用1次状态技能，入场时毒系和萌系技能威力+10%",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。"
+  },
+  "nihiyaya": {
+   "height": "待查证",
+   "weight": "待查证",
+   "trait": "无差别过滤：在场时所有精灵连击数固定为2",
+   "ride": {
+    "modes": [
+     "奔跑",
+     "飞行"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 omniwiki 收录特性。"
+  },
+  "yishijuxiang": {
+   "height": "1.44–1.79 m",
+   "weight": "198.05–253.07 kg",
+   "trait": "观星：敌方每有1层星陨印记，自己的地系技能威力+15%",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。"
   }
  }
 }
