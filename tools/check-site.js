@@ -548,7 +548,7 @@ ok(d.includes('飞行 550'),
  * 规则：1) 全站编号不得重复（同一精灵只属于一条线）；2) 已覆盖区块内部不得断档；
  * 3) 覆盖清单必须与 EXPECTED_BLOCKS 精确一致——扩量加线或撤线时必须显式更新此清单，
  *    防止序号断档再次被漏掉。 */
-const EXPECTED_BLOCKS = [[1,71],[73,112],[115,128],[130,131],[133,144],[146,162],[164,170],[173,176],[178,182],[185,189],[191,209],[211,213],[215,248],[251,276],[281,285],[288,295],[297,297],[299,301],[303,312],[316,316],[319,329],[331,341],[344,353],[355,356],[358,361],[363,378],[381,383],[385,395],[397,399],[403,411],[414,416],[421,437],[902,902]]; // 扩量后在此登记新区块（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）
+const EXPECTED_BLOCKS = [[1,71],[73,112],[115,128],[130,131],[133,144],[146,162],[164,170],[173,176],[178,182],[185,189],[191,209],[211,213],[215,248],[251,279],[281,286],[288,295],[297,297],[299,301],[303,314],[316,316],[319,329],[331,341],[344,353],[355,356],[358,361],[363,378],[381,383],[385,395],[397,411],[414,416],[421,437],[888,889],[902,902]]; // 扩量后在此登记新区块（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）
 const dexOwner = {};
 const lineDir = path.join(ROOT, 'data', 'site', 'lines');
 fs.readdirSync(lineDir).filter(f => f.endsWith('.json')).forEach(f => {
@@ -570,7 +570,7 @@ nums.slice(1).forEach(n => {
 if (nums.length) blocks.push([start, prev]);
 ok(JSON.stringify(blocks) === JSON.stringify(EXPECTED_BLOCKS),
   `图鉴编号覆盖区块应为 ${JSON.stringify(EXPECTED_BLOCKS)}，实际 ${JSON.stringify(blocks)}（扩量后更新 EXPECTED_BLOCKS）`);
-ok(nums.length === 388, `图鉴编号总数应为 388（388 线），实际 ${nums.length}`);
+ok(nums.length === 399, `图鉴编号总数应为 399（399 线），实际 ${nums.length}`);
 
 /* 3ah. NO.054-058 小灵面线 + 梦游线（2026-12-05 扩量：时间分支进化 + 双地区形态） */
 d = renderPage(path.join(OUT, 'pets', 'xiaolingmian', 'index.html'), '?scene=pve');
@@ -625,8 +625,8 @@ petDirs.forEach(k => {
     else formRankBad.push(k + ':' + fm.key);
   });
 });
-ok(formRankCount === 24 && !formRankBad.length,
-  `24 个形态全部有独立 PVE/PVP Top3（Top1=培养结论），实际 ${formRankCount}${formRankBad.length ? ' 缺:' + formRankBad.join(',') : ''}`);
+ok(formRankCount === 25 && !formRankBad.length,
+  `25 个形态全部有独立 PVE/PVP Top3（Top1=培养结论），实际 ${formRankCount}${formRankBad.length ? ' 缺:' + formRankBad.join(',') : ''}`);
 
 d = renderPage(path.join(OUT, 'pets', 'yajiji', 'index.html'), '?scene=pve&form=dengyideng');
 ok(d.includes('本形态推荐性格 · Top3'), '形态页渲染「本形态推荐性格 · Top3」卡');
@@ -730,15 +730,13 @@ ok(d.includes('落井下毒') && d.includes('应激反应'),
 
 /* 3an. NO.071-075 伊贝儿线 + 白发懒人线（2026-12-05 扩量：能量循环与充能重炮） */
 d = renderPage(path.join(OUT, 'pets', 'yibeier', 'index.html'), '?scene=pve');
-ok(d.includes('NO.071') && d.includes('NO.072'),
-  '伊贝儿线两阶进化链完整渲染（NO.071→072）');
-ok(d.includes('607') && d.includes('腐植循环') && d.includes('藤绞'),
-  '伊贝粉粉 PVE 渲染种族 607 与腐植循环回能回血结论');
-ok(d.includes('固执') && d.includes('仙人掌刺击'),
-  'PVE 结论：固执物理耐久流（藤绞回 5 能量=25% 生命闭环）');
+ok(d.includes('NO.071') && d.includes('腐植循环'),
+  '伊贝儿线渲染 NO.071 与特性腐植循环');
+ok(d.includes('魔法增效') && d.includes('飞叶快刀') && d.includes('聪明'),
+  '伊贝儿 PVE 聪明魔攻腐植续航流');
 d = renderPage(path.join(OUT, 'pets', 'yibeier', 'index.html'), '?scene=pvp');
-ok(d.includes('冲撞') && d.includes('补觉'),
-  'PVP 结论：能耗递减持久战流（冲撞能耗每回合 -1）');
+ok(d.includes('光合作用') && d.includes('胆小'),
+  '伊贝儿 PVP 胆小先手备选流');
 d = renderPage(path.join(OUT, 'pets', 'baifalanren', 'index.html'), '?scene=pve');
 ok(d.includes('NO.073') && d.includes('NO.074') && d.includes('NO.075'),
   '白发懒人线三阶进化链完整渲染（NO.073→074→075）');
@@ -910,8 +908,8 @@ ok(d.includes('NO.173') && d.includes('嗜波螺') && d.includes('消波块'),
 ok(d.includes('岩石爆') && d.includes('稳重'),
   '嗜波螺 PVP 稳重物防坦克流');
 d = renderPage(path.join(OUT, 'pets', 'shengjiajishi', 'index.html'), '?scene=pve');
-ok(d.includes('NO.175') && d.includes('圣剑') && d.includes('正位宝剑'),
-  '圣剑-X渲染 NO.175 与特性正位宝剑');
+ok(d.includes('NO.286') && d.includes('圣剑') && d.includes('正位宝剑'),
+  '圣剑-X渲染 NO.286 与特性正位宝剑');
 ok(d.includes('齿轮扭矩') && d.includes('固执'),
   '圣剑-X PVE 固执物攻坦克流');
 d = renderPage(path.join(OUT, 'pets', 'jiemiegulong', 'index.html'), '?scene=pvp');
