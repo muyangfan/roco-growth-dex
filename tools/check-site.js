@@ -548,7 +548,7 @@ ok(d.includes('飞行 550'),
  * 规则：1) 全站编号不得重复（同一精灵只属于一条线）；2) 已覆盖区块内部不得断档；
  * 3) 覆盖清单必须与 EXPECTED_BLOCKS 精确一致——扩量加线或撤线时必须显式更新此清单，
  *    防止序号断档再次被漏掉。 */
-const EXPECTED_BLOCKS = [[1, 107], [115, 117], [124, 124], [128, 128], [131, 131], [133, 133], [136, 136], [138, 138], [141, 141], [144, 144], [158, 158], [161, 162], [164, 164], [167, 170], [173, 173], [175, 176], [178, 179], [187, 187], [203, 204], [211, 211], [213, 213], [215, 215], [224, 225], [230, 230], [236, 236], [251, 251], [264, 265], [282, 282], [284, 284], [288, 288], [290, 290], [292, 292], [295, 295], [297, 297], [305, 306], [321, 322], [324, 324], [334, 334], [344, 344], [364, 364], [416, 416]]; // 扩量后在此登记新区块
+const EXPECTED_BLOCKS = [[1, 107], [115, 117], [124, 124], [128, 128], [131, 131], [133, 133], [136, 136], [138, 138], [141, 141], [144, 144], [158, 158], [161, 162], [164, 164], [167, 170], [173, 173], [175, 176], [178, 179], [187, 187], [203, 204], [211, 211], [213, 213], [215, 215], [224, 225], [230, 230], [236, 236], [251, 251], [264, 265], [282, 282], [284, 284], [288, 288], [290, 290], [292, 292], [295, 295], [297, 297], [305, 306], [321, 322], [324, 324], [326, 329], [331, 331], [334, 337], [344, 344], [364, 364], [416, 416]]; // 扩量后在此登记新区块
 const dexOwner = {};
 const lineDir = path.join(ROOT, 'data', 'site', 'lines');
 fs.readdirSync(lineDir).filter(f => f.endsWith('.json')).forEach(f => {
@@ -570,7 +570,7 @@ nums.slice(1).forEach(n => {
 if (nums.length) blocks.push([start, prev]);
 ok(JSON.stringify(blocks) === JSON.stringify(EXPECTED_BLOCKS),
   `图鉴编号覆盖区块应为 ${JSON.stringify(EXPECTED_BLOCKS)}，实际 ${JSON.stringify(blocks)}（扩量后更新 EXPECTED_BLOCKS）`);
-ok(nums.length === 160, `图鉴编号总数应为 160（94 线），实际 ${nums.length}`);
+ok(nums.length === 168, `图鉴编号总数应为 168（99 线），实际 ${nums.length}`);
 
 /* 3ah. NO.054-058 小灵面线 + 梦游线（2026-12-05 扩量：时间分支进化 + 双地区形态） */
 d = renderPage(path.join(OUT, 'pets', 'xiaolingmian', 'index.html'), '?scene=pve');
@@ -1104,6 +1104,33 @@ ok(d.includes('NO.230') && d.includes('声波缇塔') && d.includes('向心力')
   '声波缇塔渲染 NO.230 与特性向心力');
 ok(d.includes('传感器') && d.includes('固执'),
   '声波缇塔 PVE 固执物攻传动流');
+
+/* 3ab. 批次8：S1/S3赛季精灵扩量（2026-12-05） */
+d = renderPage(path.join(OUT, 'pets', 'ranxinchong', 'index.html'), '?scene=pve');
+ok(d.includes('NO.326') && d.includes('燃薪虫') && d.includes('煤渣草'),
+  '燃薪虫渲染 NO.326 与特性煤渣草');
+ok(d.includes('引燃') && d.includes('开朗'),
+  '燃薪虫 PVE 开朗物攻灼烧流');
+d = renderPage(path.join(OUT, 'pets', 'luomxingtu', 'index.html'), '?scene=pvp');
+ok(d.includes('NO.335') && d.includes('落陨星兔') && d.includes('双向光速'),
+  '落陨星兔线渲染 NO.335→337 与特性双向光速');
+ok(d.includes('星轨裂变') && d.includes('胆小'),
+  '落陨星兔 PVP 胆小魔攻星陨流');
+d = renderPage(path.join(OUT, 'pets', 'xiaopiqiu', 'index.html'), '?scene=pve');
+ok(d.includes('NO.331') && d.includes('小皮球') && d.includes('星地善良'),
+  '小皮球渲染 NO.331 与特性星地善良');
+ok(d.includes('加大功率') && d.includes('胆小'),
+  '小皮球 PVE 胆小魔攻辅助流');
+d = renderPage(path.join(OUT, 'pets', 'yexiao', 'index.html'), '?scene=pvp');
+ok(d.includes('NO.327') && d.includes('夜枭') && d.includes('搜刮'),
+  '夜枭线渲染 NO.327→329 与特性搜刮');
+ok(d.includes('幽灵爆发') && d.includes('聪明'),
+  '夜枭 PVP 聪明魔攻搜刮流');
+d = renderPage(path.join(OUT, 'pets', 'gedouxiaoba', 'index.html'), '?scene=pve');
+ok(d.includes('NO.363') && d.includes('格斗小八') && d.includes('受身'),
+  '格斗小八渲染 NO.363 与特性受身');
+ok(d.includes('听桥') && d.includes('平和'),
+  '格斗小八 PVE 平和物防站场流');
 
 console.log(`PASS ${pass} / FAIL ${fail}`);
 process.exit(fail ? 1 : 0);

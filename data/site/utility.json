@@ -904,24 +904,6 @@
    "eggGroup": "天空组",
    "note": "咔咔羽毛 3 星异色花种捕捉（一手 Obtain）；进化条件一手：Lv.18 → 咔咔雀、Lv.36 → 咔咔鸟。特长池含奇袭/亲密/灵巧/疾行/无畏 6.91%（一手特长概率表），无同乘。rocodex 标注不可同乘（C 档）。系别一手克制表与徽标为纯翼，omniwiki/百科记翼+普通，取一手留档；被冰/电 2 倍克制双重弱点，靠速度 120 先手压制补偿。编号纠错：zh-hant 聚合页把布克棱岩标为 NO096，zh 个体页权威——咔咔羽毛 096/咔咔雀 097/咔咔鸟 098，布克棱岩编号以 zh 个体页为准待后续核实。"
   },
-  "bengbenghua": {
-   "height": "待查证",
-   "weight": "待查证",
-   "trait": "生物碱：草系技能额外附加两层中毒",
-   "ride": {
-    "modes": [
-     "奔跑"
-    ],
-    "stamina": 20
-   },
-   "affinity": [
-    "草地"
-   ],
-   "aversion": [
-    "水域"
-   ],
-   "note": "一手图鉴未收录身高体重，特性生物碱来自社区攻略归纳。"
-  },
   "huayidie": {
    "height": "待查证",
    "weight": "待查证",
@@ -1658,6 +1640,80 @@
    "affinity": [],
    "aversion": [],
    "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。"
+  },
+  "ranxinchong": {
+   "height": "1.1–1.25 m",
+   "weight": "72.5–87.5 kg",
+   "trait": "煤渣草：在场时所有灼烧的衰减变为增长",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [
+    "岩浆"
+   ],
+   "aversion": [
+    "水域"
+   ],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。S1赛季奇遇精灵。"
+  },
+  "luomxingtu": {
+   "height": "待查证",
+   "weight": "待查证",
+   "trait": "双向光速：在场时双方回合结束时的效果会额外触发1次",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录特性。S1赛季奇遇精灵。"
+  },
+  "xiaopiqiu": {
+   "height": "待查证",
+   "weight": "待查证",
+   "trait": "星地善良：回合结束时若场上己方精灵能量等于0则自行替换",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴收录特性。S1赛季奇遇精灵。"
+  },
+  "yexiao": {
+   "height": "1.45–2.07 m",
+   "weight": "58.6–66.5 kg",
+   "trait": "搜刮：敌方每使用1次聚能技能或更换精灵，自己入场时获得魔攻+20%",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。S1赛季奇遇精灵。"
+  },
+  "gedouxiaoba": {
+   "height": "待查证",
+   "weight": "待查证",
+   "trait": "受身：入场时若敌方本回合换宠，全属性提升100%",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 rocodex 收录特性。S3赛季精灵。"
   }
  }
 }
