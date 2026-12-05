@@ -5,6 +5,10 @@
  "dex": false,
  "chain": [
   {
+   "name": "呼呼猪",
+   "no": "NO.137"
+  },
+  {
    "name": "獠牙猪",
    "no": "NO.138"
   }

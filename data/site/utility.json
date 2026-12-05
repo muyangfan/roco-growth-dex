@@ -2036,6 +2036,107 @@
    "affinity": [],
    "aversion": [],
    "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。进化链多多→多啦多→古啦多。"
+  },
+  "jianzhixianxian": {
+   "height": "待查证",
+   "weight": "待查证",
+   "trait": "灵魂灼伤：冰系技能使敌方获得4层灼烧，火系技能使敌方获得2层冻结",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [
+    "雪山"
+   ],
+   "aversion": [
+    "岩浆"
+   ],
+   "note": "一手图鉴 rocokingdomworld.org 收录特性。进化链灵狐→九尾狐→尖嘴狐仙。"
+  },
+  "chaonengabu": {
+   "height": "0.8–1.6 m",
+   "weight": "9–28.2 kg",
+   "trait": "圣龙的心愿：己方每使用1次能耗3的技能，入场前等级+2",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴收录特性与种族值。S3赛季传说级PVE核心，需首领信物旧忆头巾。"
+  },
+  "huoyu": {
+   "height": "1.33–1.91 m",
+   "weight": "79.6–87.5 kg",
+   "trait": "不死鸟：每场战斗1次受到致命伤害时保留1血且敌方获得15层灼烧",
+   "ride": {
+    "modes": [
+     "奔跑",
+     "飞行"
+    ],
+    "stamina": 20
+   },
+   "affinity": [
+    "岩浆"
+   ],
+   "aversion": [
+    "水域"
+   ],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。进化链烈钻鸟→长尾火鸟→火羽。"
+  },
+  "papasika": {
+   "height": "1.05–1.47 m",
+   "weight": "48.7–60.1 kg",
+   "trait": "翼轴：1号位技能获得迅捷和传动1",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。进化链螺旋帕帕→帕帕斯卡。"
+  },
+  "yadanzong": {
+   "height": "1.7–2.06 m",
+   "weight": "49.5–71.2 kg",
+   "trait": "天通地明：攻击时若敌方血脉是污染血脉，技能威力+100%",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [
+    "岩浆"
+   ],
+   "aversion": [
+    "水域"
+   ],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。进化链火红尾→雅丹鬃。"
+  },
+  "yinxuekuangshou": {
+   "height": "1.45–1.9 m",
+   "weight": "61.3–84.3 kg",
+   "trait": "冰雪魂魄：天气为暴风雪时敌方队伍每有1层冻结，冰系技能威力+10%",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [
+    "雪山"
+   ],
+   "aversion": [
+    "岩浆"
+   ],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。进化链雪灵兽→幻雪兽→饮雪狂兽。"
   }
  }
 }
