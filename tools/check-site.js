@@ -548,7 +548,7 @@ ok(d.includes('飞行 550'),
  * 规则：1) 全站编号不得重复（同一精灵只属于一条线）；2) 已覆盖区块内部不得断档；
  * 3) 覆盖清单必须与 EXPECTED_BLOCKS 精确一致——扩量加线或撤线时必须显式更新此清单，
  *    防止序号断档再次被漏掉。 */
-const EXPECTED_BLOCKS = [[1, 98], [168, 170], [203, 204], [224, 225]]; // 扩量后在此登记新区块
+const EXPECTED_BLOCKS = [[1, 107], [133, 133], [136, 136], [138, 138], [141, 141], [144, 144], [158, 158], [168, 170], [203, 204], [224, 225], [297, 297]]; // 扩量后在此登记新区块
 const dexOwner = {};
 const lineDir = path.join(ROOT, 'data', 'site', 'lines');
 fs.readdirSync(lineDir).filter(f => f.endsWith('.json')).forEach(f => {
@@ -570,7 +570,7 @@ nums.slice(1).forEach(n => {
 if (nums.length) blocks.push([start, prev]);
 ok(JSON.stringify(blocks) === JSON.stringify(EXPECTED_BLOCKS),
   `图鉴编号覆盖区块应为 ${JSON.stringify(EXPECTED_BLOCKS)}，实际 ${JSON.stringify(blocks)}（扩量后更新 EXPECTED_BLOCKS）`);
-ok(nums.length === 105, `图鉴编号总数应为 105（43 线），实际 ${nums.length}`);
+ok(nums.length === 121, `图鉴编号总数应为 121（55 线），实际 ${nums.length}`);
 
 /* 3ah. NO.054-058 小灵面线 + 梦游线（2026-12-05 扩量：时间分支进化 + 双地区形态） */
 d = renderPage(path.join(OUT, 'pets', 'xiaolingmian', 'index.html'), '?scene=pve');
@@ -850,6 +850,58 @@ ok(d.includes('NO.096') && d.includes('咔咔羽毛') && d.includes('咔咔冲�
 d = renderPage(path.join(OUT, 'pets', 'kakayumao', 'index.html'), '?scene=pvp');
 ok(d.includes('暴风眼') && d.includes('试飞') && d.includes('羽刃'),
   'PVP 结论：先手连击滚雪球流（暴风眼翻倍 + 试飞双线成长 + 羽刃强制脱离）');
+
+/* 3u. 批次1：NO.099-107 + 单体精灵（2026-12-05 扩量） */
+d = renderPage(path.join(OUT, 'pets', 'bengbenghua', 'index.html'), '?scene=pve');
+ok(d.includes('NO.099') && d.includes('蹦蹦花') && d.includes('生物碱'),
+  '蹦蹦花线渲染 NO.099→101 三阶进化链与特性生物碱');
+ok(d.includes('寄生种子') && d.includes('聪明'),
+  '蹦蹦花 PVE 推荐聪明（魔攻↑物攻↓）消耗流');
+d = renderPage(path.join(OUT, 'pets', 'huayidie', 'index.html'), '?scene=pvp');
+ok(d.includes('NO.102') && d.includes('花衣蝶') && d.includes('花精灵'),
+  '花衣蝶线渲染 NO.102→104 三阶进化链与特性花精灵');
+ok(d.includes('虫群智慧') && d.includes('虫结阵') && d.includes('平和'),
+  '花衣蝶 PVP 奉献辅助流（虫群智慧+虫结阵+平和）');
+d = renderPage(path.join(OUT, 'pets', 'mojuanniao', 'index.html'), '?scene=pve');
+ok(d.includes('NO.105') && d.includes('魔眷鸟') && d.includes('自由飘'),
+  '魔眷鸟线渲染 NO.105→107 三阶进化链与特性自由飘');
+ok(d.includes('甜心续航') && d.includes('开朗'),
+  '魔眷鸟 PVE 推荐开朗（速度↑魔攻↓）连击速攻流');
+d = renderPage(path.join(OUT, 'pets', 'shichengrong', 'index.html'), '?scene=pve');
+ok(d.includes('NO.297') && d.includes('捕尘长绒') && d.includes('拖扫一体'),
+  '捕尘长绒渲染 NO.297 与特性拖扫一体');
+ok(d.includes('飞速旋转') && d.includes('平和'),
+  '捕尘长绒 PVE 平和印记干扰流');
+d = renderPage(path.join(OUT, 'pets', 'dianqie', 'index.html'), '?scene=pvp');
+ok(d.includes('NO.133') && d.includes('电企鹅') && d.includes('超负荷'),
+  '电企鹅渲染 NO.133 与特性超负荷');
+ok(d.includes('冰锋横扫') && d.includes('胆小'),
+  '电企鹅 PVP 胆小能耗干扰流');
+d = renderPage(path.join(OUT, 'pets', 'xuejuren', 'index.html'), '?scene=pve');
+ok(d.includes('NO.136') && d.includes('雪巨人') && d.includes('结晶水'),
+  '雪巨人渲染 NO.136 与特性结晶水');
+ok(d.includes('冰晶坠') && d.includes('固执'),
+  '雪巨人 PVE 固执物攻坦克流');
+d = renderPage(path.join(OUT, 'pets', 'liaoyazhu', 'index.html'), '?scene=pvp');
+ok(d.includes('NO.138') && d.includes('獠牙猪') && d.includes('冻土'),
+  '獠牙猪渲染 NO.138 与特性冻土');
+ok(d.includes('力量增效') && d.includes('固执'),
+  '獠牙猪 PVP 固执物攻坦克流');
+d = renderPage(path.join(OUT, 'pets', 'xueling', 'index.html'), '?scene=pve');
+ok(d.includes('NO.141') && d.includes('雪灵') && d.includes('冰封'),
+  '雪灵渲染 NO.141 与特性冰封');
+ok(d.includes('热身运动') && d.includes('胆小'),
+  '雪灵 PVE 胆小控能辅助流');
+d = renderPage(path.join(OUT, 'pets', 'xueyingwawa', 'index.html'), '?scene=pvp');
+ok(d.includes('NO.144') && d.includes('雪影娃娃') && d.includes('捉迷藏'),
+  '雪影娃娃渲染 NO.144 与特性捉迷藏');
+ok(d.includes('冰墙') && d.includes('暴风雪') && d.includes('平和'),
+  '雪影娃娃 PVP 平和冻结控制流');
+d = renderPage(path.join(OUT, 'pets', 'chixinyongshi', 'index.html'), '?scene=pve');
+ok(d.includes('NO.158') && d.includes('炽心勇狮') && d.includes('圣火骑士'),
+  '炽心勇狮渲染 NO.158 与特性圣火骑士');
+ok(d.includes('叠势') && d.includes('聪明'),
+  '炽心勇狮 PVE 聪明魔攻暴击流');
 
 console.log(`PASS ${pass} / FAIL ${fail}`);
 process.exit(fail ? 1 : 0);
