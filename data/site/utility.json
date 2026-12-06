@@ -3020,6 +3020,63 @@
    "affinity": [],
    "aversion": [],
    "note": "一手图鉴收录特性。进化链齿轮小子→机甲小子。编号按 rocokingdomworld.org 机械类型表（NO.888-889）。"
+  },
+  "hutaowangzi": {
+   "height": "1.42-1.71 m",
+   "weight": "41.5-65 kg",
+   "trait": "守护之心：双方场上每有1种不同的增益，自己获得物防+20%",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。S3赛季战令精灵。进化链咬咬小子→胡桃王子（生涯击败咬咬小子6只）。"
+  },
+  "kelisishu": {
+   "height": "0.67-0.71 m",
+   "weight": "19.01-28.3 kg",
+   "trait": "扎手：每受到1次技能攻击(不含连击)，敌方获得1层棘刺印记",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。S3赛季奇遇精灵。进化链栗鼠→壳栗丝鼠。"
+  },
+  "feifeiyao": {
+   "height": "0.38-0.51 m",
+   "weight": "1.15-1.9 kg",
+   "trait": "上锁：对手本回合使用的技能，冷却1回合",
+   "ride": {
+    "modes": [
+     "奔跑",
+     "飞行"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。S3赛季奇遇精灵。进化链叮叮卯→飞飞钥。"
+  },
+  "buguzhong": {
+   "height": "0.23-0.35 m",
+   "weight": "1.53-3.04 kg",
+   "trait": "整点报时：回合结束时，若本场战斗累计消耗的能量恰好为12，则回满能量和生命",
+   "ride": {
+    "modes": [
+     "奔跑"
+    ],
+    "stamina": 20
+   },
+   "affinity": [],
+   "aversion": [],
+   "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。进化链不咕钟→溯源钟（时间段18点~次日6点）。"
   }
  }
 }
