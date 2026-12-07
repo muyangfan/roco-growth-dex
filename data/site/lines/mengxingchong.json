@@ -27,13 +27,13 @@
       "name": "魔攻契约流",
       "tag": "聪明",
       "blood": "虫",
-      "nature": "聪明",
-      "plus": "spa",
-      "minus": "atk",
+      "nature": "开朗",
+      "plus": "spe",
+      "minus": "spa",
       "adds": [
-        "spa",
+        "spd",
         "hp",
-        "spd"
+        "atk"
       ],
       "skills": [
         "魔法增效",
@@ -46,13 +46,13 @@
     }
   ],
   "pve": {
-    "nature": "聪明",
-    "plus": "spa",
-    "minus": "atk",
+    "nature": "开朗",
+    "plus": "spe",
+    "minus": "spa",
     "adds": [
-      "spa",
+      "spd",
       "hp",
-      "spd"
+      "atk"
     ],
     "skills": [
       "魔法增效",
@@ -65,10 +65,10 @@
   "natureRank": {
     "pve": [
       {
-        "nature": "聪明",
-        "plus": "spa",
-        "minus": "atk",
-        "why": "魔攻↑物攻↓，魔攻契约流"
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "why": "官方图鉴推荐（速度↑魔攻↓），六维最高 速度/魔防"
       },
       {
         "nature": "胆小",
@@ -85,10 +85,10 @@
     ],
     "pvp": [
       {
-        "nature": "聪明",
-        "plus": "spa",
-        "minus": "atk",
-        "why": "魔攻↑物攻↓，魔攻契约流"
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "why": "官方图鉴推荐（速度↑魔攻↓），六维最高 速度/魔防"
       },
       {
         "nature": "胆小",

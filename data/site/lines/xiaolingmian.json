@@ -31,9 +31,9 @@
       "plus": "spe",
       "minus": "atk",
       "adds": [
-        "spe",
+        "spd",
         "spa",
-        "hp"
+        "def"
       ],
       "skills": [
         "嘲弄",
@@ -53,9 +53,9 @@
     "plus": "spe",
     "minus": "atk",
     "adds": [
-      "spe",
+      "spd",
       "spa",
-      "hp"
+      "def"
     ],
     "skills": [
       "恐吓",

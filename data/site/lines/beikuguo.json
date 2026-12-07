@@ -23,13 +23,13 @@
       "name": "星陨流",
       "tag": "胆小",
       "blood": "幻",
-      "nature": "胆小",
-      "plus": "spe",
+      "nature": "沉默",
+      "plus": "hp",
       "minus": "atk",
       "adds": [
-        "spe",
+        "spd",
         "spa",
-        "hp"
+        "spe"
       ],
       "skills": [
         "心灵洞悉",
@@ -42,13 +42,13 @@
     }
   ],
   "pve": {
-    "nature": "胆小",
-    "plus": "spe",
+    "nature": "沉默",
+    "plus": "hp",
     "minus": "atk",
     "adds": [
-      "spe",
+      "spd",
       "spa",
-      "hp"
+      "spe"
     ],
     "skills": [
       "心灵洞悉",
@@ -61,10 +61,10 @@
   "natureRank": {
     "pve": [
       {
-        "nature": "胆小",
-        "plus": "spe",
+        "nature": "沉默",
+        "plus": "hp",
         "minus": "atk",
-        "why": "速度↑物攻↓，速度75先手星陨"
+        "why": "官方图鉴推荐（生命↑物攻↓），六维最高 生命/魔防"
       },
       {
         "nature": "聪明",
@@ -81,10 +81,10 @@
     ],
     "pvp": [
       {
-        "nature": "胆小",
-        "plus": "spe",
+        "nature": "沉默",
+        "plus": "hp",
         "minus": "atk",
-        "why": "速度↑物攻↓，先手星陨消耗"
+        "why": "官方图鉴推荐（生命↑物攻↓），六维最高 生命/魔防"
       },
       {
         "nature": "聪明",

@@ -27,9 +27,9 @@
       "plus": "spe",
       "minus": "atk",
       "adds": [
-        "spe",
         "spa",
-        "hp"
+        "hp",
+        "spd"
       ],
       "skills": [
         "龙吟",
@@ -49,9 +49,9 @@
     "plus": "spa",
     "minus": "atk",
     "adds": [
-      "spa",
       "hp",
-      "spd"
+      "spd",
+      "spe"
     ],
     "skills": [
       "魔法增效",

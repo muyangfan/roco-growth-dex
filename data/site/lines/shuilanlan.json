@@ -31,9 +31,9 @@
       "plus": "spa",
       "minus": "atk",
       "adds": [
+        "spd",
         "hp",
-        "spa",
-        "spe"
+        "def"
       ],
       "skills": [
         "水泡盾",
@@ -115,8 +115,8 @@
     "plus": "spa",
     "minus": "atk",
     "adds": [
+      "spd",
       "hp",
-      "spa",
       "def"
     ],
     "skills": [

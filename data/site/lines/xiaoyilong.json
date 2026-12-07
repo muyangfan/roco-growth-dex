@@ -27,8 +27,8 @@
       "plus": "spe",
       "minus": "spa",
       "adds": [
-        "spe",
         "atk",
+        "def",
         "hp"
       ],
       "skills": [
@@ -50,8 +50,8 @@
     "minus": "spa",
     "adds": [
       "atk",
-      "hp",
-      "def"
+      "def",
+      "hp"
     ],
     "skills": [
       "乘风",

@@ -27,9 +27,9 @@
       "plus": "atk",
       "minus": "spa",
       "adds": [
-        "atk",
+        "hp",
         "spe",
-        "hp"
+        "def"
       ],
       "skills": [
         "暗突袭",
@@ -49,9 +49,9 @@
     "plus": "atk",
     "minus": "spa",
     "adds": [
-      "atk",
       "hp",
-      "spe"
+      "spe",
+      "def"
     ],
     "skills": [
       "撕咬",

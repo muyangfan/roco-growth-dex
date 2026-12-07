@@ -23,13 +23,13 @@
       "name": "偏振反制站场 · 社区归纳",
       "tag": "社区攻略归纳",
       "blood": "血脉未注明",
-      "nature": "慎重",
-      "plus": "spd",
-      "minus": "spe",
+      "nature": "平和",
+      "plus": "hp",
+      "minus": "spa",
       "adds": [
-        "spd",
-        "hp",
-        "def"
+        "def",
+        "atk",
+        "spd"
       ],
       "skills": [
         "镜像反射",
@@ -49,9 +49,9 @@
     "plus": "spa",
     "minus": "spe",
     "adds": [
-      "spa",
+      "def",
       "hp",
-      "spd"
+      "atk"
     ],
     "skills": [
       "魔法增效",
@@ -84,10 +84,10 @@
     ],
     "pvp": [
       {
-        "nature": "慎重",
-        "plus": "spd",
-        "minus": "spe",
-        "why": "第 1 名＝站场反制流：魔防↑速度↓，补双防短板、减极低速度零损失"
+        "nature": "平和",
+        "plus": "hp",
+        "minus": "spa",
+        "why": "官方图鉴推荐（生命↑魔攻↓），六维最高 物防/魔攻"
       },
       {
         "nature": "冷静",

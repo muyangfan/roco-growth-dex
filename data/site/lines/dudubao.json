@@ -23,13 +23,13 @@
       "name": "中毒叠层消耗流",
       "tag": "一手机制推导",
       "blood": "血脉未注明",
-      "nature": "冷静",
-      "plus": "spa",
-      "minus": "spe",
+      "nature": "平和",
+      "plus": "hp",
+      "minus": "spa",
       "adds": [
-        "hp",
-        "spa",
-        "spd"
+        "spe",
+        "spd",
+        "def"
       ],
       "skills": [
         "毒孢子",
@@ -45,13 +45,13 @@
     }
   ],
   "pve": {
-    "nature": "冷静",
-    "plus": "spa",
-    "minus": "spe",
+    "nature": "平和",
+    "plus": "hp",
+    "minus": "spa",
     "adds": [
-      "hp",
-      "spa",
-      "spd"
+      "spe",
+      "spd",
+      "def"
     ],
     "skills": [
       "毒孢子",
@@ -64,10 +64,10 @@
   "natureRank": {
     "pve": [
       {
-        "nature": "冷静",
-        "plus": "spa",
-        "minus": "spe",
-        "why": "第 1 名＝魔攻↑速度↓：魔攻 102 拉满，减废属性物攻 36 零损失，契合中毒消耗节奏"
+        "nature": "平和",
+        "plus": "hp",
+        "minus": "spa",
+        "why": "官方图鉴推荐（生命↑魔攻↓），六维最高 生命/速度"
       },
       {
         "nature": "聪明",
@@ -84,10 +84,10 @@
     ],
     "pvp": [
       {
-        "nature": "冷静",
-        "plus": "spa",
-        "minus": "spe",
-        "why": "第 1 名＝中毒消耗流：魔攻拉满、速度下降换续航"
+        "nature": "平和",
+        "plus": "hp",
+        "minus": "spa",
+        "why": "官方图鉴推荐（生命↑魔攻↓），六维最高 生命/速度"
       },
       {
         "nature": "聪明",

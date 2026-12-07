@@ -23,9 +23,9 @@
       "plus": "hp",
       "minus": "atk",
       "adds": [
-        "hp",
         "spd",
-        "spa"
+        "spa",
+        "spe"
       ],
       "skills": [
         "勾魂",
@@ -45,9 +45,9 @@
     "plus": "hp",
     "minus": "atk",
     "adds": [
-      "hp",
+      "spd",
       "spa",
-      "spd"
+      "spe"
     ],
     "skills": [
       "幽灵爆发",

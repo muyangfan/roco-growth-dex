@@ -31,9 +31,9 @@
       "plus": "atk",
       "minus": "spa",
       "adds": [
-        "atk",
         "hp",
-        "def"
+        "def",
+        "spe"
       ],
       "skills": [
         "摇篮曲",
@@ -54,9 +54,9 @@
     "plus": "atk",
     "minus": "spa",
     "adds": [
-      "atk",
       "hp",
-      "def"
+      "def",
+      "spe"
     ],
     "skills": [
       "力量增效",

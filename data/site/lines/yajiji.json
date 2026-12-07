@@ -23,9 +23,9 @@
       "plus": "spe",
       "minus": "spa",
       "adds": [
-        "spe",
-        "atk",
-        "hp"
+        "hp",
+        "spd",
+        "def"
       ],
       "skills": [
         "乘风",
@@ -41,13 +41,13 @@
     }
   ],
   "pve": {
-    "nature": "固执",
-    "plus": "atk",
-    "minus": "spa",
+    "nature": "胆小",
+    "plus": "spe",
+    "minus": "atk",
     "adds": [
-      "atk",
       "hp",
-      "spe"
+      "spa",
+      "spd"
     ],
     "skills": [
       "力量增效",
@@ -60,10 +60,10 @@
   "natureRank": {
     "pve": [
       {
-        "nature": "固执",
-        "plus": "atk",
-        "minus": "spa",
-        "why": "第 1 名＝社区物攻流（327G/流星）：物攻↑魔攻↓，魔攻 35 减了零损失，物攻 95 拉满"
+        "nature": "胆小",
+        "plus": "spe",
+        "minus": "atk",
+        "why": "官方图鉴推荐（速度↑物攻↓），六维最高 生命/速度"
       },
       {
         "nature": "开朗",

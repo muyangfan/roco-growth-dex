@@ -27,9 +27,9 @@
       "plus": "def",
       "minus": "atk",
       "adds": [
-        "def",
+        "spd",
         "hp",
-        "spd"
+        "spa"
       ],
       "skills": [
         "防御",
@@ -46,9 +46,9 @@
     "plus": "def",
     "minus": "atk",
     "adds": [
-      "def",
+      "spd",
       "hp",
-      "spd"
+      "spa"
     ],
     "skills": [
       "防御",

@@ -31,9 +31,9 @@
       "plus": "hp",
       "minus": "spa",
       "adds": [
-        "hp",
         "def",
-        "spd"
+        "spe",
+        "atk"
       ],
       "skills": [
         "刺盾",
@@ -57,9 +57,9 @@
     "plus": "hp",
     "minus": "spa",
     "adds": [
-      "hp",
-      "atk",
-      "def"
+      "def",
+      "spe",
+      "atk"
     ],
     "skills": [
       "硬化",

@@ -27,13 +27,13 @@
       "name": "囤积防御抗伤流",
       "tag": "社区攻略归纳",
       "blood": "血脉未注明",
-      "nature": "开朗",
-      "plus": "spe",
-      "minus": "spa",
+      "nature": "踏实",
+      "plus": "hp",
+      "minus": "spe",
       "adds": [
-        "hp",
         "def",
-        "spd"
+        "spd",
+        "atk"
       ],
       "skills": [
         "抓挠",
@@ -49,13 +49,13 @@
     }
   ],
   "pve": {
-    "nature": "开朗",
-    "plus": "spe",
-    "minus": "spa",
+    "nature": "踏实",
+    "plus": "hp",
+    "minus": "spe",
     "adds": [
-      "hp",
       "def",
-      "spe"
+      "spd",
+      "atk"
     ],
     "skills": [
       "抓挠",
@@ -68,10 +68,10 @@
   "natureRank": {
     "pve": [
       {
-        "nature": "开朗",
-        "plus": "spe",
-        "minus": "spa",
-        "why": "第 1 名＝社区抗伤向：先手叠囤积，减魔攻 79 损失小"
+        "nature": "踏实",
+        "plus": "hp",
+        "minus": "spe",
+        "why": "官方图鉴推荐（生命↑速度↓），六维最高 生命/物防"
       },
       {
         "nature": "沉默",
@@ -88,10 +88,10 @@
     ],
     "pvp": [
       {
-        "nature": "开朗",
-        "plus": "spe",
-        "minus": "spa",
-        "why": "第 1 名＝社区三源一致抗伤先手向"
+        "nature": "踏实",
+        "plus": "hp",
+        "minus": "spe",
+        "why": "官方图鉴推荐（生命↑速度↓），六维最高 生命/物防"
       },
       {
         "nature": "固执",

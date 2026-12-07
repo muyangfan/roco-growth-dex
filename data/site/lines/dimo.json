@@ -19,13 +19,13 @@
       "name": "光系先手 · 社区主流",
       "tag": "社区攻略归纳",
       "blood": "血脉未注明",
-      "nature": "开朗",
+      "nature": "急躁",
       "plus": "spe",
-      "minus": "spa",
+      "minus": "def",
       "adds": [
-        "spe",
-        "atk",
-        "hp"
+        "hp",
+        "spd",
+        "atk"
       ],
       "skills": [
         "折射",
@@ -43,13 +43,13 @@
     }
   ],
   "pve": {
-    "nature": "开朗",
+    "nature": "急躁",
     "plus": "spe",
-    "minus": "spa",
+    "minus": "def",
     "adds": [
-      "spe",
-      "atk",
-      "hp"
+      "hp",
+      "spd",
+      "atk"
     ],
     "skills": [
       "折射",
@@ -62,10 +62,10 @@
   "natureRank": {
     "pve": [
       {
-        "nature": "开朗",
+        "nature": "急躁",
         "plus": "spe",
-        "minus": "spa",
-        "why": "第 1 名＝本页培养结论：速度↑魔攻↓，先手压制，双攻均衡（80/80）减魔攻损失小"
+        "minus": "def",
+        "why": "官方图鉴推荐（速度↑物防↓），六维最高 生命/物防"
       },
       {
         "nature": "固执",
@@ -82,10 +82,10 @@
     ],
     "pvp": [
       {
-        "nature": "开朗",
+        "nature": "急躁",
         "plus": "spe",
-        "minus": "spa",
-        "why": "第 1 名＝社区主流（18183 与 NGA 互证）：速度↑魔攻↓，先手权优先"
+        "minus": "def",
+        "why": "官方图鉴推荐（速度↑物防↓），六维最高 生命/物防"
       },
       {
         "nature": "固执",

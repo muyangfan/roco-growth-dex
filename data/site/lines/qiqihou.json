@@ -35,12 +35,12 @@
       "name": "物攻渗透流",
       "tag": "开朗",
       "blood": "武",
-      "nature": "开朗",
-      "plus": "spe",
+      "nature": "固执",
+      "plus": "atk",
       "minus": "spa",
       "adds": [
-        "spe",
         "atk",
+        "spe",
         "hp"
       ],
       "skills": [
@@ -54,12 +54,12 @@
     }
   ],
   "pve": {
-    "nature": "开朗",
-    "plus": "spe",
+    "nature": "固执",
+    "plus": "atk",
     "minus": "spa",
     "adds": [
-      "spe",
       "atk",
+      "spe",
       "hp"
     ],
     "skills": [
@@ -73,42 +73,42 @@
   "natureRank": {
     "pve": [
       {
-        "nature": "开朗",
-        "plus": "spe",
-        "minus": "spa",
-        "why": "速度↑魔攻↓，速度90先手渗透"
-      },
-      {
         "nature": "固执",
         "plus": "atk",
         "minus": "spa",
-        "why": "物攻↑魔攻↓，物攻84拉满"
+        "why": "官方图鉴推荐（物攻↑魔攻↓），最终形态物攻84/速度90"
       },
       {
         "nature": "胆小",
         "plus": "spe",
         "minus": "atk",
         "why": "速度↑物攻↓，极限先手"
+      },
+      {
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "why": "备选推荐"
       }
     ],
     "pvp": [
       {
-        "nature": "开朗",
-        "plus": "spe",
-        "minus": "spa",
-        "why": "速度↑魔攻↓，先手物攻渗透"
-      },
-      {
         "nature": "固执",
         "plus": "atk",
         "minus": "spa",
-        "why": "物攻↑魔攻↓，物攻拉满"
+        "why": "官方图鉴推荐（物攻↑魔攻↓），最终形态物攻84/速度90"
       },
       {
         "nature": "胆小",
         "plus": "spe",
         "minus": "atk",
         "why": "速度↑物攻↓，极限先手"
+      },
+      {
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "why": "备选推荐"
       }
     ]
   },

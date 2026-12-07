@@ -27,9 +27,9 @@
       "plus": "hp",
       "minus": "spa",
       "adds": [
-        "hp",
         "def",
-        "spd"
+        "spe",
+        "atk"
       ],
       "skills": [
         "飞速旋转",
@@ -46,9 +46,9 @@
     "plus": "hp",
     "minus": "spa",
     "adds": [
-      "hp",
       "def",
-      "spd"
+      "spe",
+      "atk"
     ],
     "skills": [
       "飞速旋转",

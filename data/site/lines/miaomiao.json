@@ -27,13 +27,13 @@
       "name": "音速犬火光队",
       "tag": "热门搭配",
       "blood": "草系血脉",
-      "nature": "踏实",
-      "plus": "hp",
-      "minus": "spe",
+      "nature": "大胆",
+      "plus": "atk",
+      "minus": "def",
       "adds": [
-        "def",
-        "hp",
-        "spd"
+        "spd",
+        "spa",
+        "hp"
       ],
       "skills": [
         "移花接木",
@@ -53,13 +53,13 @@
     }
   ],
   "pve": {
-    "nature": "踏实",
-    "plus": "hp",
-    "minus": "spe",
+    "nature": "大胆",
+    "plus": "atk",
+    "minus": "def",
     "adds": [
-      "hp",
-      "def",
-      "spd"
+      "spd",
+      "spa",
+      "hp"
     ],
     "skills": [
       "光能聚集",
@@ -73,10 +73,10 @@
     "notePvp": "主战武斗酷猫时最优性格为开朗（首领化例外，见其首领页分析）；以下排行针对本体魔力猫主战。",
     "pve": [
       {
-        "nature": "踏实",
-        "plus": "hp",
-        "minus": "spe",
-        "why": "第 1 名＝本页培养结论：生命↑速度↓，魔力猫生命/双防突出，站场续航坦克"
+        "nature": "大胆",
+        "plus": "atk",
+        "minus": "def",
+        "why": "官方图鉴推荐（物攻↑防御↓），六维最高魔防/物攻"
       },
       {
         "nature": "悠闲",
@@ -93,10 +93,10 @@
     ],
     "pvp": [
       {
-        "nature": "踏实",
-        "plus": "hp",
-        "minus": "spe",
-        "why": "第 1 名＝本体魔力猫主战的站场思路：生命↑速度↓，靠双防与生命联防"
+        "nature": "大胆",
+        "plus": "atk",
+        "minus": "def",
+        "why": "官方图鉴推荐（物攻↑防御↓），六维最高魔防/物攻"
       },
       {
         "nature": "悠闲",

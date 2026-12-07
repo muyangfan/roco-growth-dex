@@ -27,9 +27,9 @@
       "plus": "spe",
       "minus": "spa",
       "adds": [
-        "spe",
-        "atk",
-        "hp"
+        "def",
+        "hp",
+        "atk"
       ],
       "skills": [
         "力量增效",
@@ -46,9 +46,9 @@
     "plus": "spe",
     "minus": "spa",
     "adds": [
-      "spe",
-      "atk",
-      "hp"
+      "def",
+      "hp",
+      "atk"
     ],
     "skills": [
       "力量增效",

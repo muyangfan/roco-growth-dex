@@ -23,9 +23,9 @@
       "plus": "atk",
       "minus": "spa",
       "adds": [
-        "atk",
+        "def",
         "hp",
-        "def"
+        "spd"
       ],
       "skills": [
         "冰雹",
@@ -42,9 +42,9 @@
     "plus": "atk",
     "minus": "spa",
     "adds": [
-      "atk",
+      "def",
       "hp",
-      "def"
+      "spd"
     ],
     "skills": [
       "冰雹",

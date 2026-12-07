@@ -33,7 +33,7 @@
       "adds": [
         "atk",
         "hp",
-        "spe"
+        "def"
       ],
       "skills": [
         "火焰切割",
@@ -141,9 +141,9 @@
     "plus": "atk",
     "minus": "spa",
     "adds": [
+      "spe",
       "hp",
-      "atk",
-      "spe"
+      "def"
     ],
     "skills": [
       "山火",

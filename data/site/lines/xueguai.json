@@ -23,12 +23,12 @@
       "name": "物攻大雪球流",
       "tag": "固执",
       "blood": "冰",
-      "nature": "固执",
-      "plus": "atk",
+      "nature": "平和",
+      "plus": "hp",
       "minus": "spa",
       "adds": [
+        "spd",
         "atk",
-        "hp",
         "def"
       ],
       "skills": [
@@ -42,12 +42,12 @@
     }
   ],
   "pve": {
-    "nature": "固执",
-    "plus": "atk",
+    "nature": "平和",
+    "plus": "hp",
     "minus": "spa",
     "adds": [
+      "spd",
       "atk",
-      "hp",
       "def"
     ],
     "skills": [
@@ -61,10 +61,10 @@
   "natureRank": {
     "pve": [
       {
-        "nature": "固执",
-        "plus": "atk",
+        "nature": "平和",
+        "plus": "hp",
         "minus": "spa",
-        "why": "物攻↑魔攻↓，物攻107拉满大雪球"
+        "why": "官方图鉴推荐（生命↑魔攻↓），六维最高 魔防/生命"
       },
       {
         "nature": "开朗",
@@ -73,18 +73,18 @@
         "why": "速度↑魔攻↓，速度75提速"
       },
       {
-        "nature": "平和",
+        "nature": "沉默",
         "plus": "hp",
-        "minus": "spa",
-        "why": "生命↑魔攻↓，生命126站场"
+        "minus": "atk",
+        "why": "备选推荐"
       }
     ],
     "pvp": [
       {
-        "nature": "固执",
-        "plus": "atk",
+        "nature": "平和",
+        "plus": "hp",
         "minus": "spa",
-        "why": "物攻↑魔攻↓，物攻大雪球流"
+        "why": "官方图鉴推荐（生命↑魔攻↓），六维最高 魔防/生命"
       },
       {
         "nature": "开朗",

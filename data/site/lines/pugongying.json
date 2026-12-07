@@ -27,9 +27,9 @@
       "plus": "atk",
       "minus": "spd",
       "adds": [
-        "atk",
-        "hp",
-        "def"
+        "def",
+        "spa",
+        "hp"
       ],
       "skills": [
         "丰饶",
@@ -50,9 +50,9 @@
     "plus": "atk",
     "minus": "spe",
     "adds": [
-      "atk",
-      "hp",
-      "def"
+      "def",
+      "spa",
+      "hp"
     ],
     "skills": [
       "力量增效",

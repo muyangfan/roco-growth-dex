@@ -31,9 +31,9 @@
       "plus": "spa",
       "minus": "atk",
       "adds": [
-        "spa",
+        "spd",
         "hp",
-        "spd"
+        "spe"
       ],
       "skills": [
         "毒雾",
@@ -53,9 +53,9 @@
     "plus": "spa",
     "minus": "atk",
     "adds": [
-      "spa",
+      "spd",
       "hp",
-      "spd"
+      "spe"
     ],
     "skills": [
       "叶绿光束",

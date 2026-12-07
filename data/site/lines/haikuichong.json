@@ -27,13 +27,13 @@
       "name": "增益转毒压制 · 本站推导",
       "tag": "本站分析推导",
       "blood": "血脉未注明（可用血脉秘药调整）",
-      "nature": "胆小",
-      "plus": "spe",
-      "minus": "atk",
+      "nature": "平和",
+      "plus": "hp",
+      "minus": "spa",
       "adds": [
-        "spa",
+        "spd",
         "spe",
-        "hp"
+        "def"
       ],
       "skills": [
         "剧毒",
@@ -50,13 +50,13 @@
     }
   ],
   "pve": {
-    "nature": "胆小",
-    "plus": "spe",
-    "minus": "atk",
+    "nature": "平和",
+    "plus": "hp",
+    "minus": "spa",
     "adds": [
-      "spa",
+      "spd",
       "spe",
-      "hp"
+      "def"
     ],
     "skills": [
       "腐蚀酸液",
@@ -69,10 +69,10 @@
   "natureRank": {
     "pve": [
       {
-        "nature": "胆小",
-        "plus": "spe",
-        "minus": "atk",
-        "why": "第 1 名＝本页培养结论（本站推导）：速度↑物攻↓，先手挂毒稳定启动循环，物攻 41 减了零损失"
+        "nature": "平和",
+        "plus": "hp",
+        "minus": "spa",
+        "why": "官方图鉴推荐（生命↑魔攻↓），六维最高 生命/魔防"
       },
       {
         "nature": "聪明",
@@ -89,10 +89,10 @@
     ],
     "pvp": [
       {
-        "nature": "胆小",
-        "plus": "spe",
-        "minus": "atk",
-        "why": "第 1 名＝增益转毒压制流（本站推导）：速度↑物攻↓，毒雾把增益流对手的强化全部转为中毒燃料"
+        "nature": "平和",
+        "plus": "hp",
+        "minus": "spa",
+        "why": "官方图鉴推荐（生命↑魔攻↓），六维最高 生命/魔防"
       },
       {
         "nature": "温顺",

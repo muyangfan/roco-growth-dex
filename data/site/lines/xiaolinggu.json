@@ -32,8 +32,8 @@
       "minus": "spa",
       "adds": [
         "hp",
-        "atk",
-        "spd"
+        "def",
+        "atk"
       ],
       "skills": [
         "报复",
@@ -54,8 +54,8 @@
     "minus": "spa",
     "adds": [
       "hp",
-      "atk",
-      "spd"
+      "def",
+      "atk"
     ],
     "skills": [
       "酶浓度调整",

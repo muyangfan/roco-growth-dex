@@ -31,9 +31,9 @@
       "plus": "spe",
       "minus": "spa",
       "adds": [
-        "spe",
+        "def",
         "hp",
-        "def"
+        "atk"
       ],
       "skills": [
         "虚假破产",
@@ -49,13 +49,13 @@
     }
   ],
   "pve": {
-    "nature": "固执",
-    "plus": "atk",
+    "nature": "开朗",
+    "plus": "spe",
     "minus": "spa",
     "adds": [
-      "atk",
+      "def",
       "hp",
-      "spe"
+      "atk"
     ],
     "skills": [
       "恶能量",
@@ -68,22 +68,22 @@
   "natureRank": {
     "pve": [
       {
-        "nature": "固执",
-        "plus": "atk",
-        "minus": "spa",
-        "why": "第 1 名＝本页培养结论：物攻↑魔攻↓，物攻 111 输出拉满，魔攻 48 减了零损失"
-      },
-      {
         "nature": "开朗",
         "plus": "spe",
         "minus": "spa",
-        "why": "速度↑魔攻↓，先手削能抢节奏，同方向备选"
+        "why": "官方图鉴推荐（速度↑魔攻↓），六维最高 物防/生命"
       },
       {
-        "nature": "调皮",
+        "nature": "固执",
         "plus": "atk",
-        "minus": "spd",
-        "why": "物攻↑魔防↓，输出向备选，牺牲魔防换更高物攻（魔防 81 本就不高）"
+        "minus": "spa",
+        "why": "官方图鉴备选推荐"
+      },
+      {
+        "nature": "慎重",
+        "plus": "spd",
+        "minus": "spe",
+        "why": "官方图鉴备选推荐"
       }
     ],
     "pvp": [
@@ -91,19 +91,19 @@
         "nature": "开朗",
         "plus": "spe",
         "minus": "spa",
-        "why": "第 1 名＝社区主流（电玩兔首发削能）：速度↑魔攻↓，锁先手削能且魔攻 48 减了零损失"
+        "why": "官方图鉴推荐（速度↑魔攻↓），六维最高 物防/生命"
       },
       {
         "nature": "固执",
         "plus": "atk",
         "minus": "spa",
-        "why": "物攻↑魔攻↓，放弃先手换输出上限，适合后手反打"
+        "why": "官方图鉴备选推荐"
       },
       {
-        "nature": "急躁",
-        "plus": "spe",
-        "minus": "def",
-        "why": "速度↑物防↓，极限抢先手，牺牲物防站场"
+        "nature": "慎重",
+        "plus": "spd",
+        "minus": "spe",
+        "why": "官方图鉴备选推荐"
       }
     ]
   }

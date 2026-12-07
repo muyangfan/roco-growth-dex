@@ -31,9 +31,9 @@
       "plus": "atk",
       "minus": "spa",
       "adds": [
-        "atk",
         "hp",
-        "def"
+        "def",
+        "spd"
       ],
       "skills": [
         "先发制人",
@@ -50,9 +50,9 @@
     "plus": "atk",
     "minus": "spa",
     "adds": [
-      "atk",
       "hp",
-      "def"
+      "def",
+      "spd"
     ],
     "skills": [
       "先发制人",

@@ -31,9 +31,9 @@
       "plus": "spe",
       "minus": "atk",
       "adds": [
-        "spa",
-        "spe",
-        "hp"
+        "hp",
+        "def",
+        "spd"
       ],
       "skills": [
         "落星",
@@ -54,9 +54,9 @@
     "plus": "spe",
     "minus": "atk",
     "adds": [
-      "spa",
-      "spe",
-      "hp"
+      "hp",
+      "def",
+      "spd"
     ],
     "skills": [
       "落星",

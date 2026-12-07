@@ -27,8 +27,8 @@
       "plus": "spe",
       "minus": "atk",
       "adds": [
-        "spe",
         "spa",
+        "spd",
         "hp"
       ],
       "skills": [
@@ -46,8 +46,8 @@
     "plus": "spe",
     "minus": "atk",
     "adds": [
-      "spe",
       "spa",
+      "spd",
       "hp"
     ],
     "skills": [

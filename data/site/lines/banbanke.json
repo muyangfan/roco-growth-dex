@@ -31,7 +31,7 @@
       "plus": "spa",
       "minus": "atk",
       "adds": [
-        "spa",
+        "spd",
         "hp",
         "def"
       ],
@@ -77,7 +77,7 @@
     "plus": "spa",
     "minus": "atk",
     "adds": [
-      "spa",
+      "spd",
       "hp",
       "def"
     ],

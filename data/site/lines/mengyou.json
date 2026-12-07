@@ -27,9 +27,9 @@
       "plus": "spe",
       "minus": "atk",
       "adds": [
-        "spe",
         "spa",
-        "hp"
+        "hp",
+        "spd"
       ],
       "skills": [
         "恶作剧",
@@ -50,9 +50,9 @@
     "plus": "spe",
     "minus": "atk",
     "adds": [
-      "spe",
       "spa",
-      "hp"
+      "hp",
+      "spd"
     ],
     "skills": [
       "魔法增效",

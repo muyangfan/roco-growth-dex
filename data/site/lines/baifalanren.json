@@ -31,9 +31,9 @@
       "plus": "atk",
       "minus": "spe",
       "adds": [
-        "atk",
         "hp",
-        "def"
+        "def",
+        "spd"
       ],
       "skills": [
         "气沉丹田",
@@ -54,9 +54,9 @@
     "plus": "atk",
     "minus": "spe",
     "adds": [
-      "atk",
       "hp",
-      "def"
+      "def",
+      "spd"
     ],
     "skills": [
       "力量增效",

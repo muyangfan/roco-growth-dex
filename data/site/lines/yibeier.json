@@ -19,13 +19,13 @@
       "name": "魔攻腐植流",
       "tag": "聪明",
       "blood": "草",
-      "nature": "聪明",
-      "plus": "spa",
-      "minus": "atk",
+      "nature": "踏实",
+      "plus": "hp",
+      "minus": "spe",
       "adds": [
-        "spa",
-        "hp",
-        "spd"
+        "def",
+        "spd",
+        "atk"
       ],
       "skills": [
         "魔法增效",
@@ -38,13 +38,13 @@
     }
   ],
   "pve": {
-    "nature": "聪明",
-    "plus": "spa",
-    "minus": "atk",
+    "nature": "踏实",
+    "plus": "hp",
+    "minus": "spe",
     "adds": [
-      "spa",
-      "hp",
-      "spd"
+      "def",
+      "spd",
+      "atk"
     ],
     "skills": [
       "魔法增效",
@@ -57,10 +57,10 @@
   "natureRank": {
     "pve": [
       {
-        "nature": "聪明",
-        "plus": "spa",
-        "minus": "atk",
-        "why": "魔攻↑物攻↓，魔攻腐植续航流"
+        "nature": "踏实",
+        "plus": "hp",
+        "minus": "spe",
+        "why": "官方图鉴推荐（生命↑速度↓），六维最高 生命/物防"
       },
       {
         "nature": "胆小",
@@ -77,10 +77,10 @@
     ],
     "pvp": [
       {
-        "nature": "聪明",
-        "plus": "spa",
-        "minus": "atk",
-        "why": "魔攻↑物攻↓，魔攻腐植流"
+        "nature": "踏实",
+        "plus": "hp",
+        "minus": "spe",
+        "why": "官方图鉴推荐（生命↑速度↓），六维最高 生命/物防"
       },
       {
         "nature": "胆小",

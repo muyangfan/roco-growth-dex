@@ -31,9 +31,9 @@
       "plus": "spe",
       "minus": "spa",
       "adds": [
-        "atk",
-        "spe",
-        "hp"
+        "spd",
+        "def",
+        "atk"
       ],
       "skills": [
         "闪击折返",
@@ -54,9 +54,9 @@
     "plus": "spe",
     "minus": "atk",
     "adds": [
-      "spa",
-      "hp",
-      "def"
+      "spd",
+      "def",
+      "spa"
     ],
     "skills": [
       "感电",

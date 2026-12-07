@@ -27,13 +27,13 @@
       "name": "防御反击 · 社区肉盾向",
       "tag": "社区攻略归纳",
       "blood": "血脉未注明",
-      "nature": "慎重",
-      "plus": "spd",
-      "minus": "spe",
+      "nature": "沉默",
+      "plus": "hp",
+      "minus": "atk",
       "adds": [
-        "hp",
         "def",
-        "spd"
+        "spd",
+        "spa"
       ],
       "skills": [
         "能量守恒",
@@ -54,8 +54,8 @@
     "minus": "atk",
     "adds": [
       "hp",
-      "def",
-      "spd"
+      "spd",
+      "spa"
     ],
     "skills": [
       "抓挠",
@@ -88,10 +88,10 @@
     ],
     "pvp": [
       {
-        "nature": "慎重",
-        "plus": "spd",
-        "minus": "spe",
-        "why": "第 1 名＝社区防御反击向：魔防↑速度↓，肉盾放弃先手换魔防站场"
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "why": "官方图鉴推荐（生命↑物攻↓），六维最高 生命/物防"
       },
       {
         "nature": "稳重",

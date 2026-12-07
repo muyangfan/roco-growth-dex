@@ -31,9 +31,9 @@
       "plus": "atk",
       "minus": "spa",
       "adds": [
-        "hp",
-        "atk",
-        "def"
+        "def",
+        "spd",
+        "hp"
       ],
       "skills": [
         "吨位压制",
@@ -53,9 +53,9 @@
     "plus": "atk",
     "minus": "spa",
     "adds": [
-      "atk",
-      "hp",
-      "def"
+      "def",
+      "spd",
+      "hp"
     ],
     "skills": [
       "地刺",
