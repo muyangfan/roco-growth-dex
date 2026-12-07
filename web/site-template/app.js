@@ -274,9 +274,6 @@
       return '<div class="mech-row"><span class="grade">' + esc(m.grade) + '</span><b>' + esc(m.title) + '</b><span>' + esc(m.text) + '</span></div>';
     }).join('');
     var rules = U.rideRules || {};
-    var sources = (U.sources || []).map(function (s) {
-      return '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.name) + '</a>';
-    }).join(' · ');
 
     return '<div class="card util-card">' +
       '<h2><span>伙伴能力 · 战斗之外的差异</span><span class="src">一手图鉴 + 官方机制</span></h2>' +
@@ -292,7 +289,6 @@
       [['rideable', '可骑乘范围'], ['baseline', '速度与个体差异'], ['stamina', '体力消耗'], ['perception', '感知高亮']].map(function (pair) {
         return rules[pair[0]] ? '<div class="mech-row"><b>' + esc(pair[1]) + '</b><span>' + esc(rules[pair[0]]) + '</span></div>' : '';
       }).join('') + '</div></details>' +
-      '<div class="u-src">来源：' + sources + '　｜　社区方案按 A / B / C 三档采纳，异说只标注不进结论。</div>' +
       '</div>';
   }
 
