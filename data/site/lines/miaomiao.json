@@ -18,6 +18,7 @@
     }
   ],
   "final": "魔力猫",
+  "sourceNotePvp": "PVP 方向为图鉴收录配置原文",
   "sourceNotePve": "PVE 方向为攻略归纳，非图鉴官方配置；PVP 页列出的是图鉴配置原文",
   "refNotePvp": "技能为该配置原文；队伍为图鉴列出的成员。首领血脉的进化用法未纳入本图",
   "refNotePve": "技能为 PVE 方向推荐，非图鉴配置原文",
