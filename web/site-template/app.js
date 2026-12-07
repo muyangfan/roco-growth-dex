@@ -227,10 +227,12 @@
   }
 
   function refBox(skills, note) {
-    return '<div class="vbox refbox"><div class="k">④ 配套参考 · 技能搭配</div>' +
+    return '<div class="vbox refbox"><div class="k">④ 技能搭配</div>' +
       '<div class="ref-line"><span class="ref-label">技能</span>' +
       skills.map(function (s) { return '<span class="skill"><b>' + esc(s) + '</b></span>'; }).join('') + '</div>' +
-      '<div class="ref-note stone-note">拓展技能的两条官方途径（《洛个明白》进阶攻略）：<b>技能石</b>可让精灵主动学会对应技能，<b>包括其他系别</b>（官方示例：草系奇丽草学光系「闪光」），但每颗技能石有独立可学名单，并非所有精灵都能用；<b>血脉秘药</b>可修改精灵血脉属性、解锁不同系别的血脉技能（如把火系血脉改为草系以反制水系）。具体可学范围以游戏内当前详情页为准。</div>' +
+      '<details class="ref-details"><summary>拓展技能的官方途径（技能石 / 血脉秘药）</summary>' +
+      '<div class="ref-note stone-note"><b>技能石</b>可让精灵主动学会对应技能，包括其他系别（官方示例：草系奇丽草学光系「闪光」），但每颗技能石有独立可学名单；<b>血脉秘药</b>可修改精灵血脉属性、解锁不同系别的血脉技能。具体以游戏内当前详情页为准。</div>' +
+      '</details>' +
       '<div class="ref-note">' + esc(note) + '</div></div>';
   }
 
@@ -281,7 +283,7 @@
       (u && u.speedNote ? '<div class="u-note">速度说明：' + esc(u.speedNote) + '</div>' : '') +
       (u && u.highlightSpecialty ? '<div class="u-note gold-note">特长实例：' + esc(u.highlightSpecialty) + '</div>' : '') +
       (u && u.note ? '<div class="u-note">采纳判据：' + esc(u.note) + '</div>' : '') +
-      '<div class="u-note warn-note"><b>个体差异：</b>特长、天分资质、血脉属性与异地形态都属于个体属性，不是每只精灵都相同。一手图鉴给出的特长为可出现的随机池（「无」约 64%，各特长多为 5.76%），页面不承诺某只精灵一定有某项特长；血脉可用血脉秘药修改；具体以游戏内为准。</div>' +
+      '<div class="u-note warn-note"><b>个体差异：</b>特长、天分、血脉与异地形态属个体属性（特长「无」约 64%），具体以游戏内为准。</div>' +
       '<details class="util-details"><summary>展开通用机制：特长池 / 血脉 / 骑乘规则</summary>' +
       '<div class="mech-list">' + mech + '</div>' +
       '<div class="sp-title">特长池（个体随机）</div><div class="sp-list">' + specialty + '</div>' +
@@ -313,7 +315,7 @@
     var list = r[scene] || [];
     var notePvp = (scene === 'pvp' && r.notePvp) ? '<div class="nr-note warn">' + esc(r.notePvp) + '</div>' : '';
     return '<div class="nrank"><div class="nr-h">性格推荐排行 · Top3</div>' +
-      '<div class="nr-note">第 1 名为培养结论最优性格，第 2 / 3 名为同方向备选；<b>点击任一名次可查看该性格的面板图</b>。排序为本站按图鉴配置与机制分析推导，<b>非官方排名</b>。</div>' +
+      '<div class="nr-note">第 1 名为最优，第 2 / 3 名为备选；<b>点击任一名次可查看该性格的面板图</b>。排序为本站分析推导，非官方排名。</div>' +
       notePvp + rankRowsHtml(list) + '</div>';
   }
   /* 形态页排行卡：按形态自己的 natureRank（pve/pvp 各 Top3）渲染，数据缺失时回落到单条最优 */
@@ -330,6 +332,57 @@
     return '<div class="pagehead"><a class="back" href="' + urlHome() + '">← 返回图鉴首页</a>' +
       '<span class="ttl">' + esc(title) + '</span>' + (tagsHtml || '') +
       (sub ? '<span class="psub">' + esc(sub) + '</span>' : '') + '</div>';
+  }
+
+  /* 紧凑导航条：进化链 + 形态切换 + 场景切换合并为一行 */
+  function compactNav(sp, curStage, curLeader) {
+    var chain = sp.chain.map(function (c) {
+      return '<a class="nmb' + (c.name === curStage ? ' cur' : '') + '" href="' + urlPet(sp.key, c.name, true) + '">' + esc(c.name) +
+        '<span class="stage">' + c.no + '</span></a>';
+    }).join('<span class="arrow">→</span>');
+    (sp.leaders || []).forEach(function (l) {
+      chain += '<span class="arrow">→</span>' +
+        '<a class="ldb' + (l.key === curLeader ? ' cur' : '') + '" href="' + urlLeader(l.key) + '">' + esc(l.name) +
+        '<span class="stg">首领化·' + esc(l.via) + '</span></a>';
+    });
+    /* 形态切换 */
+    var formHtml = '';
+    if (sp.forms && sp.forms.length) {
+      var arr = sp.forms;
+      function formHref(k) {
+        var q = [];
+        if (scene === 'pvp') q.push('scene=pvp');
+        if (k) q.push('form=' + encodeURIComponent(k));
+        if (rn > 0) q.push('rn=' + rn);
+        return '?' + q.join('&');
+      }
+      formHtml = '<span class="nav-sep">|</span><span class="fb-lbl">形态：' +
+        '<a class="' + (formKey ? '' : 'on') + '" href="' + formHref('') + '">本体</a>' +
+        arr.map(function (f) {
+          var short = f.formName || ((f.name.match(/（(.+)）/) || [])[1]) || f.name;
+          return '<a class="' + (formKey === f.key ? 'on' : '') + '" href="' + formHref(f.key) + '">' + esc(short) + '</a>';
+        }).join('') + '</span>';
+    }
+    /* 场景切换 */
+    var sceneHtml = '<span class="nav-sep">|</span><span class="sc-lbl">场景：' +
+      '<a data-scene="pve" class="' + (scene === 'pve' ? 'on' : '') + '" href="?scene=pve' + (scene === 'pvp' ? '&sel=' + sel : '') + (rn > 0 ? '&rn=' + rn : '') + '">PVE</a>' +
+      '<a data-scene="pvp" class="' + (scene === 'pvp' ? 'on' : '') + '" href="?scene=pvp&sel=' + sel + (rn > 0 ? '&rn=' + rn : '') + '">PVP</a></span>';
+    return '<div class="compact-nav">' + chain + formHtml + sceneHtml + '</div>';
+  }
+
+  /* 培养结论 Hero 卡：置顶醒目 */
+  function conclusionHero(cfg, why, extra) {
+    return '<div class="hero-conclusion">' +
+      '<div class="hc-left">' +
+        '<div class="hc-nature">' + esc(cfg.nature) + '</div>' +
+        '<div class="hc-eff"><span class="up">▲ ' + LABEL[cfg.plus] + ' 提升</span>　<span class="down">▼ ' + LABEL[cfg.minus] + ' 降低</span></div>' +
+      '</div>' +
+      '<div class="hc-right">' +
+        '<div class="hc-adds-label">随机加成应落在</div>' +
+        '<div class="add-pills">' + pillList(cfg.adds) + '</div>' +
+        '<div class="hc-why">' + esc(why) + '</div>' +
+      '</div>' +
+      '</div>' + (extra || '');
   }
 
   function stageNoOf(sp, name) {
@@ -451,25 +504,24 @@
     var sp = P.line;
     var f = curForm();
     if (sel >= (sp.pvp || []).length) sel = 0;
-    /* 形态页：配置来自形态自己的 pve/pvp（单套，无队伍榜），性格/配招整页跟随形态 */
+    /* 形态页 */
     if (f) {
       var fc = scene === 'pvp' ? f.pvp : f.pve;
-      var fWhy = scene === 'pvp' ? fc.why : fc.why;
-      /* 形态推荐性格：优先形态自己的 natureRank（Top3），缺失时回落为单条最优 */
+      var fWhy = fc.why;
       var fRankList = (f.natureRank && (f.natureRank[scene] || []).length) ?
         f.natureRank[scene] :
         (fc.nature ? [{ nature: fc.nature, plus: fc.plus, minus: fc.minus, why: fWhy }] : null);
-      var fRank = fRankList;
       var fNote = '<div class="ranknote"><b>形态差异：</b>' + esc(f.stats) + '。' +
         (scene === 'pvp' ? esc(sp.refNotePvp) : esc(sp.refNotePve)) + '</div>';
       var fExtra = '<div class="vbox"><div class="k">③ 本形态的面板与配招</div><div class="why">' +
         '本形态种族值与本体不同，性格与配招按本形态面板与专属技能池给出，不沿用本体结论。' + esc(f.trait) + '。</div></div>';
       document.getElementById('main').innerHTML =
         pageHead(dispName(sp), elemBadges(sp.el, 'ftag elem'), '图鉴编号 ' + sp.chain[0].no) +
-        chainHtml(null, stage) + formBar(sp) + sceneBar() + fNote +
-        '<div class="layout">' + chartCard(dispCfgOf(fc, fRank), f.name + ' · ' + (scene === 'pvp' ? 'PVP' : 'PVE'),
-          (scene === 'pvp' ? 'PVP 闪耀大赛' : 'PVE 冒险挑战'), f.name, sp.el) +
-          verdictCard(fc, fWhy, fExtra, refBox(fc.skills, '技能按手游图鉴一手技能表（详见本线来源说明）')) + '</div>' +
+        compactNav(sp, stage, null) + fNote +
+        conclusionHero(dispCfgOf(fc, fRankList), fWhy, '') +
+        '<div class="hero-radar">' + chartCard(dispCfgOf(fc, fRankList), f.name + ' · ' + (scene === 'pvp' ? 'PVP' : 'PVE'),
+          (scene === 'pvp' ? 'PVP 闪耀大赛' : 'PVE 冒险挑战'), f.name, sp.el) + '</div>' +
+        '<div class="hero-ref">' + refBox(fc.skills, '技能按手游图鉴一手技能表（详见本线来源说明）') + '</div>' +
         (formNatureRankCard(fc, f, scene) ||
           (fRank ? '<div class="nrank"><div class="nr-h">本形态推荐性格</div><a class="nr-row top1" href="' + urlSelf(1) +
             '" title="点击查看该性格面板"><span class="no">1</span>' +
@@ -489,22 +541,24 @@
         : '<div class="ranknote"><b>关于来源：</b>' + esc(sp.sourceNotePvp) + '。</div>';
       document.getElementById('main').innerHTML =
         pageHead(stage || sp.chain[0].name, elemBadges(sp.el, 'ftag elem'), stageNoOf(sp, stage || sp.chain[0].name)) +
-        chainHtml(null, stage) + formBar(sp) + sceneBar() + note + ctx.warn + teamList(sp, ctx.tIdx) +
-        '<div class="layout">' + chartCard(dispCfgOf(t, (sp.natureRank || {}).pvp), t.name, (sp.dex ? '第三方图鉴收录配置 · ' : '社区攻略归纳 · ') + t.tag,
-          sp.chain.map(function (c) { return esc(c.name); }).join(' / '), sp.el) +
-          verdictCard(t, '在「' + t.name + '」中：' + t.role + '。', extra, refBox(t.skills, sp.refNotePvp)) + '</div>' +
+        compactNav(sp, stage, null) + note + ctx.warn + teamList(sp, ctx.tIdx) +
+        conclusionHero(dispCfgOf(t, (sp.natureRank || {}).pvp), '在「' + t.name + '」中：' + t.role + '。', extra) +
+        '<div class="hero-radar">' + chartCard(dispCfgOf(t, (sp.natureRank || {}).pvp), t.name, (sp.dex ? '第三方图鉴收录配置 · ' : '社区攻略归纳 · ') + t.tag,
+          sp.chain.map(function (c) { return esc(c.name); }).join(' / '), sp.el) + '</div>' +
+        '<div class="hero-ref">' + refBox(t.skills, sp.refNotePvp) + '</div>' +
         natureRankCard('pvp');
     } else {
       var c = sp.pve;
       var extra2 = '<div class="vbox"><div class="k">③ 为什么 PVE 不用 PVP 的性格与配招</div><div class="why">' +
-        'PVE 的 BOSS 行为固定、无速度压制，重续航、机制应对与持续输出；PVP 讲究先手权、控制与驱散。同一只精灵在两个场景下性格可以不同，<b>技能配招同理</b>：技能可自由更换，社区惯例是 PVE / PVP 分开配两套（PVE 求稳续航，PVP 带先手控制）。</div></div>';
+        'PVE 的 BOSS 行为固定、无速度压制，重续航、机制应对与持续输出；PVP 讲究先手权、控制与驱散。同一只精灵在两个场景下性格可以不同，<b>技能配招同理</b>。</div></div>';
       document.getElementById('main').innerHTML =
         pageHead(stage || sp.chain[0].name, elemBadges(sp.el, 'ftag elem'), stageNoOf(sp, stage || sp.chain[0].name)) +
-        chainHtml(null, stage) + formBar(sp) + sceneBar() +
+        compactNav(sp, stage, null) +
         '<div class="ranknote"><b>关于来源：</b>' + esc(sp.sourceNotePve) + '。</div>' +
-        '<div class="layout">' + chartCard(dispCfgOf(c, (sp.natureRank || {}).pve), c.nature + ' · PVE 向', 'PVE 冒险挑战',
-          sp.chain.map(function (c2) { return esc(c2.name); }).join(' / '), sp.el) +
-          verdictCard(c, c.why, extra2, refBox(c.skills, sp.refNotePve)) + '</div>' +
+        conclusionHero(dispCfgOf(c, (sp.natureRank || {}).pve), c.why, extra2) +
+        '<div class="hero-radar">' + chartCard(dispCfgOf(c, (sp.natureRank || {}).pve), c.nature + ' · PVE 向', 'PVE 冒险挑战',
+          sp.chain.map(function (c2) { return esc(c2.name); }).join(' / '), sp.el) + '</div>' +
+        '<div class="hero-ref">' + refBox(c.skills, sp.refNotePve) + '</div>' +
         natureRankCard('pve');
     }
   }
@@ -525,10 +579,11 @@
           : '<div class="ranknote"><b>关于来源：</b>' + esc(sp.sourceNotePvp) + '。</div>';
         document.getElementById('main').innerHTML =
           pageHead(l.name, '<span class="ftag lead">首领形态</span>' + elemBadges(l.el, 'ftag elem'), '本体 ' + esc(l.from)) +
-          chainHtml(l.key, null) + sceneBar() + note + ctx.warn + teamList(sp, ctx.tIdx) + leadInfo(l) +
-          '<div class="layout">' + chartCard(dispCfgOf(t, (sp.natureRank || {}).pvp), t.name, (sp.dex ? '第三方图鉴收录配置 · ' : '社区攻略归纳 · ') + t.tag,
-            esc(l.name) + '（本体 ' + esc(l.from) + '）', l.el) +
-            verdictCard(t, '在「' + t.name + '」中：' + t.role + '。', extra, refBox(t.skills, sp.refNotePvp)) + '</div>' +
+          compactNav(sp, null, P.leaderKey) + note + ctx.warn + teamList(sp, ctx.tIdx) + leadInfo(l) +
+          conclusionHero(dispCfgOf(t, (sp.natureRank || {}).pvp), '在「' + t.name + '」中：' + t.role + '。', extra) +
+          '<div class="hero-radar">' + chartCard(dispCfgOf(t, (sp.natureRank || {}).pvp), t.name, (sp.dex ? '第三方图鉴收录配置 · ' : '社区攻略归纳 · ') + t.tag,
+            esc(l.name) + '（本体 ' + esc(l.from) + '）', l.el) + '</div>' +
+          '<div class="hero-ref">' + refBox(t.skills, sp.refNotePvp) + '</div>' +
           natureRankCard('pvp');
       } else {
         var c = sp.pve;
@@ -536,12 +591,13 @@
           esc(l.name) + ' 是 ' + esc(l.from) + ' 的首领形态，性格与资质落点与本体完全一致，以下即「' + esc(sp.final) + '」线培养结论。</div></div>';
         document.getElementById('main').innerHTML =
           pageHead(l.name, '<span class="ftag lead">首领形态</span>' + elemBadges(l.el, 'ftag elem'), '本体 ' + esc(l.from)) +
-          chainHtml(l.key, null) + sceneBar() +
+          compactNav(sp, null, P.leaderKey) +
           '<div class="ranknote"><b>关于来源：</b>' + esc(sp.sourceNotePve) + '。</div>' +
           leadInfo(l) +
-          '<div class="layout">' + chartCard(dispCfgOf(c, (sp.natureRank || {}).pve), c.nature + ' · PVE 向', 'PVE 冒险挑战',
-            esc(l.name) + '（本体 ' + esc(l.from) + '）', l.el) +
-            verdictCard(c, c.why, extra2, refBox(c.skills, sp.refNotePve)) + '</div>' +
+          conclusionHero(dispCfgOf(c, (sp.natureRank || {}).pve), c.why, extra2) +
+          '<div class="hero-radar">' + chartCard(dispCfgOf(c, (sp.natureRank || {}).pve), c.nature + ' · PVE 向', 'PVE 冒险挑战',
+            esc(l.name) + '（本体 ' + esc(l.from) + '）', l.el) + '</div>' +
+          '<div class="hero-ref">' + refBox(c.skills, sp.refNotePve) + '</div>' +
           natureRankCard('pve');
       }
     } else {
@@ -556,11 +612,13 @@
         esc(l.choice.note) + '<b style="color:var(--gold)">' + esc(l.choice.main) + '</b>；' + esc(l.choice.alt) + '。</div></div>';
       document.getElementById('main').innerHTML =
         pageHead(l.name, '<span class="ftag lead">首领形态</span>' + elemBadges(l.el, 'ftag elem'), '本体 ' + esc(l.from)) +
-        chainHtml(l.key, null) +
-        '<div class="ranknote">' + esc(l.pageNotice) + '<br><b>关于 PVE：</b>社区未单独分 PVE 性格——加速方案在 PVE 同样适用（更快回能叠伤、先手清杂，减魔攻零损失），故 PVE / PVP 共用一套，如实标注。</div>' +
-        sceneBar() + leadInfo(l) +
-        '<div class="layout">' + chartCard(cfg, title, sub, esc(l.name) + '（本体 ' + esc(l.from) + '）', l.el) +
-          verdictCard(cfg, isPve ? cfg.pveWhy : cfg.role, teamHtml + choice, refBox(cfg.skills, refNote)) + '</div>';
+        compactNav(sp, null, P.leaderKey) +
+        (l.inherit ? '' : '<div class="chain-warn">⚠ 性格与本体不同</div>') +
+        '<div class="ranknote">' + esc(l.pageNotice) + '<br><b>关于 PVE：</b>社区未单独分 PVE 性格——加速方案在 PVE 同样适用，故 PVE / PVP 共用一套，如实标注。</div>' +
+        leadInfo(l) +
+        conclusionHero(cfg, isPve ? cfg.pveWhy : cfg.role, teamHtml + choice) +
+        '<div class="hero-radar">' + chartCard(cfg, title, sub, esc(l.name) + '（本体 ' + esc(l.from) + '）', l.el) + '</div>' +
+        '<div class="hero-ref">' + refBox(cfg.skills, refNote) + '</div>';
     }
   }
 
@@ -594,10 +652,18 @@
     if (IS_INDEX) renderIndex();
     else if (P.type === 'pet') renderPet();
     else renderLeader();
-    /* 伙伴能力卡为所有详情页通用：形态页、本体页、首领继承页均可见 */
+    /* 伙伴能力卡：插入到性格排行卡之前（而非页面末尾），使其在雷达图附近 */
     if (!IS_INDEX) {
       var main = document.getElementById('main');
-      if (main && main.insertAdjacentHTML) main.insertAdjacentHTML('beforeend', utilityCard());
+      if (main && main.querySelector) {
+        var nrank = main.querySelector('.nrank');
+        var utilHtml = utilityCard();
+        if (nrank && nrank.parentNode === main) {
+          nrank.insertAdjacentHTML('beforebegin', utilHtml);
+        } else {
+          main.insertAdjacentHTML('beforeend', utilHtml);
+        }
+      }
     }
     bindNatureMenu();
   }

@@ -72,9 +72,10 @@ function renderPage(pageFile, search) {
       if (id === 'main') return {
         set innerHTML(v) { store.main = v; }, get innerHTML() { return store.main; },
         insertAdjacentHTML(pos, v) { if (pos === 'beforeend') store.main += v; },
-        querySelectorAll(s) { return findBySel(store.main, s); }
+        querySelectorAll(s) { return findBySel(store.main, s); },
+        querySelector(s) { return findBySel(store.main, s)[0] || null; }
       };
-      return { innerHTML: '', value: '', querySelectorAll() { return []; } };
+      return { innerHTML: '', value: '', querySelectorAll() { return []; }, querySelector() { return null; } };
     },
     querySelectorAll() { return []; }
   };
@@ -292,7 +293,7 @@ ok(d.includes('鸭吉吉国王') && d.includes('金色传说'), '鸭吉吉国王
 
 /* 3t. 形态差异：形态不同 → 性格与配招结论不同 */
 d = renderPage(path.join(OUT, 'pets', 'yajiji', 'index.html'), '?scene=pve');
-ok(d.includes('class="formbar"') && d.includes('form=shuibuxing'), '鸭吉吉有形态切换条，含睡不醒鸭链接');
+ok(d.includes('compact-nav') && d.includes('form=shuibuxing'), '鸭吉吉有形态切换条，含睡不醒鸭链接');
 ok(d.includes('固执') && d.includes('力量增效'), '本体 PVE 固执物攻流');
 d = renderPage(path.join(OUT, 'pets', 'yajiji', 'index.html'), '?scene=pve&form=shuibuxing');
 ok(d.includes('睡不醒鸭') && d.includes('聪明') && d.includes('魔攻125'), '睡不醒鸭 PVE 改推聪明（魔攻 125）');
@@ -335,7 +336,7 @@ ok(d.includes('风暴战犬') && d.includes('全神贯注') && d.includes('562')
 
 /* 3x. 全量形态排查补漏（2026-12-04）：岚鸟三季 + 水泡壳蜕皮 */
 d = renderPage(path.join(OUT, 'pets', 'xuerongniao', 'index.html'), '?scene=pve');
-ok(d.includes('class="formbar"') && d.includes('form=chuntian') && d.includes('form=xiatian') && d.includes('form=qiutian'),
+ok(d.includes('compact-nav') && d.includes('form=chuntian') && d.includes('form=xiatian') && d.includes('form=qiutian'),
   '岚鸟本体页有形态条，含春/夏/秋三形态链接');
 ok(d.includes('春天的样子') && d.includes('夏天的样子') && d.includes('秋天的样子') && !d.includes('form=yuantian'),
   '形态短名通用化（不再写死鸭吉吉）+ 无一手未收录的冬季形态');
@@ -348,7 +349,7 @@ ok(d.includes('秋天的样子') && d.includes('开朗') && d.includes('闪击')
 d = renderPage(path.join(OUT, 'pets', 'xuerongniao', 'index.html'), '?scene=pve');
 ok(d.includes('一手图鉴未收录') && d.includes('冬天'), '岚鸟社区「冬天形态」异说如实标注不采纳');
 d = renderPage(path.join(OUT, 'pets', 'banbanke', 'index.html'), '?scene=pve');
-ok(d.includes('class="formbar"') && d.includes('form=tuipi') && d.includes('蜕皮时的样子'), '板板壳线本体页有蜕皮形态切换条');
+ok(d.includes('compact-nav') && d.includes('form=tuipi') && d.includes('蜕皮时的样子'), '板板壳线本体页有蜕皮形态切换条');
 d = renderPage(path.join(OUT, 'pets', 'banbanke', 'index.html'), '?scene=pve&form=tuipi');
 ok(d.includes('生命 146') && d.includes('聪明') && d.includes('水泡盾'), '水泡壳蜕皮形态页面板/性格/技能整页跟随');
 d = renderPage(path.join(OUT, 'pets', 'banbanke', 'index.html'), '?scene=pve');
@@ -357,7 +358,7 @@ ok(d.includes('357→347') && d.includes('475→462') && d.includes('594→577')
 
 /* 3y. 技能石跨系学习机制说明（2026-12-04，官方《洛个明白》进阶攻略） */
 d = renderPage(path.join(OUT, 'pets', 'qilicao', 'index.html'), '?scene=pve');
-ok(d.includes('拓展技能的两条官方途径') && d.includes('包括其他系别') && d.includes('奇丽草学光系') && d.includes('独立可学名单'),
+ok(d.includes('拓展技能的官方途径') && d.includes('包括其他系别') && d.includes('奇丽草学光系') && d.includes('独立可学名单'),
   '配套参考区渲染技能石跨系说明（官方例子 + 非全精灵可用）');
 ok(d.includes('血脉秘药') && d.includes('修改精灵血脉属性') && d.includes('解锁不同系别的血脉技能'),
   '配套参考区渲染血脉秘药跨系说明（官方机制）');
@@ -397,7 +398,7 @@ ok(d.includes('伙伴能力 · 战斗之外的差异') && d.includes('1.13–1.6
   '音速犬线渲染伙伴能力卡：一手身高体重与特性');
 ok(d.includes('游泳') && d.includes('亲和地形') && d.includes('草地') && d.includes('岩浆') && d.includes('抵触地形'),
   '音速犬线渲染骑乘方式与一手亲和/抵触地形');
-ok(d.includes('疾行') && d.includes('个体随机') && d.includes('不是每只都有'),
+ok(d.includes('疾行') && d.includes('个体随机') && d.includes('以游戏内为准'),
   '官方疾行实例按个体随机标注，未写成固定能力');
 ok(d.includes('血脉秘药') && d.includes('特长池（个体随机）') && d.includes('骑乘规则') && d.includes('精灵觉醒'),
   '通用机制区渲染特长池/血脉/骑乘/觉醒官方口径');
