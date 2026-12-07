@@ -250,6 +250,16 @@ svg.radar{width:100%;max-width:520px;height:auto;overflow:visible}
 .compact-nav{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:10px;
   background:#1d1d1f;border:1px solid #333;border-radius:9px;padding:6px 12px;font-size:12px}
 .compact-nav .nav-sep{color:#444;margin:0 2px}
+.compact-nav .nmb{background:var(--panel2);border:1px solid var(--line);border-radius:5px;
+  padding:2px 8px;color:var(--gold);font-size:12px;font-weight:bold;text-decoration:none;transition:.15s}
+.compact-nav .nmb:hover{border-color:var(--gold);background:#2b2519}
+.compact-nav .nmb.cur{background:#3a3016;border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
+.compact-nav .nmb .stage{font-size:10px;color:var(--sub);font-weight:normal;margin-left:3px}
+.compact-nav .ldb{background:#2b2416;border:1px solid #6b5518;border-radius:5px;padding:2px 8px;
+  color:#e8d7ae;font-size:12px;font-weight:bold;text-decoration:none;transition:.15s}
+.compact-nav .ldb:hover{border-color:var(--gold);color:var(--gold)}
+.compact-nav .ldb.cur{background:#3a3016;border-color:var(--gold);color:var(--gold)}
+.compact-nav .ldb .stg{font-size:10px;color:var(--sub);font-weight:normal;margin-left:3px}
 .compact-nav .fb-lbl{font-size:11px;color:#b9b4aa;display:inline-flex;align-items:center;gap:4px}
 .compact-nav .fb-lbl a{display:inline-block;padding:2px 8px;border:1px solid #5a4a24;border-radius:5px;
   color:#d8c79a;background:#2e2718;text-decoration:none;font-size:11px}
@@ -264,9 +274,9 @@ svg.radar{width:100%;max-width:520px;height:auto;overflow:visible}
 
 /* ===== 培养结论 Hero 卡 ===== */
 .hero-conclusion{display:flex;gap:16px;align-items:stretch;margin-bottom:12px;
-  background:linear-gradient(135deg,#2b2416,#221f18);border:1px solid #6b5518;border-radius:12px;
+  background:var(--panel);border:1px solid #3d3d3f;border-radius:12px;
   padding:14px 18px;min-height:90px}
-.hero-conclusion .hc-left{flex:none;width:200px;text-align:center;border-right:1px solid #4d4020;padding-right:16px}
+.hero-conclusion .hc-left{flex:none;width:200px;text-align:center;border-right:1px solid var(--line);padding-right:16px}
 .hero-conclusion .hc-nature{font-size:28px;font-weight:bold;color:var(--gold);letter-spacing:2px}
 .hero-conclusion .hc-eff{font-size:12px;margin-top:6px}
 .hero-conclusion .hc-eff .up{color:var(--up);font-weight:bold}
