@@ -293,7 +293,7 @@ ok(d.includes('鸭吉吉国王') && d.includes('金色传说'), '鸭吉吉国王
 
 /* 3t. 形态差异：形态不同 → 性格与配招结论不同 */
 d = renderPage(path.join(OUT, 'pets', 'yajiji', 'index.html'), '?scene=pve');
-ok(d.includes('compact-nav') && d.includes('form=shuibuxing'), '鸭吉吉有形态切换条，含睡不醒鸭链接');
+ok(d.includes('pagehead-nav') && d.includes('form=shuibuxing'), '鸭吉吉有形态切换条，含睡不醒鸭链接');
 ok(d.includes('固执') && d.includes('力量增效'), '本体 PVE 固执物攻流');
 d = renderPage(path.join(OUT, 'pets', 'yajiji', 'index.html'), '?scene=pve&form=shuibuxing');
 ok(d.includes('睡不醒鸭') && d.includes('聪明') && d.includes('魔攻125'), '睡不醒鸭 PVE 改推聪明（魔攻 125）');
@@ -336,7 +336,7 @@ ok(d.includes('风暴战犬') && d.includes('全神贯注') && d.includes('562')
 
 /* 3x. 全量形态排查补漏（2026-12-04）：岚鸟三季 + 水泡壳蜕皮 */
 d = renderPage(path.join(OUT, 'pets', 'xuerongniao', 'index.html'), '?scene=pve');
-ok(d.includes('compact-nav') && d.includes('form=chuntian') && d.includes('form=xiatian') && d.includes('form=qiutian'),
+ok(d.includes('pagehead-nav') && d.includes('form=chuntian') && d.includes('form=xiatian') && d.includes('form=qiutian'),
   '岚鸟本体页有形态条，含春/夏/秋三形态链接');
 ok(d.includes('春天的样子') && d.includes('夏天的样子') && d.includes('秋天的样子') && !d.includes('form=yuantian'),
   '形态短名通用化（不再写死鸭吉吉）+ 无一手未收录的冬季形态');
@@ -349,7 +349,7 @@ ok(d.includes('秋天的样子') && d.includes('开朗') && d.includes('闪击')
 d = renderPage(path.join(OUT, 'pets', 'xuerongniao', 'index.html'), '?scene=pve');
 ok(d.includes('一手图鉴未收录') && d.includes('冬天'), '岚鸟社区「冬天形态」异说如实标注不采纳');
 d = renderPage(path.join(OUT, 'pets', 'banbanke', 'index.html'), '?scene=pve');
-ok(d.includes('compact-nav') && d.includes('form=tuipi') && d.includes('蜕皮时的样子'), '板板壳线本体页有蜕皮形态切换条');
+ok(d.includes('pagehead-nav') && d.includes('form=tuipi') && d.includes('蜕皮时的样子'), '板板壳线本体页有蜕皮形态切换条');
 d = renderPage(path.join(OUT, 'pets', 'banbanke', 'index.html'), '?scene=pve&form=tuipi');
 ok(d.includes('生命 146') && d.includes('聪明') && d.includes('水泡盾'), '水泡壳蜕皮形态页面板/性格/技能整页跟随');
 d = renderPage(path.join(OUT, 'pets', 'banbanke', 'index.html'), '?scene=pve');

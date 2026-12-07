@@ -328,14 +328,8 @@
       notePvp + rankRowsHtml(r[scene]) + '</div>';
   }
 
-  function pageHead(title, tagsHtml, sub) {
-    return '<div class="pagehead"><a class="back" href="' + urlHome() + '">← 返回图鉴首页</a>' +
-      '<span class="ttl">' + esc(title) + '</span>' + (tagsHtml || '') +
-      (sub ? '<span class="psub">' + esc(sub) + '</span>' : '') + '</div>';
-  }
-
-  /* 紧凑导航条：进化链 + 形态切换 + 场景切换合并为一行 */
-  function compactNav(sp, curStage, curLeader) {
+  /* 合并标题栏 + 导航条为一行 */
+  function pageHeadNav(title, tagsHtml, sub, sp, curStage, curLeader) {
     var chain = sp.chain.map(function (c) {
       return '<a class="nmb' + (c.name === curStage ? ' cur' : '') + '" href="' + urlPet(sp.key, c.name, true) + '">' + esc(c.name) +
         '<span class="stage">' + c.no + '</span></a>';
@@ -367,7 +361,13 @@
     var sceneHtml = '<span class="nav-sep">|</span><span class="sc-lbl">场景：' +
       '<a data-scene="pve" class="' + (scene === 'pve' ? 'on' : '') + '" href="?scene=pve' + (scene === 'pvp' ? '&sel=' + sel : '') + (rn > 0 ? '&rn=' + rn : '') + '">PVE</a>' +
       '<a data-scene="pvp" class="' + (scene === 'pvp' ? 'on' : '') + '" href="?scene=pvp&sel=' + sel + (rn > 0 ? '&rn=' + rn : '') + '">PVP</a></span>';
-    return '<div class="compact-nav">' + chain + formHtml + sceneHtml + '</div>';
+    return '<div class="pagehead-nav">' +
+      '<a class="back" href="' + urlHome() + '">← 返回</a>' +
+      '<span class="ttl">' + esc(title) + '</span>' + (tagsHtml || '') +
+      (sub ? '<span class="psub">' + esc(sub) + '</span>' : '') +
+      '<span class="pn-sep"></span>' +
+      chain + formHtml + sceneHtml +
+      '</div>';
   }
 
   /* 培养结论 Hero 卡：置顶醒目 */
@@ -517,8 +517,7 @@
       var fExtra = '<div class="vbox"><div class="k">③ 本形态的面板与配招</div><div class="why">' +
         '本形态种族值与本体不同，性格与配招按本形态面板与专属技能池给出，不沿用本体结论。' + esc(f.trait) + '。</div></div>';
       document.getElementById('main').innerHTML =
-        pageHead(dispName(sp), elemBadges(sp.el, 'ftag elem'), '图鉴编号 ' + sp.chain[0].no) +
-        compactNav(sp, stage, null) + fNote +
+        pageHeadNav(dispName(sp), elemBadges(sp.el, 'ftag elem'), '图鉴编号 ' + sp.chain[0].no, sp, stage, null) + fNote +
         conclusionHero(dispCfgOf(fc, fRankList), fWhy, '') +
         '<div class="hero-radar">' + chartCard(dispCfgOf(fc, fRankList), f.name + ' · ' + (scene === 'pvp' ? 'PVP' : 'PVE'),
           (scene === 'pvp' ? 'PVP 闪耀大赛' : 'PVE 冒险挑战'), f.name, sp.el) + '</div>' +
@@ -541,8 +540,7 @@
         ? '<div class="ranknote"><b>关于排序：</b>配置没有官方排名，以下按图鉴列出顺序排列，共 ' + sp.pvp.length + ' 套阵容方案。</div>'
         : '<div class="ranknote"><b>关于来源：</b>' + esc(sp.sourceNotePvp) + '。</div>';
       document.getElementById('main').innerHTML =
-        pageHead(stage || sp.chain[0].name, elemBadges(sp.el, 'ftag elem'), stageNoOf(sp, stage || sp.chain[0].name)) +
-        compactNav(sp, stage, null) + note + ctx.warn + teamList(sp, ctx.tIdx) +
+        pageHeadNav(stage || sp.chain[0].name, elemBadges(sp.el, 'ftag elem'), stageNoOf(sp, stage || sp.chain[0].name), sp, stage, null) + note + ctx.warn + teamList(sp, ctx.tIdx) +
         conclusionHero(dispCfgOf(t, (sp.natureRank || {}).pvp), '在「' + t.name + '」中：' + t.role + '。', extra) +
         '<div class="hero-radar">' + chartCard(dispCfgOf(t, (sp.natureRank || {}).pvp), t.name, (sp.dex ? '第三方图鉴收录配置 · ' : '社区攻略归纳 · ') + t.tag,
           sp.chain.map(function (c) { return esc(c.name); }).join(' / '), sp.el) + '</div>' +
@@ -553,8 +551,7 @@
       var extra2 = '<div class="vbox"><div class="k">③ 为什么 PVE 不用 PVP 的性格与配招</div><div class="why">' +
         'PVE 的 BOSS 行为固定、无速度压制，重续航、机制应对与持续输出；PVP 讲究先手权、控制与驱散。同一只精灵在两个场景下性格可以不同，<b>技能配招同理</b>。</div></div>';
       document.getElementById('main').innerHTML =
-        pageHead(stage || sp.chain[0].name, elemBadges(sp.el, 'ftag elem'), stageNoOf(sp, stage || sp.chain[0].name)) +
-        compactNav(sp, stage, null) +
+        pageHeadNav(stage || sp.chain[0].name, elemBadges(sp.el, 'ftag elem'), stageNoOf(sp, stage || sp.chain[0].name), sp, stage, null) +
         '<div class="ranknote"><b>关于来源：</b>' + esc(sp.sourceNotePve) + '。</div>' +
         conclusionHero(dispCfgOf(c, (sp.natureRank || {}).pve), c.why, extra2) +
         '<div class="hero-radar">' + chartCard(dispCfgOf(c, (sp.natureRank || {}).pve), c.nature + ' · PVE 向', 'PVE 冒险挑战',
@@ -579,8 +576,7 @@
           ? '<div class="ranknote"><b>关于排序：</b>配置没有官方排名，按图鉴列出顺序排列，共 ' + sp.pvp.length + ' 套阵容方案。</div>'
           : '<div class="ranknote"><b>关于来源：</b>' + esc(sp.sourceNotePvp) + '。</div>';
         document.getElementById('main').innerHTML =
-          pageHead(l.name, '<span class="ftag lead">首领形态</span>' + elemBadges(l.el, 'ftag elem'), '本体 ' + esc(l.from)) +
-          compactNav(sp, null, P.leaderKey) + note + ctx.warn + teamList(sp, ctx.tIdx) + leadInfo(l) +
+          pageHeadNav(l.name, '<span class="ftag lead">首领形态</span>' + elemBadges(l.el, 'ftag elem'), '本体 ' + esc(l.from), sp, null, P.leaderKey) + note + ctx.warn + teamList(sp, ctx.tIdx) + leadInfo(l) +
           conclusionHero(dispCfgOf(t, (sp.natureRank || {}).pvp), '在「' + t.name + '」中：' + t.role + '。', extra) +
           '<div class="hero-radar">' + chartCard(dispCfgOf(t, (sp.natureRank || {}).pvp), t.name, (sp.dex ? '第三方图鉴收录配置 · ' : '社区攻略归纳 · ') + t.tag,
             esc(l.name) + '（本体 ' + esc(l.from) + '）', l.el) + '</div>' +
@@ -591,8 +587,7 @@
         var extra2 = '<div class="vbox"><div class="k">③ 沿用本体的原因</div><div class="why">' +
           esc(l.name) + ' 是 ' + esc(l.from) + ' 的首领形态，性格与资质落点与本体完全一致，以下即「' + esc(sp.final) + '」线培养结论。</div></div>';
         document.getElementById('main').innerHTML =
-          pageHead(l.name, '<span class="ftag lead">首领形态</span>' + elemBadges(l.el, 'ftag elem'), '本体 ' + esc(l.from)) +
-          compactNav(sp, null, P.leaderKey) +
+          pageHeadNav(l.name, '<span class="ftag lead">首领形态</span>' + elemBadges(l.el, 'ftag elem'), '本体 ' + esc(l.from), sp, null, P.leaderKey) +
           '<div class="ranknote"><b>关于来源：</b>' + esc(sp.sourceNotePve) + '。</div>' +
           leadInfo(l) +
           conclusionHero(dispCfgOf(c, (sp.natureRank || {}).pve), c.why, extra2) +
@@ -612,8 +607,7 @@
       var choice = '<div class="vbox"><div class="k">' + esc(l.choice.title) + '</div><div class="why">' +
         esc(l.choice.note) + '<b style="color:var(--gold)">' + esc(l.choice.main) + '</b>；' + esc(l.choice.alt) + '。</div></div>';
       document.getElementById('main').innerHTML =
-        pageHead(l.name, '<span class="ftag lead">首领形态</span>' + elemBadges(l.el, 'ftag elem'), '本体 ' + esc(l.from)) +
-        compactNav(sp, null, P.leaderKey) +
+        pageHeadNav(l.name, '<span class="ftag lead">首领形态</span>' + elemBadges(l.el, 'ftag elem'), '本体 ' + esc(l.from), sp, null, P.leaderKey) +
         (l.inherit ? '' : '<div class="chain-warn">⚠ 性格与本体不同</div>') +
         '<div class="ranknote">' + esc(l.pageNotice) + '<br><b>关于 PVE：</b>社区未单独分 PVE 性格——加速方案在 PVE 同样适用，故 PVE / PVP 共用一套，如实标注。</div>' +
         leadInfo(l) +
