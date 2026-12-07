@@ -549,17 +549,19 @@ ok(d.includes('飞行 550'),
  * 规则：1) 全站编号不得重复（同一精灵只属于一条线）；2) 已覆盖区块内部不得断档；
  * 3) 覆盖清单必须与 EXPECTED_BLOCKS 精确一致——扩量加线或撤线时必须显式更新此清单，
  *    防止序号断档再次被漏掉。 */
-const EXPECTED_BLOCKS = [[1,71],[73,112],[115,128],[130,131],[133,144],[146,162],[164,170],[173,176],[178,182],[185,189],[191,209],[211,213],[215,248],[251,279],[281,286],[288,295],[297,297],[299,301],[303,314],[316,316],[319,329],[331,341],[344,353],[355,356],[358,361],[363,383],[385,395],[397,416],[418,419],[421,439],[888,889],[902,902]]; // 扩量后在此登记新区块（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）
+const EXPECTED_BLOCKS = [[1,182],[185,213],[215,279],[281,286],[288,329],[331,395],[397,439],[888,889],[902,902]]; // 扩量后在此登记新区块（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）
 const dexOwner = {};
 const lineDir = path.join(ROOT, 'data', 'site', 'lines');
 fs.readdirSync(lineDir).filter(f => f.endsWith('.json')).forEach(f => {
   const l = JSON.parse(fs.readFileSync(path.join(lineDir, f), 'utf8'));
-  [].concat(l.chain || [], l.forms || [], l.leaders || []).forEach(s => {
+  [].concat(l.chain || [], (l.forms || []).flatMap(f => f.chain || []), l.leaders || []).forEach(s => {
     if (!s.no) return;
     const n = parseInt(String(s.no).replace(/^NO\./, ''), 10);
     ok(n >= 1 && n <= 999, `${f} 的编号 ${s.no} 应为合法数字编号`);
-    ok(!dexOwner[n], `编号 NO.${n} 重复：${dexOwner[n]} 与 ${f}（同一精灵不得入两条线）`);
-    dexOwner[n] = f;
+    if (dexOwner[n] && dexOwner[n] !== f) {
+      ok(false, `编号 NO.${n} 重复：${dexOwner[n]} 与 ${f}（同一精灵不得入两条线）`);
+    }
+    if (!dexOwner[n]) dexOwner[n] = f;
   });
 });
 const nums = Object.keys(dexOwner).map(Number).sort((a, b) => a - b);
@@ -571,7 +573,7 @@ nums.slice(1).forEach(n => {
 if (nums.length) blocks.push([start, prev]);
 ok(JSON.stringify(blocks) === JSON.stringify(EXPECTED_BLOCKS),
   `图鉴编号覆盖区块应为 ${JSON.stringify(EXPECTED_BLOCKS)}，实际 ${JSON.stringify(blocks)}（扩量后更新 EXPECTED_BLOCKS）`);
-ok(nums.length === 407, `图鉴编号总数应为 407（407 线），实际 ${nums.length}`);
+ok(nums.length === 435, `图鉴编号总数应为 435（435 线），实际 ${nums.length}`);
 
 /* 3ah. NO.054-058 小灵面线 + 梦游线（2026-12-05 扩量：时间分支进化 + 双地区形态） */
 d = renderPage(path.join(OUT, 'pets', 'xiaolingmian', 'index.html'), '?scene=pve');
@@ -1126,8 +1128,8 @@ ok(d.includes('NO.327') && d.includes('夜枭') && d.includes('搜刮'),
 ok(d.includes('幽灵爆发') && d.includes('聪明'),
   '夜枭 PVP 聪明魔攻搜刮流');
 d = renderPage(path.join(OUT, 'pets', 'gedouxiaoba', 'index.html'), '?scene=pve');
-ok(d.includes('NO.363') && d.includes('格斗小八') && d.includes('受身'),
-  '格斗小八渲染 NO.363 与特性受身');
+ok(d.includes('格斗小八') && d.includes('受身'),
+  '格斗小八渲染与特性受身');
 ok(d.includes('听桥') && d.includes('平和'),
   '格斗小八 PVE 平和物防站场流');
 

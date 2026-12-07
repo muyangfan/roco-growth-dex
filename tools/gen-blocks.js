@@ -1,7 +1,9 @@
 const fs=require('fs');
 const lines=fs.readdirSync('data/site/lines').map(f=>{
   const j=JSON.parse(fs.readFileSync('data/site/lines/'+f,'utf8'));
-  return j.chain.map(c=>parseInt(c.no.replace('NO.','')));
+  const main=j.chain.filter(c=>c.no).map(c=>parseInt(c.no.replace('NO.','')));
+  const forms=(j.forms||[]).flatMap(f=>(f.chain||[]).filter(c=>c.no).map(c=>parseInt(c.no.replace('NO.',''))));
+  return main.concat(forms);
 }).flat();
 const nums=[...new Set(lines)].sort((a,b)=>a-b);
 let blocks=[],start=nums[0],prev=nums[0];

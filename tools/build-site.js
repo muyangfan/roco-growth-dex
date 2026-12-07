@@ -34,10 +34,9 @@ const NATURE_ARR = Array.isArray(spiritsData.natures) ? spiritsData.natures : Ob
 const NATURE_MAP = {};
 NATURE_ARR.forEach(x => { NATURE_MAP[x.name] = { plus: x.plus, minus: x.minus }; });
 const STATS6 = ['hp', 'atk', 'def', 'spa', 'spd', 'spe'];
-/* 按官方图鉴编号排序（取每条线第一阶编号） */
-lines.sort((a, b) =>
-  parseInt(String(a.chain[0].no).replace(/\D/g, ''), 10) -
-  parseInt(String(b.chain[0].no).replace(/\D/g, ''), 10));
+/* 按官方图鉴编号排序（取每条线第一阶编号；无编号排末尾） */
+const noNum = l => { const v = parseInt(String((l.chain[0] || {}).no || '').replace(/\D/g, ''), 10); return isNaN(v) ? 9999 : v; };
+lines.sort((a, b) => noNum(a) - noNum(b));
 const lineMap = {};
 lines.forEach(l => { lineMap[l.key] = l; });
 
