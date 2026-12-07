@@ -549,7 +549,7 @@ ok(d.includes('飞行 550'),
  * 规则：1) 全站编号不得重复（同一精灵只属于一条线）；2) 已覆盖区块内部不得断档；
  * 3) 覆盖清单必须与 EXPECTED_BLOCKS 精确一致——扩量加线或撤线时必须显式更新此清单，
  *    防止序号断档再次被漏掉。 */
-const EXPECTED_BLOCKS = [[1,182],[185,213],[215,279],[281,286],[288,329],[331,395],[397,439],[888,889],[902,902]]; // 扩量后在此登记新区块（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）
+const EXPECTED_BLOCKS = [[1,439],[888,889],[902,902]]; // 扩量后在此登记新区块（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）
 const dexOwner = {};
 const lineDir = path.join(ROOT, 'data', 'site', 'lines');
 fs.readdirSync(lineDir).filter(f => f.endsWith('.json')).forEach(f => {
@@ -573,7 +573,7 @@ nums.slice(1).forEach(n => {
 if (nums.length) blocks.push([start, prev]);
 ok(JSON.stringify(blocks) === JSON.stringify(EXPECTED_BLOCKS),
   `图鉴编号覆盖区块应为 ${JSON.stringify(EXPECTED_BLOCKS)}，实际 ${JSON.stringify(blocks)}（扩量后更新 EXPECTED_BLOCKS）`);
-ok(nums.length === 435, `图鉴编号总数应为 435（435 线），实际 ${nums.length}`);
+ok(nums.length === 442, `图鉴编号总数应为 442（442 线），实际 ${nums.length}`);
 
 /* 3ah. NO.054-058 小灵面线 + 梦游线（2026-12-05 扩量：时间分支进化 + 双地区形态） */
 d = renderPage(path.join(OUT, 'pets', 'xiaolingmian', 'index.html'), '?scene=pve');
