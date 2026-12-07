@@ -1,0 +1,108 @@
+{
+  "key": "senkindou",
+  "name": "森巨人",
+  "el": "普通",
+  "dex": false,
+  "chain": [
+    {
+      "name": "森豆丁",
+      "no": "NO.384"
+    },
+    {
+      "name": "森蛮人",
+      "no": "NO.385"
+    },
+    {
+      "name": "森巨人",
+      "no": "NO.386"
+    }
+  ],
+  "final": "森巨人",
+  "sourceNotePvp": "图鉴暂无森巨人线官方配置，以下为社区攻略归纳，非官方数据。",
+  "sourceNotePve": "图鉴暂无森巨人线官方配置，以下为社区攻略归纳，非官方数据。",
+  "refNotePvp": "技能名按一手图鉴技能表核对。",
+  "refNotePve": "技能名按一手图鉴技能表核对。",
+  "pvp": [
+    {
+      "name": "物攻流",
+      "tag": "固执",
+      "blood": "普通",
+      "nature": "固执",
+      "plus": "atk",
+      "minus": "spa",
+      "adds": [
+        "atk",
+        "hp",
+        "def"
+      ],
+      "skills": [
+        "先发制人",
+        "力量增效",
+        "猛烈撞击",
+        "追打"
+      ],
+      "team": [],
+      "role": "固执（物攻↑魔攻↓），物攻拉满。"
+    }
+  ],
+  "pve": {
+    "nature": "固执",
+    "plus": "atk",
+    "minus": "spa",
+    "adds": [
+      "atk",
+      "hp",
+      "def"
+    ],
+    "skills": [
+      "先发制人",
+      "力量增效",
+      "猛烈撞击",
+      "追打"
+    ],
+    "why": "固执（物攻↑魔攻↓），物攻拉满。"
+  },
+  "natureRank": {
+    "pve": [
+      {
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "why": "物攻↑魔攻↓，物攻拉满"
+      },
+      {
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "why": "速度↑魔攻↓，先手"
+      },
+      {
+        "nature": "稳重",
+        "plus": "def",
+        "minus": "atk",
+        "why": "物防↑物攻↓，站场"
+      }
+    ],
+    "pvp": [
+      {
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "why": "物攻↑魔攻↓，物攻流"
+      },
+      {
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "why": "速度↑魔攻↓，先手"
+      },
+      {
+        "nature": "稳重",
+        "plus": "def",
+        "minus": "atk",
+        "why": "物防↑物攻↓，站场"
+      }
+    ]
+  },
+  "leaders": []
+}

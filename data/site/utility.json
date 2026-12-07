@@ -1822,23 +1822,6 @@
       ],
       "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。"
     },
-    "hailianzhangchuan": {
-      "height": "待查证",
-      "weight": "待查证",
-      "trait": "身经百练：己方精灵每触发1次应对，入场时本系技能威力提升20%",
-      "ride": {
-        "modes": [
-          "奔跑",
-          "游泳"
-        ],
-        "stamina": 20
-      },
-      "affinity": [
-        "水域"
-      ],
-      "aversion": [],
-      "note": "百度百科收录特性。"
-    },
     "lilayao": {
       "height": "0.94–1.1 m",
       "weight": "38.6–49.5 kg",
@@ -3000,20 +2983,6 @@
       "aversion": [],
       "note": "一手图鉴收录身高体重与特性。进化链地鼠→遁鼠→遁地鼠（地区形态，储水/枯水期分支）。编号按 rocowiki（NO.277-279）。"
     },
-    "chilunxiaozi": {
-      "height": "待查证",
-      "weight": "待查证",
-      "trait": "四轴机床：若释放的4号位技能为该精灵未使用过的技能，该技能能耗-3",
-      "ride": {
-        "modes": [
-          "奔跑"
-        ],
-        "stamina": 20
-      },
-      "affinity": [],
-      "aversion": [],
-      "note": "一手图鉴收录特性。进化链齿轮小子→机甲小子。编号按 rocokingdomworld.org 机械类型表（NO.888-889）。"
-    },
     "hutaowangzi": {
       "height": "1.42-1.71 m",
       "weight": "41.5-65 kg",
@@ -3427,6 +3396,19 @@
       "affinity": [],
       "aversion": [],
       "note": "一手图鉴 rocokingdomworld.org 收录；身高体重与特性待查证，如实留白。注：跳跳铃 38 级夜晚+采集 3 次睡铃进化。"
+    },
+    "senkindou": {
+      "height": "待查证（森豆丁→森巨人）",
+      "weight": "待查证",
+      "trait": "待查证。",
+      "ride": {
+        "modes": [
+          "奔跑"
+        ]
+      },
+      "affinity": [],
+      "aversion": [],
+      "note": "一手图鉴 rocokingdomworld.org 收录；身高体重与特性待查证，如实留白。"
     }
   }
 }
