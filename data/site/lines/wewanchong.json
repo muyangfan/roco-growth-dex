@@ -1,0 +1,104 @@
+{
+  "key": "wewanchong",
+  "name": "朽化虫皇",
+  "el": "虫+幽",
+  "dex": false,
+  "chain": [
+    {
+      "name": "未完虫",
+      "no": "NO.454"
+    },
+    {
+      "name": "朽化虫皇",
+      "no": ""
+    }
+  ],
+  "final": "朽化虫皇",
+  "sourceNotePvp": "图鉴暂无朽化虫皇线官方配置，以下为社区攻略归纳（主流聪明魔攻虫系流），非官方数据。注：未完虫 34 级击败任意 3 只虫系精灵后背包进化。",
+  "sourceNotePve": "图鉴暂无朽化虫皇线官方配置，以下为社区攻略归纳（主流聪明魔攻虫系流），非官方数据。注：未完虫 34 级击败任意 3 只虫系精灵后背包进化。",
+  "refNotePvp": "技能名按一手图鉴技能表核对。",
+  "refNotePve": "技能名按一手图鉴技能表核对。",
+  "pvp": [
+    {
+      "name": "魔攻虫系流",
+      "tag": "聪明",
+      "blood": "虫",
+      "nature": "聪明",
+      "plus": "spa",
+      "minus": "atk",
+      "adds": [
+        "spa",
+        "hp",
+        "spd"
+      ],
+      "skills": [
+        "虫群智慧",
+        "虫群过境",
+        "魔法增效",
+        "草虫冲击"
+      ],
+      "team": [],
+      "role": "聪明（魔攻↑物攻↓），魔攻拉满。"
+    }
+  ],
+  "pve": {
+    "nature": "聪明",
+    "plus": "spa",
+    "minus": "atk",
+    "adds": [
+      "spa",
+      "hp",
+      "spd"
+    ],
+    "skills": [
+      "虫群智慧",
+      "虫群过境",
+      "魔法增效",
+      "草虫冲击"
+    ],
+    "why": "聪明（魔攻↑物攻↓），魔攻拉满。"
+  },
+  "natureRank": {
+    "pve": [
+      {
+        "nature": "聪明",
+        "plus": "spa",
+        "minus": "atk",
+        "why": "魔攻↑物攻↓，魔攻拉满"
+      },
+      {
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "why": "生命↑物攻↓，站场"
+      },
+      {
+        "nature": "温顺",
+        "plus": "spd",
+        "minus": "def",
+        "why": "魔防↑物攻↓，站场"
+      }
+    ],
+    "pvp": [
+      {
+        "nature": "聪明",
+        "plus": "spa",
+        "minus": "atk",
+        "why": "魔攻↑物攻↓，魔攻虫系流"
+      },
+      {
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "why": "生命↑物攻↓，站场续航"
+      },
+      {
+        "nature": "温顺",
+        "plus": "spd",
+        "minus": "def",
+        "why": "魔防↑物攻↓，站场续航"
+      }
+    ]
+  },
+  "leaders": []
+}

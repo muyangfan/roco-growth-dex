@@ -1,0 +1,104 @@
+{
+  "key": "xiaojianying",
+  "name": "影子剪纸",
+  "el": "幽",
+  "dex": false,
+  "chain": [
+    {
+      "name": "小剪影",
+      "no": "NO.489"
+    },
+    {
+      "name": "影子剪纸",
+      "no": "NO.490"
+    }
+  ],
+  "final": "影子剪纸",
+  "sourceNotePvp": "图鉴暂无影子剪纸线官方配置，以下为社区攻略归纳（主流固执物攻先手流），非官方数据。",
+  "sourceNotePve": "图鉴暂无影子剪纸线官方配置，以下为社区攻略归纳（主流固执物攻先手流），非官方数据。",
+  "refNotePvp": "技能名按一手图鉴技能表核对。特性剪影（留白：特性效果待查证）。",
+  "refNotePve": "技能名按一手图鉴技能表核对。特性剪影（留白：特性效果待查证）。",
+  "pvp": [
+    {
+      "name": "物攻先手流",
+      "tag": "固执",
+      "blood": "幽",
+      "nature": "固执",
+      "plus": "atk",
+      "minus": "spa",
+      "adds": [
+        "atk",
+        "hp",
+        "spe"
+      ],
+      "skills": [
+        "天体吸积",
+        "双星",
+        "力量增效",
+        "锐利眼神"
+      ],
+      "team": [],
+      "role": "固执（物攻↑魔攻↓），物攻143拉满，速度120先手。"
+    }
+  ],
+  "pve": {
+    "nature": "固执",
+    "plus": "atk",
+    "minus": "spa",
+    "adds": [
+      "atk",
+      "hp",
+      "spe"
+    ],
+    "skills": [
+      "天体吸积",
+      "双星",
+      "力量增效",
+      "锐利眼神"
+    ],
+    "why": "固执（物攻↑魔攻↓），物攻143拉满。"
+  },
+  "natureRank": {
+    "pve": [
+      {
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "why": "物攻↑魔攻↓，物攻143拉满"
+      },
+      {
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "why": "速度↑魔攻↓，速度120先手"
+      },
+      {
+        "nature": "胆小",
+        "plus": "spe",
+        "minus": "atk",
+        "why": "速度↑物攻↓，极限先手"
+      }
+    ],
+    "pvp": [
+      {
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "why": "物攻↑魔攻↓，物攻先手流"
+      },
+      {
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "why": "速度↑魔攻↓，先手压制"
+      },
+      {
+        "nature": "胆小",
+        "plus": "spe",
+        "minus": "atk",
+        "why": "速度↑物攻↓，极限先手"
+      }
+    ]
+  },
+  "leaders": []
+}

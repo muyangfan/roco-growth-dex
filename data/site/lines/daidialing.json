@@ -1,0 +1,108 @@
+{
+  "key": "daidialing",
+  "name": "铃兰夫人",
+  "el": "草",
+  "dex": false,
+  "chain": [
+    {
+      "name": "呆呆铃",
+      "no": "NO.494"
+    },
+    {
+      "name": "跳跳铃",
+      "no": "NO.495"
+    },
+    {
+      "name": "铃兰夫人",
+      "no": "NO.496"
+    }
+  ],
+  "final": "铃兰夫人",
+  "sourceNotePvp": "图鉴暂无铃兰夫人线官方配置，以下为社区攻略归纳（主流聪明魔攻草系流），非官方数据。注：跳跳铃 38 级夜晚+采集3次睡铃进化，条件特殊。",
+  "sourceNotePve": "图鉴暂无铃兰夫人线官方配置，以下为社区攻略归纳（主流聪明魔攻草系流），非官方数据。注：跳跳铃 38 级夜晚+采集3次睡铃进化，条件特殊。",
+  "refNotePvp": "技能名按一手图鉴技能表核对。",
+  "refNotePve": "技能名按一手图鉴技能表核对。",
+  "pvp": [
+    {
+      "name": "魔攻草系流",
+      "tag": "聪明",
+      "blood": "草",
+      "nature": "聪明",
+      "plus": "spa",
+      "minus": "atk",
+      "adds": [
+        "spa",
+        "hp",
+        "spd"
+      ],
+      "skills": [
+        "花香",
+        "养分回流",
+        "根吸收",
+        "打喷嚏"
+      ],
+      "team": [],
+      "role": "聪明（魔攻↑物攻↓），魔攻拉满。"
+    }
+  ],
+  "pve": {
+    "nature": "聪明",
+    "plus": "spa",
+    "minus": "atk",
+    "adds": [
+      "spa",
+      "hp",
+      "spd"
+    ],
+    "skills": [
+      "花香",
+      "养分回流",
+      "根吸收",
+      "打喷嚏"
+    ],
+    "why": "聪明（魔攻↑物攻↓），魔攻拉满。"
+  },
+  "natureRank": {
+    "pve": [
+      {
+        "nature": "聪明",
+        "plus": "spa",
+        "minus": "atk",
+        "why": "魔攻↑物攻↓，魔攻拉满"
+      },
+      {
+        "nature": "胆小",
+        "plus": "spe",
+        "minus": "atk",
+        "why": "速度↑物攻↓，先手"
+      },
+      {
+        "nature": "温顺",
+        "plus": "spd",
+        "minus": "def",
+        "why": "魔防↑物攻↓，站场"
+      }
+    ],
+    "pvp": [
+      {
+        "nature": "聪明",
+        "plus": "spa",
+        "minus": "atk",
+        "why": "魔攻↑物攻↓，魔攻草系流"
+      },
+      {
+        "nature": "胆小",
+        "plus": "spe",
+        "minus": "atk",
+        "why": "速度↑物攻↓，先手"
+      },
+      {
+        "nature": "温顺",
+        "plus": "spd",
+        "minus": "def",
+        "why": "魔防↑物攻↓，站场"
+      }
+    ]
+  },
+  "leaders": []
+}

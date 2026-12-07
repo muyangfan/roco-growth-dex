@@ -1,0 +1,104 @@
+{
+  "key": "yunmengtun",
+  "name": "长江豚",
+  "el": "水",
+  "dex": false,
+  "chain": [
+    {
+      "name": "云梦豚",
+      "no": "NO.467"
+    },
+    {
+      "name": "长江豚",
+      "no": "NO.468"
+    }
+  ],
+  "final": "长江豚",
+  "sourceNotePvp": "图鉴暂无长江豚线官方配置，以下为社区攻略归纳（主流胆小魔攻水系流），非官方数据。",
+  "sourceNotePve": "图鉴暂无长江豚线官方配置，以下为社区攻略归纳（主流胆小魔攻水系流），非官方数据。",
+  "refNotePvp": "技能名按一手图鉴技能表核对。",
+  "refNotePve": "技能名按一手图鉴技能表核对。",
+  "pvp": [
+    {
+      "name": "魔攻水系流",
+      "tag": "胆小",
+      "blood": "水",
+      "nature": "胆小",
+      "plus": "spe",
+      "minus": "atk",
+      "adds": [
+        "spe",
+        "spa",
+        "hp"
+      ],
+      "skills": [
+        "水弹枪",
+        "音波弹",
+        "蓄水",
+        "水炮"
+      ],
+      "team": [],
+      "role": "胆小（速度↑物攻↓），速度105/魔攻126双高。"
+    }
+  ],
+  "pve": {
+    "nature": "胆小",
+    "plus": "spe",
+    "minus": "atk",
+    "adds": [
+      "spe",
+      "spa",
+      "hp"
+    ],
+    "skills": [
+      "水弹枪",
+      "音波弹",
+      "蓄水",
+      "水炮"
+    ],
+    "why": "胆小（速度↑物攻↓），速度105/魔攻126双高。"
+  },
+  "natureRank": {
+    "pve": [
+      {
+        "nature": "胆小",
+        "plus": "spe",
+        "minus": "atk",
+        "why": "速度↑物攻↓，速度105先手"
+      },
+      {
+        "nature": "聪明",
+        "plus": "spa",
+        "minus": "atk",
+        "why": "魔攻↑物攻↓，魔攻126拉满"
+      },
+      {
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "why": "速度↑魔攻↓，先手压制"
+      }
+    ],
+    "pvp": [
+      {
+        "nature": "胆小",
+        "plus": "spe",
+        "minus": "atk",
+        "why": "速度↑物攻↓，先手魔攻流"
+      },
+      {
+        "nature": "聪明",
+        "plus": "spa",
+        "minus": "atk",
+        "why": "魔攻↑物攻↓，魔攻拉满"
+      },
+      {
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "why": "速度↑魔攻↓，先手压制"
+      }
+    ]
+  },
+  "leaders": []
+}

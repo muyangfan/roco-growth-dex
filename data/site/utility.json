@@ -3115,6 +3115,318 @@
       "affinity": [],
       "aversion": [],
       "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性博物；场地亲和/抵触一手未单列，留白。"
+    },
+    "zuzhoulangling": {
+      "height": "0.59–2.05 m（诅咒狼灵→银月狼王）",
+      "weight": "8.5–115 kg",
+      "trait": "铭记于月亮：获得自己击败的精灵的特性，每次攻击后自己失去5%生命。",
+      "ride": {
+        "modes": [
+          "奔跑"
+        ]
+      },
+      "affinity": [],
+      "aversion": [],
+      "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性；场地亲和/抵触一手未单列，留白。"
+    },
+    "xinyuelu": {
+      "height": "0.46–1.94 m（新月鹭→月使鹭纳）",
+      "weight": "3.7–75.8 kg",
+      "trait": "冷光源：若上回合双方有精灵使用翼系技能，本回合自己携带的冰系技能威力+100%。",
+      "ride": {
+        "modes": [
+          "飞行"
+        ]
+      },
+      "affinity": [],
+      "aversion": [],
+      "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性；场地一手未单列，留白。"
+    },
+    "retuantuan": {
+      "height": "0.37–1.62 m（热团团→圣凯布米龙）",
+      "weight": "4.9–130 kg",
+      "trait": "热成像：若上回合双方有精灵使用火系技能，本回合自己携带的虫系技能威力+100%。",
+      "ride": {
+        "modes": [
+          "奔跑"
+        ]
+      },
+      "affinity": [],
+      "aversion": [],
+      "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性；场地一手未单列，留白。"
+    },
+    "zhangnaowan": {
+      "height": "0.59–1.7 m（章脑丸→智辉章脑）",
+      "weight": "1.5–9.9 kg",
+      "trait": "基因编辑：自己携带技能的基础能耗，变为上回合双方使用的技能能耗之和。",
+      "ride": {
+        "modes": [
+          "游泳"
+        ]
+      },
+      "affinity": [],
+      "aversion": [],
+      "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性；骑乘游泳来自 rocokingdomtools.dev。"
+    },
+    "wewanchong": {
+      "height": "待查证",
+      "weight": "待查证",
+      "trait": "待查证（进化链：未完虫→朽化虫皇，34级击败3只虫系精灵进化）。",
+      "affinity": [],
+      "aversion": [],
+      "note": "数据待查证：一手图鉴未收录该线身高体重与特性，如实留白。"
+    },
+    "daigui": {
+      "height": "0.37–1.33 m（玳龟→玳塔）",
+      "weight": "12.7–81.6 kg",
+      "trait": "乌龟塔理论：每受到1次攻击伤害，敌方获得3层星陨印记。",
+      "ride": {
+        "modes": [
+          "攀爬"
+        ]
+      },
+      "affinity": [],
+      "aversion": [],
+      "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性；骑乘攀爬来自 rocokingdomtools.dev。"
+    },
+    "liangfengwan": {
+      "height": "0.4–1.6 m（量风碗→测风蝉）",
+      "weight": "1.9–17 kg",
+      "trait": "风速仪：携带的技能每累计传动8，自己获得1层风起印记。",
+      "ride": {
+        "modes": [
+          "飞行"
+        ]
+      },
+      "affinity": [],
+      "aversion": [],
+      "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。"
+    },
+    "xiaohuandan": {
+      "height": "0.28–0.8 m（小浣蛋→黑手浣熊）",
+      "weight": "1.8–10.5 kg",
+      "trait": "翻垃圾桶：入场时自己未携带的技能位置会变为敌方最近使用过的技能，且能耗-2。",
+      "ride": {
+        "modes": [
+          "奔跑"
+        ]
+      },
+      "affinity": [],
+      "aversion": [],
+      "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。"
+    },
+    "youling": {
+      "height": "0.4–1.37 m（幽铃→摇铃魔偶）",
+      "weight": "0.95–8.9 kg",
+      "trait": "盗魂铃：初始能量为0，首次入场前敌方每聚能1次，回复5能量（可突破上限），在场时自己回复的能量-4。",
+      "ride": {
+        "modes": [
+          "奔跑"
+        ]
+      },
+      "affinity": [],
+      "aversion": [],
+      "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。"
+    },
+    "xingxingyan": {
+      "height": "0.85–1.22 m",
+      "weight": "285–450 kg",
+      "trait": "宇宙之眼：敌方每有1层星陨印记，自己获得物防+10%。",
+      "ride": {
+        "modes": [
+          "飞行"
+        ]
+      },
+      "affinity": [],
+      "aversion": [],
+      "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。"
+    },
+    "buling": {
+      "height": "0.38–0.87 m（布灵→布灵布灵）",
+      "weight": "1–6.7 kg",
+      "trait": "旧玩具：己方精灵每使用过1个不同系别的技能，自己入场时获得双攻+10%。",
+      "ride": {
+        "modes": [
+          "奔跑"
+        ]
+      },
+      "affinity": [],
+      "aversion": [],
+      "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。"
+    },
+    "guoshilifangren": {
+      "height": "1.8–2.1 m",
+      "weight": "110–143 kg",
+      "trait": "秋收：处于草系环境中时，机械系技能威力+50%。",
+      "ride": {
+        "modes": [
+          "奔跑"
+        ]
+      },
+      "affinity": [
+        "草地"
+      ],
+      "aversion": [],
+      "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性；场地亲和草地来自 rocokingdomtools.dev。"
+    },
+    "yunmengtun": {
+      "height": "0.34–1.76 m（云梦豚→长江豚）",
+      "weight": "14–101 kg",
+      "trait": "吐水：水弹触发，敌方获得双攻+10%且双防-10%。",
+      "ride": {
+        "modes": [
+          "游泳"
+        ]
+      },
+      "affinity": [],
+      "aversion": [],
+      "note": "一手图鉴 rocokingdomworld.org 收录身高体重；特性吐水来自社区攻略归纳。"
+    },
+    "xiaominglong": {
+      "height": "0.7–2.8 m（小冥龙→冥古龙）",
+      "weight": "31–440 kg",
+      "trait": "恶龙的奢望：初始等级+39，回合结束时等级-10，低于80级时受到伤害+40%。",
+      "ride": {
+        "modes": [
+          "飞行"
+        ]
+      },
+      "affinity": [],
+      "aversion": [],
+      "note": "一手图鉴 rocokingdomworld.org / BiliWiki 收录身高体重与特性。"
+    },
+    "diyinlian": {
+      "height": "1.5–4.3 m（地银链→地绡银龙）",
+      "weight": "90–770 kg",
+      "trait": "锤头寸：每消耗1点能量，回合结束时魔攻+10%。",
+      "ride": {
+        "modes": [
+          "飞行"
+        ]
+      },
+      "affinity": [],
+      "aversion": [],
+      "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性。注：地银链 24 级与矿石交互 6 次进化为地底银鳞。"
+    },
+    "chenjinshou": {
+      "height": "待查证（沉金兽→龙嵴金脉）",
+      "weight": "待查证",
+      "trait": "储备金：每使用1次聚能，回合结束时物攻+50%。",
+      "ride": {
+        "modes": [
+          "飞行"
+        ]
+      },
+      "affinity": [],
+      "aversion": [],
+      "note": "一手图鉴 rocokingdomworld.org 收录特性；身高体重待查证，如实留白。"
+    },
+    "leleshark": {
+      "height": "待查证（乐乐鲨→阿瓦鲨）",
+      "weight": "待查证",
+      "trait": "换牙：驱散1次自己的减益后，获得物攻永久+50%（最多触发1次）。",
+      "ride": {
+        "modes": [
+          "游泳"
+        ]
+      },
+      "affinity": [],
+      "aversion": [],
+      "note": "一手图鉴 rocokingdomworld.org 收录特性；身高体重待查证，如实留白。注：34级分支进化，3防御→柠檬鲨/3攻击→虎纹鲨。"
+    },
+    "danbaodan": {
+      "height": "待查证（蛋包蛋→鸡麻麻）",
+      "weight": "待查证",
+      "trait": "护犊：队伍里存在被萌化精灵时，自身双防提升50%。",
+      "affinity": [],
+      "aversion": [],
+      "note": "一手图鉴 rocokingdomworld.org 收录特性；身高体重待查证，如实留白。"
+    },
+    "xiexienai": {
+      "height": "待查证（蟹蟹椰→沙咔蟹）",
+      "weight": "待查证",
+      "trait": "沙滩节拍：使用水系技能后，下一次草系技能能耗-3。",
+      "ride": {
+        "modes": [
+          "奔跑"
+        ]
+      },
+      "affinity": [],
+      "aversion": [],
+      "note": "一手图鉴 rocokingdomworld.org 收录特性；身高体重待查证，如实留白。注：35级需在沙滩附近进化。"
+    },
+    "jingyu": {
+      "height": "待查证（鲸羽→圆环鲸羽）",
+      "weight": "待查证",
+      "trait": "环天顶弧：暴风雪天气下，回合结束时把敌方获得的状态从冻结改成3层星陨印记。",
+      "ride": {
+        "modes": [
+          "飞行"
+        ]
+      },
+      "affinity": [],
+      "aversion": [],
+      "note": "一手图鉴 rocokingdomworld.org 收录特性；身高体重待查证，如实留白。注：35级需在洛克聚集地进化。"
+    },
+    "doulinge": {
+      "height": "待查证（豆粒鹅→刨雪鹅）",
+      "weight": "待查证",
+      "trait": "高吹雪：待查证。",
+      "ride": {
+        "modes": [
+          "奔跑"
+        ]
+      },
+      "affinity": [],
+      "aversion": [],
+      "note": "一手图鉴 rocokingdomworld.org 收录特性；身高体重与特性细节待查证，如实留白。注：35级需在洛克聚集地进化。"
+    },
+    "xiguaichong": {
+      "height": "待查证（西瓜虫→冬虫夏瓜）",
+      "weight": "待查证",
+      "trait": "虫草多糖：待查证。",
+      "ride": {
+        "modes": [
+          "攀爬"
+        ]
+      },
+      "affinity": [],
+      "aversion": [],
+      "note": "一手图鉴 rocokingdomworld.org 收录特性；身高体重与特性细节待查证，如实留白。"
+    },
+    "xiaojianying": {
+      "height": "待查证（小剪影→影子剪纸）",
+      "weight": "待查证",
+      "trait": "剪影：待查证。",
+      "affinity": [],
+      "aversion": [],
+      "note": "一手图鉴 rocokingdomworld.org 收录特性；身高体重与特性细节待查证，如实留白。"
+    },
+    "diliutun": {
+      "height": "待查证（滴溜豚→滴廿豚）",
+      "weight": "待查证",
+      "trait": "游戏的本质：待查证。",
+      "ride": {
+        "modes": [
+          "游泳"
+        ]
+      },
+      "affinity": [],
+      "aversion": [],
+      "note": "一手图鉴 rocokingdomworld.org 收录特性；身高体重与特性细节待查证，如实留白。"
+    },
+    "daidialing": {
+      "height": "待查证（呆呆铃→铃兰夫人）",
+      "weight": "待查证",
+      "trait": "待查证。",
+      "ride": {
+        "modes": [
+          "奔跑"
+        ]
+      },
+      "affinity": [],
+      "aversion": [],
+      "note": "一手图鉴 rocokingdomworld.org 收录；身高体重与特性待查证，如实留白。注：跳跳铃 38 级夜晚+采集 3 次睡铃进化。"
     }
   }
 }
