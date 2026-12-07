@@ -381,8 +381,9 @@
         '<div class="hc-adds-label">随机加成应落在</div>' +
         '<div class="add-pills">' + pillList(cfg.adds) + '</div>' +
         '<div class="hc-why">' + esc(why) + '</div>' +
+        (extra ? '<div class="hc-extra">' + extra + '</div>' : '') +
       '</div>' +
-      '</div>' + (extra || '');
+      '</div>';
   }
 
   function stageNoOf(sp, name) {
