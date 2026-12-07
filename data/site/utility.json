@@ -3083,6 +3083,38 @@
       "affinity": [],
       "aversion": [],
       "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性泛音列；骑乘方式游泳来自 rocokingdomtools.dev 逐精灵页；场地亲和/抵触一手未单列，留白。"
+    },
+    "shuilingxueyingwawa": {
+      "height": "0.71–0.89 m",
+      "weight": "41–55 kg",
+      "trait": "安眠：王国入夜后，进入战斗时获得全技能能耗+2，回合结束时自己回复5%生命和1能量。",
+      "ride": {
+        "modes": [
+          "奔跑"
+        ]
+      },
+      "affinity": [
+        "草地",
+        "水域",
+        "雪地"
+      ],
+      "aversion": [
+        "岩浆"
+      ],
+      "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性安眠；场地亲和草地/水域/雪地、抵触岩浆来自 rocokingdomtools.dev 逐精灵页。"
+    },
+    "baozangxiaohu": {
+      "height": "0.43–1.67 m（宝藏小狐→宝藏沙狐）",
+      "weight": "3.39–67.9 kg（宝藏小狐→宝藏沙狐）",
+      "trait": "博物：在场时，识破精灵的变化效果，解除其伪装。",
+      "ride": {
+        "modes": [
+          "奔跑"
+        ]
+      },
+      "affinity": [],
+      "aversion": [],
+      "note": "一手图鉴 rocokingdomworld.org 收录身高体重与特性博物；场地亲和/抵触一手未单列，留白。"
     }
   }
 }
