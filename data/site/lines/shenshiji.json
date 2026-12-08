@@ -31,9 +31,9 @@
       "plus": "atk",
       "minus": "spa",
       "adds": [
+        "atk",
         "hp",
-        "spe",
-        "def"
+        "spe"
       ],
       "skills": [
         "力量增效",
@@ -50,9 +50,9 @@
     "plus": "atk",
     "minus": "spa",
     "adds": [
+      "atk",
       "hp",
-      "spe",
-      "def"
+      "spe"
     ],
     "skills": [
       "力量增效",
@@ -68,7 +68,7 @@
         "nature": "固执",
         "plus": "atk",
         "minus": "spa",
-        "why": "物攻↑魔攻↓，物攻120拉满输出"
+        "why": "官方推荐 / 一手配置一致性格：固执（物攻↑ 魔攻↓）。"
       },
       {
         "nature": "开朗",
@@ -88,7 +88,7 @@
         "nature": "固执",
         "plus": "atk",
         "minus": "spa",
-        "why": "物攻↑魔攻↓，物攻指挥家流"
+        "why": "官方推荐 / 一手配置一致性格：固执（物攻↑ 魔攻↓）。"
       },
       {
         "nature": "开朗",

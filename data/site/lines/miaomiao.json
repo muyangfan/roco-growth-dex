@@ -25,15 +25,15 @@
   "pvp": [
     {
       "name": "音速犬火光队",
-      "tag": "热门搭配",
+      "tag": "平和",
       "blood": "草系血脉",
-      "nature": "大胆",
-      "plus": "atk",
-      "minus": "def",
+      "nature": "平和",
+      "plus": "hp",
+      "minus": "spa",
       "adds": [
+        "hp",
         "spd",
-        "spa",
-        "hp"
+        "atk"
       ],
       "skills": [
         "移花接木",
@@ -53,13 +53,13 @@
     }
   ],
   "pve": {
-    "nature": "大胆",
-    "plus": "atk",
-    "minus": "def",
+    "nature": "平和",
+    "plus": "hp",
+    "minus": "spa",
     "adds": [
+      "hp",
       "spd",
-      "spa",
-      "hp"
+      "atk"
     ],
     "skills": [
       "光能聚集",
@@ -73,10 +73,10 @@
     "notePvp": "主战武斗酷猫时最优性格为开朗（首领化例外，见其首领页分析）；以下排行针对本体魔力猫主战。",
     "pve": [
       {
-        "nature": "大胆",
-        "plus": "atk",
-        "minus": "def",
-        "why": "官方图鉴推荐（物攻↑防御↓），六维最高魔防/物攻"
+        "nature": "平和",
+        "plus": "hp",
+        "minus": "spa",
+        "why": "官方推荐 / 一手配置一致性格：平和（生命↑ 魔攻↓）。"
       },
       {
         "nature": "悠闲",
@@ -93,10 +93,10 @@
     ],
     "pvp": [
       {
-        "nature": "大胆",
-        "plus": "atk",
-        "minus": "def",
-        "why": "官方图鉴推荐（物攻↑防御↓），六维最高魔防/物攻"
+        "nature": "平和",
+        "plus": "hp",
+        "minus": "spa",
+        "why": "官方推荐 / 一手配置一致性格：平和（生命↑ 魔攻↓）。"
       },
       {
         "nature": "悠闲",
@@ -136,13 +136,13 @@
         "note": "性格属于精灵个体、首领化不改变性格，所以同一只喵喵线精灵只能有一种性格，必须按主战形态二选一。闪耀大赛、星光对决等 PVP 玩法采用首领进化前的数据（即按魔力猫出战）；首领形态无法放置家园，改血脉需先解除首领形态。"
       },
       "cfg": {
-        "nature": "开朗",
-        "plus": "spe",
+        "nature": "平和",
+        "plus": "hp",
         "minus": "spa",
         "adds": [
           "hp",
-          "atk",
-          "spe"
+          "spd",
+          "atk"
         ],
         "skills": [
           "藤绞",

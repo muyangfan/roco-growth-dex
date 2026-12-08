@@ -34,15 +34,15 @@
   "pvp": [
     {
       "name": "洁癖增益接力流 · 本站推导",
-      "tag": "本站分析推导",
+      "tag": "开朗",
       "blood": "血脉未注明（默认分支翠顶夫人；若定黑羽夫人需恶血脉，PVP 走反制换人流）",
-      "nature": "平和",
-      "plus": "hp",
+      "nature": "开朗",
+      "plus": "spe",
       "minus": "spa",
       "adds": [
+        "hp",
         "def",
-        "spe",
-        "atk"
+        "spe"
       ],
       "skills": [
         "润泽",
@@ -58,13 +58,13 @@
     }
   ],
   "pve": {
-    "nature": "平和",
-    "plus": "hp",
+    "nature": "开朗",
+    "plus": "spe",
     "minus": "spa",
     "adds": [
+      "hp",
       "def",
-      "spe",
-      "atk"
+      "spe"
     ],
     "skills": [
       "润泽",
@@ -77,10 +77,10 @@
   "natureRank": {
     "pve": [
       {
-        "nature": "平和",
-        "plus": "hp",
+        "nature": "开朗",
+        "plus": "spe",
         "minus": "spa",
-        "why": "官方图鉴推荐（生命↑魔攻↓），六维最高 物防/生命"
+        "why": "官方推荐 / 一手配置一致性格：开朗（速度↑ 魔攻↓）。"
       },
       {
         "nature": "急躁",
@@ -97,10 +97,10 @@
     ],
     "pvp": [
       {
-        "nature": "平和",
-        "plus": "hp",
+        "nature": "开朗",
+        "plus": "spe",
         "minus": "spa",
-        "why": "官方图鉴推荐（生命↑魔攻↓），六维最高 物防/生命"
+        "why": "官方推荐 / 一手配置一致性格：开朗（速度↑ 魔攻↓）。"
       },
       {
         "nature": "胆小",
@@ -139,8 +139,8 @@
         "plus": "spe",
         "minus": "spa",
         "adds": [
-          "atk",
           "spe",
+          "def",
           "hp"
         ],
         "skills": [
@@ -156,9 +156,9 @@
         "plus": "spe",
         "minus": "spa",
         "adds": [
-          "atk",
           "spe",
-          "spd"
+          "def",
+          "hp"
         ],
         "skills": [
           "等价交换",

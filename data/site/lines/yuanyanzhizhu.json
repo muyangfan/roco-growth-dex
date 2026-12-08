@@ -25,15 +25,15 @@
   "pvp": [
     {
       "name": "中毒滚雪球 · 本站推导",
-      "tag": "本站分析推导",
+      "tag": "沉默",
       "blood": "血脉未注明（可用血脉秘药调整）",
-      "nature": "胆小",
-      "plus": "spe",
+      "nature": "沉默",
+      "plus": "hp",
       "minus": "atk",
       "adds": [
+        "spe",
         "hp",
-        "def",
-        "spd"
+        "def"
       ],
       "skills": [
         "落星",
@@ -50,13 +50,13 @@
     }
   ],
   "pve": {
-    "nature": "胆小",
-    "plus": "spe",
+    "nature": "沉默",
+    "plus": "hp",
     "minus": "atk",
     "adds": [
+      "spe",
       "hp",
-      "def",
-      "spd"
+      "def"
     ],
     "skills": [
       "落星",
@@ -69,10 +69,10 @@
   "natureRank": {
     "pve": [
       {
-        "nature": "胆小",
-        "plus": "spe",
+        "nature": "沉默",
+        "plus": "hp",
         "minus": "atk",
-        "why": "第 1 名＝本页培养结论（本站推导）：速度↑物攻↓，先手稳定启动毒腺循环，减物攻 88 零损失"
+        "why": "官方推荐 / 一手配置一致性格：沉默（生命↑ 物攻↓）。"
       },
       {
         "nature": "聪明",
@@ -89,10 +89,10 @@
     ],
     "pvp": [
       {
-        "nature": "胆小",
-        "plus": "spe",
+        "nature": "沉默",
+        "plus": "hp",
         "minus": "atk",
-        "why": "第 1 名＝中毒滚雪球流（本站推导）：速度↑物攻↓，落星/虫刺 0-1 能耗触发毒腺，落井下毒翻倍层数长局碾压"
+        "why": "官方推荐 / 一手配置一致性格：沉默（生命↑ 物攻↓）。"
       },
       {
         "nature": "警惕",

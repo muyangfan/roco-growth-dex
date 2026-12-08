@@ -21,15 +21,15 @@
   "pvp": [
     {
       "name": "首回合爆发速攻 · 社区主流",
-      "tag": "社区攻略归纳",
+      "tag": "开朗",
       "blood": "血脉未注明",
       "nature": "开朗",
       "plus": "spe",
       "minus": "spa",
       "adds": [
+        "spe",
         "atk",
-        "def",
-        "hp"
+        "def"
       ],
       "skills": [
         "力量增效",
@@ -45,13 +45,13 @@
     }
   ],
   "pve": {
-    "nature": "固执",
-    "plus": "atk",
+    "nature": "开朗",
+    "plus": "spe",
     "minus": "spa",
     "adds": [
+      "atk",
       "spe",
-      "def",
-      "hp"
+      "def"
     ],
     "skills": [
       "力量增效",
@@ -64,22 +64,22 @@
   "natureRank": {
     "pve": [
       {
-        "nature": "固执",
-        "plus": "atk",
-        "minus": "spa",
-        "why": "第 1 名＝社区物攻流：物攻↑魔攻↓，物攻 128 拉满、魔攻 46 减了零损失"
-      },
-      {
         "nature": "开朗",
         "plus": "spe",
         "minus": "spa",
-        "why": "速度↑魔攻↓，速度 120 抢 T1 先手，同样减掉无用魔攻"
+        "why": "官方推荐 / 一手配置一致性格：开朗（速度↑ 魔攻↓）。"
       },
       {
         "nature": "调皮",
         "plus": "atk",
         "minus": "spd",
         "why": "物攻↑魔防↓，游侠网推荐的物攻向备选，牺牲魔防换输出"
+      },
+      {
+        "nature": "平和",
+        "plus": "hp",
+        "minus": "spa",
+        "why": "备选：生命↑ 魔攻↓，按同向增减补齐推荐排行。"
       }
     ],
     "pvp": [
@@ -87,7 +87,7 @@
         "nature": "开朗",
         "plus": "spe",
         "minus": "spa",
-        "why": "第 1 名＝社区先手流：速度↑魔攻↓，速度 120 先手爆发，魔攻 46 减了零损失"
+        "why": "官方推荐 / 一手配置一致性格：开朗（速度↑ 魔攻↓）。"
       },
       {
         "nature": "固执",

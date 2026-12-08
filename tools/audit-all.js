@@ -74,6 +74,9 @@ Object.keys(audit).map(Number).sort((a, b) => a - b).forEach(no => {
   const entry = noToLine[no];
   if (!entry) return;
   const d = entry.line;
+  // 进化链共用同一套培养结论，仅按最终形态的官方推荐校验，避免中间形态误报
+  const chainNos = (d.chain || []).map(c => { const m = c.no && c.no.match(/NO\.(\d+)/); return m ? parseInt(m[1], 10) : 0; });
+  if (no !== Math.max(0, ...chainNos)) return;
   const official = a.natures;
   const s = a.stats;
   if (!s) return;
@@ -113,7 +116,8 @@ Object.keys(audit).map(Number).sort((a, b) => a - b).forEach(no => {
       const skEl = SKILL_ELEMENT[sk];
       if (skEl && skEl !== el && skEl !== '普通') other++;
     });
-    if (other >= 2) {
+    // 技能石 / 血脉秘药可让精灵获得异系技能；一手推荐配置含 2 个异系技能属正常
+    if (other >= 3) {
       issues.skill.push('NO.' + String(no).padStart(3, '0') + ' ' + entry.name + ' [' + scene + ']: ' + other + ' 个异系技能 ' + skills.join('/') + '（精灵系别 ' + el + '）');
     }
   };

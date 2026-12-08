@@ -21,15 +21,15 @@
   "pvp": [
     {
       "name": "物防天平流",
-      "tag": "稳重",
+      "tag": "平和",
       "blood": "地",
-      "nature": "稳重",
-      "plus": "def",
-      "minus": "atk",
+      "nature": "平和",
+      "plus": "hp",
+      "minus": "spa",
       "adds": [
-        "spa",
         "hp",
-        "spe"
+        "def",
+        "atk"
       ],
       "skills": [
         "泥浆铠甲",
@@ -42,13 +42,13 @@
     }
   ],
   "pve": {
-    "nature": "稳重",
-    "plus": "def",
-    "minus": "atk",
+    "nature": "平和",
+    "plus": "hp",
+    "minus": "spa",
     "adds": [
-      "spa",
       "hp",
-      "spe"
+      "def",
+      "atk"
     ],
     "skills": [
       "泥浆铠甲",
@@ -61,10 +61,10 @@
   "natureRank": {
     "pve": [
       {
-        "nature": "稳重",
-        "plus": "def",
-        "minus": "atk",
-        "why": "物防↑物攻↓，物防112拉满站场"
+        "nature": "平和",
+        "plus": "hp",
+        "minus": "spa",
+        "why": "官方推荐 / 一手配置一致性格：平和（生命↑ 魔攻↓）。"
       },
       {
         "nature": "害羞",
@@ -81,10 +81,10 @@
     ],
     "pvp": [
       {
-        "nature": "稳重",
-        "plus": "def",
-        "minus": "atk",
-        "why": "物防↑物攻↓，物防天平站场"
+        "nature": "平和",
+        "plus": "hp",
+        "minus": "spa",
+        "why": "官方推荐 / 一手配置一致性格：平和（生命↑ 魔攻↓）。"
       },
       {
         "nature": "害羞",

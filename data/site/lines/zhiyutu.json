@@ -25,15 +25,15 @@
   "pvp": [
     {
       "name": "魔攻仁心流",
-      "tag": "聪明",
+      "tag": "沉默",
       "blood": "火",
-      "nature": "聪明",
-      "plus": "spa",
+      "nature": "沉默",
+      "plus": "hp",
       "minus": "atk",
       "adds": [
+        "spa",
         "spd",
-        "hp",
-        "def"
+        "hp"
       ],
       "skills": [
         "魔法增效",
@@ -46,13 +46,13 @@
     }
   ],
   "pve": {
-    "nature": "聪明",
-    "plus": "spa",
+    "nature": "沉默",
+    "plus": "hp",
     "minus": "atk",
     "adds": [
+      "spa",
       "spd",
-      "hp",
-      "def"
+      "hp"
     ],
     "skills": [
       "魔法增效",
@@ -65,10 +65,10 @@
   "natureRank": {
     "pve": [
       {
-        "nature": "聪明",
-        "plus": "spa",
+        "nature": "沉默",
+        "plus": "hp",
         "minus": "atk",
-        "why": "魔攻↑物攻↓，魔攻74拉满仁心"
+        "why": "官方推荐 / 一手配置一致性格：沉默（生命↑ 物攻↓）。"
       },
       {
         "nature": "胆小",
@@ -85,10 +85,10 @@
     ],
     "pvp": [
       {
-        "nature": "聪明",
-        "plus": "spa",
+        "nature": "沉默",
+        "plus": "hp",
         "minus": "atk",
-        "why": "魔攻↑物攻↓，魔攻仁心流"
+        "why": "官方推荐 / 一手配置一致性格：沉默（生命↑ 物攻↓）。"
       },
       {
         "nature": "胆小",

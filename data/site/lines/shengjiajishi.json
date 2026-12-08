@@ -17,10 +17,10 @@
   "pvp": [
     {
       "name": "物攻坦克流",
-      "tag": "固执",
+      "tag": "平和",
       "blood": "机械",
-      "nature": "固执",
-      "plus": "atk",
+      "nature": "平和",
+      "plus": "hp",
       "minus": "spa",
       "adds": [
         "hp",
@@ -38,8 +38,8 @@
     }
   ],
   "pve": {
-    "nature": "固执",
-    "plus": "atk",
+    "nature": "平和",
+    "plus": "hp",
     "minus": "spa",
     "adds": [
       "hp",
@@ -57,10 +57,10 @@
   "natureRank": {
     "pve": [
       {
-        "nature": "固执",
-        "plus": "atk",
+        "nature": "平和",
+        "plus": "hp",
         "minus": "spa",
-        "why": "物攻↑魔攻↓，物攻144拉满输出"
+        "why": "官方推荐 / 一手配置一致性格：平和（生命↑ 魔攻↓）。"
       },
       {
         "nature": "胆小",
@@ -69,18 +69,18 @@
         "why": "速度↑物攻↓，速度65提速先手"
       },
       {
-        "nature": "平和",
+        "nature": "沉默",
         "plus": "hp",
-        "minus": "spa",
-        "why": "生命↑魔攻↓，生命174站场"
+        "minus": "atk",
+        "why": "备选：生命↑ 物攻↓，按同向增减补齐推荐排行。"
       }
     ],
     "pvp": [
       {
-        "nature": "固执",
-        "plus": "atk",
+        "nature": "平和",
+        "plus": "hp",
         "minus": "spa",
-        "why": "物攻↑魔攻↓，物攻坦克输出"
+        "why": "官方推荐 / 一手配置一致性格：平和（生命↑ 魔攻↓）。"
       },
       {
         "nature": "胆小",
@@ -89,10 +89,10 @@
         "why": "速度↑物攻↓，先手啮合传递"
       },
       {
-        "nature": "平和",
+        "nature": "沉默",
         "plus": "hp",
-        "minus": "spa",
-        "why": "生命↑魔攻↓，站场更持久"
+        "minus": "atk",
+        "why": "备选：生命↑ 物攻↓，按同向增减补齐推荐排行。"
       }
     ]
   },

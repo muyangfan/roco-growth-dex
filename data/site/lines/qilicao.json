@@ -25,15 +25,15 @@
   "pvp": [
     {
       "name": "物攻爆发流 · 社区双攻流派",
-      "tag": "社区攻略归纳",
+      "tag": "开朗",
       "blood": "血脉未注明",
-      "nature": "固执",
-      "plus": "atk",
+      "nature": "开朗",
+      "plus": "spe",
       "minus": "spa",
       "adds": [
+        "spe",
         "def",
-        "hp",
-        "spd"
+        "atk"
       ],
       "skills": [
         "力量增效",
@@ -49,13 +49,13 @@
     }
   ],
   "pve": {
-    "nature": "聪明",
-    "plus": "spa",
-    "minus": "atk",
+    "nature": "开朗",
+    "plus": "spe",
+    "minus": "spa",
     "adds": [
+      "spe",
       "def",
-      "hp",
-      "spd"
+      "atk"
     ],
     "skills": [
       "氧输送",
@@ -68,10 +68,10 @@
   "natureRank": {
     "pve": [
       {
-        "nature": "聪明",
-        "plus": "spa",
-        "minus": "atk",
-        "why": "第 1 名＝社区魔攻流：魔攻↑物攻↓，氧输送 + 光能聚集续航，双攻持平下压物攻"
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "why": "官方推荐 / 一手配置一致性格：开朗（速度↑ 魔攻↓）。"
       },
       {
         "nature": "固执",
@@ -88,10 +88,10 @@
     ],
     "pvp": [
       {
-        "nature": "固执",
-        "plus": "atk",
+        "nature": "开朗",
+        "plus": "spe",
         "minus": "spa",
-        "why": "第 1 名＝TapTap 物攻流：物攻↑魔攻↓，力量增效 + 仙人掌刺击爆发"
+        "why": "官方推荐 / 一手配置一致性格：开朗（速度↑ 魔攻↓）。"
       },
       {
         "nature": "聪明",
@@ -100,10 +100,10 @@
         "why": "魔攻↑物攻↓，星光对决魔攻阵容思路，叶绿光束续航"
       },
       {
-        "nature": "开朗",
-        "plus": "spe",
+        "nature": "平和",
+        "plus": "hp",
         "minus": "spa",
-        "why": "速度↑魔攻↓，速度 80 抢先手的备选，牺牲魔攻输出"
+        "why": "备选：生命↑ 魔攻↓，按同向增减补齐推荐排行。"
       }
     ]
   },

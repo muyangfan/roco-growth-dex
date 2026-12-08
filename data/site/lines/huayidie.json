@@ -31,9 +31,9 @@
       "plus": "hp",
       "minus": "spa",
       "adds": [
+        "hp",
         "spe",
-        "spd",
-        "def"
+        "spd"
       ],
       "skills": [
         "虫群智慧",
@@ -50,9 +50,9 @@
     "plus": "hp",
     "minus": "spa",
     "adds": [
+      "hp",
       "spe",
-      "spd",
-      "def"
+      "spd"
     ],
     "skills": [
       "虫群智慧",
@@ -68,7 +68,7 @@
         "nature": "平和",
         "plus": "hp",
         "minus": "spa",
-        "why": "生命↑物攻↓，生命122拉满站场奉献"
+        "why": "官方推荐 / 一手配置一致性格：平和（生命↑ 魔攻↓）。"
       },
       {
         "nature": "稳重",
@@ -88,7 +88,7 @@
         "nature": "平和",
         "plus": "hp",
         "minus": "spa",
-        "why": "生命↑物攻↓，站场奉献发动机"
+        "why": "官方推荐 / 一手配置一致性格：平和（生命↑ 魔攻↓）。"
       },
       {
         "nature": "稳重",

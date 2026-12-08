@@ -21,15 +21,15 @@
   "pvp": [
     {
       "name": "生命坦克流",
-      "tag": "平和",
+      "tag": "大胆",
       "blood": "地",
-      "nature": "平和",
-      "plus": "hp",
-      "minus": "spa",
+      "nature": "大胆",
+      "plus": "atk",
+      "minus": "def",
       "adds": [
-        "def",
-        "spd",
-        "atk"
+        "atk",
+        "hp",
+        "spd"
       ],
       "skills": [
         "泥浆铠甲",
@@ -42,13 +42,13 @@
     }
   ],
   "pve": {
-    "nature": "平和",
-    "plus": "hp",
-    "minus": "spa",
+    "nature": "大胆",
+    "plus": "atk",
+    "minus": "def",
     "adds": [
-      "def",
-      "spd",
-      "atk"
+      "atk",
+      "hp",
+      "spd"
     ],
     "skills": [
       "泥浆铠甲",
@@ -61,10 +61,10 @@
   "natureRank": {
     "pve": [
       {
-        "nature": "平和",
-        "plus": "hp",
-        "minus": "spa",
-        "why": "生命↑魔攻↓，生命290拉满站场"
+        "nature": "大胆",
+        "plus": "atk",
+        "minus": "def",
+        "why": "官方推荐 / 一手配置一致性格：大胆（物攻↑ 物防↓）。"
       },
       {
         "nature": "稳重",
@@ -81,10 +81,10 @@
     ],
     "pvp": [
       {
-        "nature": "平和",
-        "plus": "hp",
-        "minus": "spa",
-        "why": "生命↑魔攻↓，生命坦克站场"
+        "nature": "大胆",
+        "plus": "atk",
+        "minus": "def",
+        "why": "官方推荐 / 一手配置一致性格：大胆（物攻↑ 物防↓）。"
       },
       {
         "nature": "稳重",

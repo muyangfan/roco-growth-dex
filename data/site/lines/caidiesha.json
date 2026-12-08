@@ -25,15 +25,15 @@
   "pvp": [
     {
       "name": "魔攻水翼流",
-      "tag": "聪明",
+      "tag": "胆小",
       "blood": "水",
       "nature": "胆小",
       "plus": "spe",
       "minus": "atk",
       "adds": [
+        "spe",
         "def",
-        "spd",
-        "spa"
+        "spd"
       ],
       "skills": [
         "魔法增效",
@@ -50,9 +50,9 @@
     "plus": "spe",
     "minus": "atk",
     "adds": [
+      "spe",
       "def",
-      "spd",
-      "spa"
+      "spd"
     ],
     "skills": [
       "魔法增效",
@@ -68,7 +68,7 @@
         "nature": "胆小",
         "plus": "spe",
         "minus": "atk",
-        "why": "官方图鉴推荐（速度↑物攻↓），六维最高 速度/物防"
+        "why": "官方推荐 / 一手配置一致性格：胆小（速度↑ 物攻↓）。"
       },
       {
         "nature": "平和",
@@ -88,7 +88,7 @@
         "nature": "胆小",
         "plus": "spe",
         "minus": "atk",
-        "why": "官方图鉴推荐（速度↑物攻↓），六维最高 速度/物防"
+        "why": "官方推荐 / 一手配置一致性格：胆小（速度↑ 物攻↓）。"
       },
       {
         "nature": "平和",

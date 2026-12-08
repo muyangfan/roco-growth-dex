@@ -21,15 +21,15 @@
   "pvp": [
     {
       "name": "魔攻辅助流",
-      "tag": "胆小",
+      "tag": "沉默",
       "blood": "电",
-      "nature": "胆小",
-      "plus": "spe",
+      "nature": "沉默",
+      "plus": "hp",
       "minus": "atk",
       "adds": [
+        "hp",
         "spa",
-        "spd",
-        "hp"
+        "spd"
       ],
       "skills": [
         "加大功率",
@@ -42,13 +42,13 @@
     }
   ],
   "pve": {
-    "nature": "胆小",
-    "plus": "spe",
+    "nature": "沉默",
+    "plus": "hp",
     "minus": "atk",
     "adds": [
+      "hp",
       "spa",
-      "spd",
-      "hp"
+      "spd"
     ],
     "skills": [
       "加大功率",
@@ -61,10 +61,10 @@
   "natureRank": {
     "pve": [
       {
-        "nature": "胆小",
-        "plus": "spe",
+        "nature": "沉默",
+        "plus": "hp",
         "minus": "atk",
-        "why": "速度↑物攻↓，速度110先手辅助"
+        "why": "官方推荐 / 一手配置一致性格：沉默（生命↑ 物攻↓）。"
       },
       {
         "nature": "聪明",
@@ -81,10 +81,10 @@
     ],
     "pvp": [
       {
-        "nature": "胆小",
-        "plus": "spe",
+        "nature": "沉默",
+        "plus": "hp",
         "minus": "atk",
-        "why": "速度↑物攻↓，先手魔攻辅助"
+        "why": "官方推荐 / 一手配置一致性格：沉默（生命↑ 物攻↓）。"
       },
       {
         "nature": "聪明",

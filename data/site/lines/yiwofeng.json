@@ -30,15 +30,15 @@
   "pvp": [
     {
       "name": "蜂群协同奉献流 · 本站推导",
-      "tag": "本站分析推导",
+      "tag": "开朗",
       "blood": "血脉未注明（雌性专属线，建议按耐久/辅助向血脉定型）",
-      "nature": "大胆",
-      "plus": "atk",
-      "minus": "def",
+      "nature": "开朗",
+      "plus": "spe",
+      "minus": "spa",
       "adds": [
+        "spe",
         "hp",
-        "spa",
-        "spd"
+        "atk"
       ],
       "skills": [
         "虫茧",
@@ -54,13 +54,13 @@
     }
   ],
   "pve": {
-    "nature": "勇敢",
-    "plus": "atk",
-    "minus": "spe",
+    "nature": "开朗",
+    "plus": "spe",
+    "minus": "spa",
     "adds": [
+      "spe",
       "hp",
-      "spa",
-      "def"
+      "atk"
     ],
     "skills": [
       "虫茧",
@@ -73,10 +73,10 @@
   "natureRank": {
     "pve": [
       {
-        "nature": "勇敢",
-        "plus": "atk",
-        "minus": "spe",
-        "why": "第 1 名＝本页培养结论（本站推导）：物攻↑速度↓，速度 44 垫底减了零损失，物攻 54 拉满唯一输出属性"
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "why": "官方推荐 / 一手配置一致性格：开朗（速度↑ 魔攻↓）。"
       },
       {
         "nature": "大胆",
@@ -93,10 +93,10 @@
     ],
     "pvp": [
       {
-        "nature": "大胆",
-        "plus": "atk",
-        "minus": "def",
-        "why": "第 1 名＝蜂群协同奉献流（本站推导）：物攻↑物防↓，翅刃/虫群输出 + 奉献印记铺队伍增益"
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "why": "官方推荐 / 一手配置一致性格：开朗（速度↑ 魔攻↓）。"
       },
       {
         "nature": "温顺",

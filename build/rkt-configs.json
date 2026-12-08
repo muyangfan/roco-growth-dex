@@ -1,0 +1,7863 @@
+{
+  "amiyate": {
+    "key": "amiyate",
+    "name": "阿米亚特",
+    "final": "罗隐",
+    "slug": "luoyin",
+    "no": 107,
+    "stats": {
+      "hp": 107,
+      "atk": 159,
+      "spa": 78,
+      "def": 112,
+      "spd": 70,
+      "spe": 75
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "雪影多核队",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "地刺",
+          "暗突袭",
+          "贪婪",
+          "防御"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "愿力帕尔队",
+        "nature": "冷静",
+        "plus": "spa",
+        "minus": "spe",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "地刺",
+          "贪婪",
+          "钧势",
+          "鸣沙陷阱"
+        ]
+      }
+    ]
+  },
+  "baifalanren": {
+    "key": "baifalanren",
+    "name": "白发懒人",
+    "final": "瞌睡王",
+    "slug": "keshuiwang",
+    "no": 75,
+    "stats": {
+      "hp": 156,
+      "atk": 167,
+      "spa": 70,
+      "def": 143,
+      "spd": 117,
+      "spe": 75
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "瞌睡王",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "冰雹",
+          "技巧打击",
+          "防御",
+          "力量增效"
+        ]
+      }
+    ]
+  },
+  "bairelulu": {
+    "key": "bairelulu",
+    "name": "白发路路",
+    "final": "白发路路",
+    "slug": "baifalulu",
+    "no": 197,
+    "stats": {
+      "hp": 86,
+      "atk": 100,
+      "spa": 107,
+      "def": 113,
+      "spd": 132,
+      "spe": 95
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "白发路路",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "月光合奏",
+          "光能聚集",
+          "防御",
+          "氧输送"
+        ]
+      }
+    ]
+  },
+  "banbanke": {
+    "key": "banbanke",
+    "name": "板板壳",
+    "final": "水泡壳",
+    "slug": "shuipaoke",
+    "no": 14,
+    "stats": {
+      "hp": 112,
+      "atk": 46,
+      "spa": 120,
+      "def": 107,
+      "spd": 134,
+      "spe": 75
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "水泡壳",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "水炮",
+          "气泡",
+          "防御",
+          "酶浓度调整"
+        ]
+      }
+    ]
+  },
+  "banxiao": {
+    "key": "banxiao",
+    "name": "斑枭",
+    "final": "斑枭",
+    "slug": "banxiao",
+    "no": 178,
+    "stats": {
+      "hp": 109,
+      "atk": 112,
+      "spa": 112,
+      "def": 102,
+      "spd": 114,
+      "spe": 115
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "斑枭",
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "惊吓盒子",
+          "回旋风暴",
+          "防御",
+          "力量增效"
+        ]
+      }
+    ]
+  },
+  "banxiumiguoling": {
+    "key": "banxiumiguoling",
+    "name": "半朽蜜果灵",
+    "final": "半朽蜜果灵",
+    "slug": "banxiumiguoling",
+    "no": 435,
+    "stats": {
+      "hp": 115,
+      "atk": 43,
+      "spa": 120,
+      "def": 84,
+      "spd": 106,
+      "spe": 110
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "半朽蜜果灵",
+        "nature": "胆小",
+        "plus": "spe",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "鬼火",
+          "甜蜜陷阱",
+          "防御",
+          "报复"
+        ]
+      }
+    ]
+  },
+  "baoyanpenpen": {
+    "key": "baoyanpenpen",
+    "name": "爆焰喷喷",
+    "final": "爆焰喷喷",
+    "slug": "baoyanpengpeng",
+    "no": 357,
+    "stats": {
+      "hp": 112,
+      "atk": 127,
+      "spa": 63,
+      "def": 131,
+      "spd": 81,
+      "spe": 110
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "爆焰喷喷",
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "火云车",
+          "隼鳞",
+          "火焰护盾",
+          "防御"
+        ]
+      }
+    ]
+  },
+  "baozangxiaohu": {
+    "key": "baozangxiaohu",
+    "name": "宝藏沙狐",
+    "final": "宝藏沙狐",
+    "slug": "hulianchacha",
+    "no": 442,
+    "stats": {
+      "hp": 96,
+      "atk": 101,
+      "spa": 41,
+      "def": 124,
+      "spd": 91,
+      "spe": 100
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "宝藏沙狐",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "飞断",
+          "缠丝劲",
+          "防御",
+          "力量增效"
+        ]
+      }
+    ]
+  },
+  "beigusi": {
+    "key": "beigusi",
+    "name": "贝古斯",
+    "final": "贝古斯",
+    "slug": "beigusi",
+    "no": 334,
+    "stats": {
+      "hp": 132,
+      "atk": 76,
+      "spa": 130,
+      "def": 85,
+      "spd": 163,
+      "spe": 55
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "贝古斯",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "烈焰风暴",
+          "易燃物质",
+          "焚烧烙印",
+          "火焰护盾"
+        ]
+      }
+    ]
+  },
+  "beikuguo": {
+    "key": "beikuguo",
+    "name": "怖哭菇",
+    "final": "怖哭菇",
+    "slug": "bukugu",
+    "no": 130,
+    "stats": {
+      "hp": 124,
+      "atk": 63,
+      "spa": 69,
+      "def": 50,
+      "spd": 100,
+      "spe": 60
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "幻系星陨队",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "def",
+          "hp",
+          "spd"
+        ],
+        "skills": [
+          "错乱",
+          "冥想",
+          "心灵洞悉",
+          "多维击打"
+        ]
+      }
+    ]
+  },
+  "bengbeng": {
+    "key": "bengbeng",
+    "name": "蹦蹦种子",
+    "final": "蹦蹦花（海神球形态）",
+    "slug": "bengbengzhongzi",
+    "no": 63,
+    "stats": {
+      "hp": 60,
+      "atk": 64,
+      "spa": 66,
+      "def": 44,
+      "spd": 63,
+      "spe": 51
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "蹦蹦种子",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "毒液渗透",
+          "棘突",
+          "防御",
+          "毒孢子"
+        ]
+      }
+    ]
+  },
+  "bingzuanbulusi": {
+    "key": "bingzuanbulusi",
+    "name": "冰钻布鲁斯",
+    "final": "冰钻布鲁斯",
+    "slug": "bingzuanbulusi",
+    "no": 254,
+    "stats": {
+      "hp": 73,
+      "atk": 101,
+      "spa": 27,
+      "def": 114,
+      "spd": 88,
+      "spe": 90
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "冰系冻结队",
+        "nature": "热情",
+        "plus": "spe",
+        "minus": "hp",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "防御",
+          "先发制人",
+          "倾泻",
+          "冰雹"
+        ]
+      }
+    ]
+  },
+  "buduoxi": {
+    "key": "buduoxi",
+    "name": "波多西",
+    "final": "波多西",
+    "slug": "boduoxi",
+    "no": 223,
+    "stats": {
+      "hp": 106,
+      "atk": 122,
+      "spa": 43,
+      "def": 136,
+      "spd": 116,
+      "spe": 50
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "圣剑骑士队",
+        "nature": "平和",
+        "plus": "hp",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "hp",
+          "spd"
+        ],
+        "skills": [
+          "轴承支撑",
+          "齿轮切开",
+          "地刺",
+          "能量守恒"
+        ]
+      }
+    ]
+  },
+  "buguzhong": {
+    "key": "buguzhong",
+    "name": "不咕钟",
+    "final": "溯源钟",
+    "slug": "suyuanzhong",
+    "no": 413,
+    "stats": {
+      "hp": 85,
+      "atk": 84,
+      "spa": 86,
+      "def": 72,
+      "spd": 116,
+      "spe": 95
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "溯源钟",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "多维击打",
+          "大爆炸",
+          "轴承支撑",
+          "防御"
+        ]
+      }
+    ]
+  },
+  "buling": {
+    "key": "buling",
+    "name": "布灵布灵",
+    "final": "布灵布灵",
+    "slug": "bulingbuling",
+    "no": 465,
+    "stats": {
+      "hp": 83,
+      "atk": 115,
+      "spa": 40,
+      "def": 123,
+      "spd": 96,
+      "spe": 125
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "布灵布灵",
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "截拳",
+          "爆米花爆破",
+          "防御",
+          "叠加态"
+        ]
+      }
+    ]
+  },
+  "bushishi": {
+    "key": "bushishi",
+    "name": "布是石",
+    "final": "布克棱岩",
+    "slug": "bulaikeyan",
+    "no": 29,
+    "stats": {
+      "hp": 120,
+      "atk": 135,
+      "spa": 49,
+      "def": 159,
+      "spd": 150,
+      "spe": 70
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "沙暴棋绮后队",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "def",
+          "spd"
+        ],
+        "skills": [
+          "地刺",
+          "地震",
+          "沙涌",
+          "防御"
+        ]
+      }
+    ]
+  },
+  "caidiesha": {
+    "key": "caidiesha",
+    "name": "彩蝶鲨",
+    "final": "彩蝶鲨",
+    "slug": "caidiesha",
+    "no": 110,
+    "stats": {
+      "hp": 90,
+      "atk": 98,
+      "spa": 98,
+      "def": 105,
+      "spd": 105,
+      "spe": 125
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "多核拼好队",
+        "nature": "冷静",
+        "plus": "spa",
+        "minus": "spe",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "水炮",
+          "回旋风暴",
+          "打湿",
+          "贮藏"
+        ]
+      }
+    ]
+  },
+  "caotouya": {
+    "key": "caotouya",
+    "name": "草头鸭",
+    "final": "草头鸭",
+    "slug": "caotouya",
+    "no": 179,
+    "stats": {
+      "hp": 92,
+      "atk": 79,
+      "spa": 24,
+      "def": 66,
+      "spd": 50,
+      "spe": 92
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "草头鸭",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "水刃",
+          "崩拳",
+          "防御",
+          "根吸收"
+        ]
+      }
+    ]
+  },
+  "chixinyongshi": {
+    "key": "chixinyongshi",
+    "name": "炽心勇狮",
+    "final": "炽心勇狮",
+    "slug": "chixinyongshi",
+    "no": 158,
+    "stats": {
+      "hp": 137,
+      "atk": 51,
+      "spa": 111,
+      "def": 88,
+      "spd": 130,
+      "spe": 80
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "炽心勇狮",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "炎打",
+          "持续高温",
+          "听桥",
+          "防御"
+        ]
+      }
+    ]
+  },
+  "chuitouguan": {
+    "key": "chuitouguan",
+    "name": "锤头鹳",
+    "final": "锤头鹳",
+    "slug": "chuitouguan",
+    "no": 92,
+    "stats": {
+      "hp": 128,
+      "atk": 77,
+      "spa": 75,
+      "def": 101,
+      "spd": 81,
+      "spe": 105
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "翼系迅捷队",
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "水炮",
+          "虚假破产",
+          "风起",
+          "风矢"
+        ]
+      }
+    ]
+  },
+  "chunhuatu": {
+    "key": "chunhuatu",
+    "name": "春花兔",
+    "final": "春花兔",
+    "slug": "chuntudalao",
+    "no": 344,
+    "stats": {
+      "hp": 79,
+      "atk": 85,
+      "spa": 95,
+      "def": 103,
+      "spd": 90,
+      "spe": 105
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "圣剑骑士队",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "def",
+          "hp",
+          "spd"
+        ],
+        "skills": [
+          "酶浓度调整",
+          "移花接木",
+          "抽枝",
+          "根吸收"
+        ]
+      }
+    ]
+  },
+  "daigui": {
+    "key": "daigui",
+    "name": "玳塔",
+    "final": "玳塔",
+    "slug": "daita",
+    "no": 456,
+    "stats": {
+      "hp": 127,
+      "atk": 47,
+      "spa": 107,
+      "def": 72,
+      "spd": 116,
+      "spe": 50
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "玳塔",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "多维击打",
+          "错乱",
+          "防御",
+          "冥想"
+        ]
+      }
+    ]
+  },
+  "daocaoshouhuzhe": {
+    "key": "daocaoshouhuzhe",
+    "name": "稻草守护者",
+    "final": "稻草守护者",
+    "slug": "daocaoshouhuzhe",
+    "no": 437,
+    "stats": {
+      "hp": 116,
+      "atk": 88,
+      "spa": 88,
+      "def": 112,
+      "spd": 112,
+      "spe": 55
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "稻草守护者",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "破罐破摔",
+          "爆米花爆破",
+          "防御",
+          "甜心续航"
+        ]
+      }
+    ]
+  },
+  "dianmiemie": {
+    "key": "dianmiemie",
+    "name": "电咩咩",
+    "final": "电球咩咩",
+    "slug": "dianqiumiemie",
+    "no": 68,
+    "stats": {
+      "hp": 78,
+      "atk": 82,
+      "spa": 82,
+      "def": 91,
+      "spd": 95,
+      "spe": 125
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "电球咩咩",
+        "nature": "胆小",
+        "plus": "spe",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "落雷",
+          "月光合奏",
+          "防御",
+          "酶浓度调整"
+        ]
+      }
+    ]
+  },
+  "dianqie": {
+    "key": "dianqie",
+    "name": "电企鹅",
+    "final": "电企鹅",
+    "slug": "dianqie",
+    "no": 133,
+    "stats": {
+      "hp": 94,
+      "atk": 56,
+      "spa": 126,
+      "def": 73,
+      "spd": 109,
+      "spe": 125
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "电企鹅",
+        "nature": "胆小",
+        "plus": "spe",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "落雷",
+          "寒风吹",
+          "防御",
+          "增程电池"
+        ]
+      }
+    ]
+  },
+  "dimo": {
+    "key": "dimo",
+    "name": "迪莫",
+    "final": "迪莫",
+    "slug": "dimo",
+    "no": 1,
+    "stats": {
+      "hp": 120,
+      "atk": 80,
+      "spa": 80,
+      "def": 105,
+      "spd": 105,
+      "spe": 92
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "幽翼多核队",
+        "nature": "胆小",
+        "plus": "spe",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "折射",
+          "防御",
+          "氧输送",
+          "气泡"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "独角兽接力队",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "棘突",
+          "气泡",
+          "超导",
+          "炎打"
+        ]
+      }
+    ]
+  },
+  "dishu": {
+    "key": "dishu",
+    "name": "遁地鼠",
+    "final": "遁地鼠",
+    "slug": "dundishu",
+    "no": 279,
+    "stats": {
+      "hp": 110,
+      "atk": 119,
+      "spa": 51,
+      "def": 121,
+      "spd": 85,
+      "spe": 110
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "遁地鼠",
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "地刺",
+          "飞断",
+          "防御",
+          "沙涌"
+        ]
+      }
+    ]
+  },
+  "diudiu": {
+    "key": "diudiu",
+    "name": "丢丢",
+    "final": "卡瓦重",
+    "slug": "kawachong",
+    "no": 46,
+    "stats": {
+      "hp": 74,
+      "atk": 75,
+      "spa": 20,
+      "def": 81,
+      "spd": 67,
+      "spe": 130
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "恶魔狼献祭队",
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "筛管奔流",
+          "虫击",
+          "防御",
+          "藤绞"
+        ]
+      }
+    ]
+  },
+  "dongdongchangjinglu": {
+    "key": "dongdongchangjinglu",
+    "name": "爵士鹿",
+    "final": "爵士鹿",
+    "slug": "jueshilu",
+    "no": 228,
+    "stats": {
+      "hp": 92,
+      "atk": 77,
+      "spa": 20,
+      "def": 108,
+      "spd": 79,
+      "spe": 120
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "爵士鹿电队",
+        "nature": "偏执",
+        "plus": "spa",
+        "minus": "spd",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "电弧",
+          "暗突袭",
+          "过载回路",
+          "防御"
+        ]
+      }
+    ]
+  },
+  "dudubao": {
+    "key": "dudubao",
+    "name": "嘟嘟煲",
+    "final": "嘟嘟锅",
+    "slug": "duudguo",
+    "no": 53,
+    "stats": {
+      "hp": 137,
+      "atk": 36,
+      "spa": 102,
+      "def": 89,
+      "spd": 104,
+      "spe": 105
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "嘟嘟锅",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "毒液渗透",
+          "腐蚀酸液",
+          "焚烧烙印",
+          "轴承支撑"
+        ]
+      }
+    ]
+  },
+  "emoding": {
+    "key": "emoding",
+    "name": "恶魔叮",
+    "final": "叮叮恶魔",
+    "slug": "dingdingemo",
+    "no": 31,
+    "stats": {
+      "hp": 117,
+      "atk": 125,
+      "spa": 53,
+      "def": 103,
+      "spd": 73,
+      "spe": 105
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "控能夜枭队",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "扇风",
+          "暗突袭",
+          "惊吓盒子",
+          "防御"
+        ]
+      }
+    ]
+  },
+  "emohongzuan": {
+    "key": "emohongzuan",
+    "name": "恶魔红钻",
+    "final": "恶魔红钻",
+    "slug": "emolangzhu",
+    "no": 215,
+    "stats": {
+      "hp": 100,
+      "atk": 147,
+      "spa": 137,
+      "def": 108,
+      "spd": 89,
+      "spe": 115
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "恶魔红钻",
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "虫击",
+          "飞断",
+          "防御",
+          "等价交换"
+        ]
+      }
+    ]
+  },
+  "emolang": {
+    "key": "emolang",
+    "name": "恶魔狼",
+    "final": "恶魔狼",
+    "slug": "emolang",
+    "no": 131,
+    "stats": {
+      "hp": 115,
+      "atk": 114,
+      "spa": 45,
+      "def": 91,
+      "spd": 63,
+      "spe": 120
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "恶魔狼献祭队",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "hp",
+          "spa"
+        ],
+        "skills": [
+          "防御",
+          "撕裂",
+          "惊吓盒子",
+          "火焰切割"
+        ]
+      }
+    ]
+  },
+  "feicuishuimu": {
+    "key": "feicuishuimu",
+    "name": "翡翠水母",
+    "final": "琉璃水母",
+    "slug": "liulishuimu",
+    "no": 245,
+    "stats": {
+      "hp": 134,
+      "atk": 37,
+      "spa": 85,
+      "def": 93,
+      "spd": 136,
+      "spe": 95
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "月亮坨毒队",
+        "nature": "聪明",
+        "plus": "spa",
+        "minus": "atk",
+        "adds": [
+          "def",
+          "spa",
+          "spd"
+        ],
+        "skills": [
+          "泡沫幻影",
+          "疫病吐息",
+          "水炮",
+          "毒液渗透"
+        ]
+      }
+    ]
+  },
+  "feifeiyao": {
+    "key": "feifeiyao",
+    "name": "飞飞钥",
+    "final": "飞飞钥",
+    "slug": "feifeiyao",
+    "no": 380,
+    "stats": {
+      "hp": 146,
+      "atk": 57,
+      "spa": 101,
+      "def": 94,
+      "spd": 170,
+      "spe": 60
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "飞飞钥",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "离子震荡",
+          "锁芯",
+          "虫结阵",
+          "防御"
+        ]
+      }
+    ]
+  },
+  "fenggunmuchong": {
+    "key": "fenggunmuchong",
+    "name": "风滚暮虫",
+    "final": "风滚暮虫",
+    "slug": "fenggunmuchong",
+    "no": 120,
+    "stats": {
+      "hp": 93,
+      "atk": 24,
+      "spa": 109,
+      "def": 105,
+      "spd": 91,
+      "spe": 120
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "风滚暮虫",
+        "nature": "胆小",
+        "plus": "spe",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "大爆炸",
+          "飞断",
+          "防御",
+          "假寐"
+        ]
+      }
+    ]
+  },
+  "fudishou": {
+    "key": "fudishou",
+    "name": "伏地兽",
+    "final": "巨噬针鼹",
+    "slug": "wanzuishou",
+    "no": 62,
+    "stats": {
+      "hp": 158,
+      "atk": 93,
+      "spa": 41,
+      "def": 117,
+      "spd": 68,
+      "spe": 85
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "巨角蛛多核队",
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "防御",
+          "力量增效",
+          "当头棒喝",
+          "地刺"
+        ]
+      }
+    ]
+  },
+  "gaojiaoyu": {
+    "key": "gaojiaoyu",
+    "name": "高脚鹬",
+    "final": "高脚鹬",
+    "slug": "gaojiaoyu",
+    "no": 233,
+    "stats": {
+      "hp": 96,
+      "atk": 98,
+      "spa": 98,
+      "def": 112,
+      "spd": 87,
+      "spe": 115
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "高脚鹬",
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "气泡",
+          "扇风",
+          "防御",
+          "风隐"
+        ]
+      }
+    ]
+  },
+  "gelanqiu": {
+    "key": "gelanqiu",
+    "name": "格兰球",
+    "final": "格兰球",
+    "slug": "gelanqiu",
+    "no": 276,
+    "stats": {
+      "hp": 108,
+      "atk": 52,
+      "spa": 124,
+      "def": 80,
+      "spd": 112,
+      "spe": 60
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "格兰球",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "光能聚集",
+          "抽枝",
+          "防御",
+          "根吸收"
+        ]
+      }
+    ]
+  },
+  "gongpingge": {
+    "key": "gongpingge",
+    "name": "公平鸽",
+    "final": "公平鸽",
+    "slug": "gongpingge",
+    "no": 162,
+    "stats": {
+      "hp": 113,
+      "atk": 93,
+      "spa": 93,
+      "def": 125,
+      "spd": 125,
+      "spe": 100
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "公平鸽",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "影袭",
+          "蓄能轰击",
+          "防御",
+          "力量增效"
+        ]
+      }
+    ]
+  },
+  "guaiguaihu": {
+    "key": "guaiguaihu",
+    "name": "乖乖鹄",
+    "final": "翠顶夫人",
+    "slug": "cuidingfuren",
+    "no": 90,
+    "stats": {
+      "hp": 125,
+      "atk": 95,
+      "spa": 86,
+      "def": 138,
+      "spd": 97,
+      "spe": 115
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "翼系迅捷队",
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "spd",
+          "spe"
+        ],
+        "skills": [
+          "风墙",
+          "水刃",
+          "力量增效",
+          "泡沫幻影"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "圣剑骑士队",
+        "nature": "偏执",
+        "plus": "spa",
+        "minus": "spd",
+        "adds": [
+          "def",
+          "hp",
+          "spd"
+        ],
+        "skills": [
+          "水刃",
+          "水环",
+          "力量增效",
+          "风隐"
+        ]
+      }
+    ]
+  },
+  "gudemaomao": {
+    "key": "gudemaomao",
+    "name": "咕德帽帽",
+    "final": "咕德帽帽",
+    "slug": "gudemaomao",
+    "no": 368,
+    "stats": {
+      "hp": 128,
+      "atk": 92,
+      "spa": 90,
+      "def": 137,
+      "spd": 95,
+      "spe": 100
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "咕德帽帽",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "惊吓盒子",
+          "双星",
+          "防御",
+          "报复"
+        ]
+      }
+    ]
+  },
+  "gujuxiaomoxiang": {
+    "key": "gujuxiaomoxiang",
+    "name": "古卷匣魔像",
+    "final": "古卷匣魔像",
+    "slug": "gujuanxiamoxiang",
+    "no": 306,
+    "stats": {
+      "hp": 109,
+      "atk": 109,
+      "spa": 109,
+      "def": 130,
+      "spd": 86,
+      "spe": 95
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "古卷匣魔像",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "大爆炸",
+          "影袭",
+          "防御",
+          "听桥"
+        ]
+      }
+    ]
+  },
+  "gujuzheng": {
+    "key": "gujuzheng",
+    "name": "古卷执政官",
+    "final": "古卷执政官",
+    "slug": "gujuanzhizhengguan",
+    "no": 305,
+    "stats": {
+      "hp": 111,
+      "atk": 115,
+      "spa": 115,
+      "def": 80,
+      "spd": 122,
+      "spe": 95
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "古卷执政官",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "错乱",
+          "大爆炸",
+          "防御",
+          "冥想"
+        ]
+      }
+    ]
+  },
+  "guladuo": {
+    "key": "guladuo",
+    "name": "古啦多",
+    "final": "古啦多",
+    "slug": "guladuo",
+    "no": 127,
+    "stats": {
+      "hp": 85,
+      "atk": 88,
+      "spa": 88,
+      "def": 134,
+      "spd": 74,
+      "spe": 90
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "古啦多",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "毒囊",
+          "溃烂触碰",
+          "防御",
+          "遁地"
+        ]
+      }
+    ]
+  },
+  "guodong": {
+    "key": "guodong",
+    "name": "抹茶布丁",
+    "final": "抹茶布丁",
+    "slug": "mochabuding",
+    "no": 314,
+    "stats": {
+      "hp": 101,
+      "atk": 32,
+      "spa": 101,
+      "def": 94,
+      "spd": 98,
+      "spe": 120
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "多核拼好队",
+        "nature": "胆小",
+        "plus": "spe",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "棘突",
+          "泡沫幻影",
+          "洗礼",
+          "水炮"
+        ]
+      }
+    ]
+  },
+  "guoshilifangren": {
+    "key": "guoshilifangren",
+    "name": "果实立方人",
+    "final": "果实立方人",
+    "slug": "guoshilifangren",
+    "no": 466,
+    "stats": {
+      "hp": 105,
+      "atk": 132,
+      "spa": 50,
+      "def": 120,
+      "spd": 98,
+      "spe": 95
+    },
+    "configs": []
+  },
+  "haikuichong": {
+    "key": "haikuichong",
+    "name": "海盔虫",
+    "final": "千棘盔",
+    "slug": "qianjikui",
+    "no": 78,
+    "stats": {
+      "hp": 118,
+      "atk": 41,
+      "spa": 99,
+      "def": 76,
+      "spd": 111,
+      "spe": 100
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "千棘盔",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "毒液渗透",
+          "腐蚀酸液",
+          "防御",
+          "疫病吐息"
+        ]
+      }
+    ]
+  },
+  "haizhizhi": {
+    "key": "haizhizhi",
+    "name": "海枝枝",
+    "final": "海枝枝",
+    "slug": "haizhizhi-bilanshanhu",
+    "no": 220,
+    "stats": {
+      "hp": 78,
+      "atk": 58,
+      "spa": 148,
+      "def": 96,
+      "spd": 120,
+      "spe": 110
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "多核拼好队",
+        "nature": "胆小",
+        "plus": "spe",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "天洪",
+          "恐吓",
+          "嘲弄",
+          "防御"
+        ]
+      }
+    ]
+  },
+  "hanyinshe": {
+    "key": "hanyinshe",
+    "name": "寒音蛇",
+    "final": "寒音蛇",
+    "slug": "hanyinshe",
+    "no": 213,
+    "stats": {
+      "hp": 106,
+      "atk": 87,
+      "spa": 87,
+      "def": 80,
+      "spd": 114,
+      "spe": 100
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "寒音蛇",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "毒液渗透",
+          "月光合奏",
+          "防御",
+          "毒孢子"
+        ]
+      }
+    ]
+  },
+  "haoeryu": {
+    "key": "haoeryu",
+    "name": "圆号鱼",
+    "final": "圆号鱼",
+    "slug": "diyinhaoyu",
+    "no": 184,
+    "stats": {
+      "hp": 113,
+      "atk": 31,
+      "spa": 95,
+      "def": 95,
+      "spd": 110,
+      "spe": 105
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "圆号鱼",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "水炮",
+          "许愿星",
+          "防御",
+          "泡沫幻影"
+        ]
+      }
+    ]
+  },
+  "heimaowushi": {
+    "key": "heimaowushi",
+    "name": "黑猫巫师",
+    "final": "黑猫巫师",
+    "slug": "heimaowushi",
+    "no": 122,
+    "stats": {
+      "hp": 149,
+      "atk": 53,
+      "spa": 124,
+      "def": 90,
+      "spd": 129,
+      "spe": 70
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "愿力帕尔队",
+        "nature": "焦虑",
+        "plus": "spd",
+        "minus": "hp",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "伺机而动",
+          "嗜痛",
+          "乱打",
+          "许愿星"
+        ]
+      }
+    ]
+  },
+  "huajianfashishou": {
+    "key": "huajianfashishou",
+    "name": "画间法师手",
+    "final": "画间法师手",
+    "slug": "huajianfashishou",
+    "no": 301,
+    "stats": {
+      "hp": 101,
+      "atk": 53,
+      "spa": 131,
+      "def": 94,
+      "spd": 120,
+      "spe": 120
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "画间法师手",
+        "nature": "胆小",
+        "plus": "spe",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "错乱",
+          "多维击打",
+          "防御",
+          "星轨裂变"
+        ]
+      }
+    ]
+  },
+  "huangjiajishi": {
+    "key": "huangjiajishi",
+    "name": "皇家狮鹫",
+    "final": "皇家狮鹫",
+    "slug": "huangjiashijiu",
+    "no": 167,
+    "stats": {
+      "hp": 107,
+      "atk": 116,
+      "spa": 69,
+      "def": 127,
+      "spd": 65,
+      "spe": 120
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "幽翼多核队",
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "疾风刺",
+          "羽化加速",
+          "防御",
+          "缠丝劲"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "翼系迅捷队",
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "羽化加速",
+          "防御",
+          "疾风刺",
+          "缠丝劲"
+        ]
+      }
+    ]
+  },
+  "huayidie": {
+    "key": "huayidie",
+    "name": "花衣蝶",
+    "final": "花衣蝶",
+    "slug": "huayidie",
+    "no": 101,
+    "stats": {
+      "hp": 122,
+      "atk": 67,
+      "spa": 72,
+      "def": 84,
+      "spd": 94,
+      "spe": 100
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "蜂后虫群队",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "def",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "假寐",
+          "虫结阵",
+          "虫群智慧",
+          "虫群"
+        ]
+      }
+    ]
+  },
+  "hunluanyucai": {
+    "key": "hunluanyucai",
+    "name": "混乱鱿彩",
+    "final": "混乱鱿彩",
+    "slug": "hunluanyoucai",
+    "no": 281,
+    "stats": {
+      "hp": 129,
+      "atk": 122,
+      "spa": 53,
+      "def": 131,
+      "spd": 99,
+      "spe": 70
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "混乱鱿彩",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "鞭打",
+          "超级糖果",
+          "防御",
+          "甜心续航"
+        ]
+      }
+    ]
+  },
+  "huohua": {
+    "key": "huohua",
+    "name": "火花",
+    "final": "火神",
+    "slug": "huoshen",
+    "no": 7,
+    "stats": {
+      "hp": 117,
+      "atk": 139,
+      "spa": 61,
+      "def": 94,
+      "spd": 72,
+      "spe": 130
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "多核拼好队",
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "火焰切割",
+          "防御",
+          "火云车",
+          "吹火"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "雪影多核队",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "火云车",
+          "吹火",
+          "防御",
+          "暗突袭"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "烈火燎原队",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "吹火",
+          "防御",
+          "闪燃",
+          "暗突袭"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "恶魔狼献祭队",
+        "nature": "温顺",
+        "plus": "spd",
+        "minus": "def",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "吹火",
+          "暗突袭",
+          "防御",
+          "火焰切割"
+        ]
+      }
+    ]
+  },
+  "huojuren": {
+    "key": "huojuren",
+    "name": "火巨人",
+    "final": "火巨人",
+    "slug": "huojuren",
+    "no": 395,
+    "stats": {
+      "hp": 75,
+      "atk": 77,
+      "spa": 26,
+      "def": 81,
+      "spd": 51,
+      "spe": 49
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "火巨人",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "火云车",
+          "火焰切割",
+          "火焰护盾",
+          "防御"
+        ]
+      }
+    ]
+  },
+  "huoyu": {
+    "key": "huoyu",
+    "name": "火羽",
+    "final": "火羽",
+    "slug": "huoyu",
+    "no": 378,
+    "stats": {
+      "hp": 94,
+      "atk": 82,
+      "spa": 100,
+      "def": 72,
+      "spd": 121,
+      "spe": 120
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "火羽",
+        "nature": "胆小",
+        "plus": "spe",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "火焰切割",
+          "回旋风暴",
+          "焚烧烙印",
+          "防御"
+        ]
+      }
+    ]
+  },
+  "hutaowangzi": {
+    "key": "hutaowangzi",
+    "name": "胡桃王子",
+    "final": "胡桃王子",
+    "slug": "hutaowangzi",
+    "no": 419,
+    "stats": {
+      "hp": 128,
+      "atk": 127,
+      "spa": 21,
+      "def": 60,
+      "spd": 115,
+      "spe": 95
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "胡桃王子",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "齿轮扭矩",
+          "影袭",
+          "防御",
+          "能量守恒"
+        ]
+      }
+    ]
+  },
+  "huzhuquan": {
+    "key": "huzhuquan",
+    "name": "护主犬",
+    "final": "音速犬",
+    "slug": "yinsuquan",
+    "no": 48,
+    "stats": {
+      "hp": 85,
+      "atk": 128,
+      "spa": 46,
+      "def": 101,
+      "spd": 82,
+      "spe": 120
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "幽翼多核队",
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "防御",
+          "火云车",
+          "力量增效",
+          "当头棒喝"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "音速犬火光队",
+        "nature": "懒散",
+        "plus": "def",
+        "minus": "spd",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "当头棒喝",
+          "焚烧烙印",
+          "流星火雨",
+          "跌落"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "巨角蛛多核队",
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "防御",
+          "火云车",
+          "力量增效",
+          "当头棒喝"
+        ]
+      }
+    ]
+  },
+  "jiaer": {
+    "key": "jiaer",
+    "name": "加尔",
+    "final": "加尔",
+    "slug": "jiaer",
+    "no": 416,
+    "stats": {
+      "hp": 103,
+      "atk": 36,
+      "spa": 94,
+      "def": 84,
+      "spd": 124,
+      "spe": 110
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "加尔",
+        "nature": "胆小",
+        "plus": "spe",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "破罐破摔",
+          "吹散",
+          "防御",
+          "甜心续航"
+        ]
+      }
+    ]
+  },
+  "jianzhixianxian": {
+    "key": "jianzhixianxian",
+    "name": "尖嘴狐仙",
+    "final": "尖嘴狐仙",
+    "slug": "jianzuihuxian",
+    "no": 149,
+    "stats": {
+      "hp": 115,
+      "atk": 87,
+      "spa": 87,
+      "def": 84,
+      "spd": 107,
+      "spe": 100
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "水萌强化队",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "易燃物质",
+          "火焰护盾",
+          "焚烧烙印",
+          "暴风雪"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "雪影多核队",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "焚烧烙印",
+          "易燃物质",
+          "火焰护盾",
+          "打雪仗"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "冰系冻结队",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "焚烧烙印",
+          "火焰护盾",
+          "易燃物质",
+          "冰点"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "沙暴棋绮后队",
+        "nature": "急躁",
+        "plus": "spe",
+        "minus": "def",
+        "adds": [
+          "def",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "焚烧烙印",
+          "火焰护盾",
+          "暴风雪",
+          "易燃物质"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "音速犬火光队",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "暴风雪",
+          "焚烧烙印",
+          "易燃物质",
+          "火焰护盾"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "烈火燎原队",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "暴风雪",
+          "火焰护盾",
+          "易燃物质",
+          "焚烧烙印"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "巨角蛛多核队",
+        "nature": "胆小",
+        "plus": "spe",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "冰墙",
+          "冰点",
+          "易燃物质",
+          "焚烧烙印"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "控能夜枭队",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "def",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "焚烧烙印",
+          "火焰护盾",
+          "打雪仗",
+          "易燃物质"
+        ]
+      }
+    ]
+  },
+  "jiayouxie": {
+    "key": "jiayouxie",
+    "name": "加油蟹",
+    "final": "加油蟹",
+    "slug": "jiayouxie",
+    "no": 361,
+    "stats": {
+      "hp": 116,
+      "atk": 108,
+      "spa": 108,
+      "def": 128,
+      "spd": 128,
+      "spe": 95
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "加油蟹",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "爆米花爆破",
+          "水光冲击",
+          "防御",
+          "潮汐"
+        ]
+      }
+    ]
+  },
+  "jiemiegulong": {
+    "key": "jiemiegulong",
+    "name": "寂灭骨龙",
+    "final": "寂灭骨龙",
+    "slug": "jimiegulong",
+    "no": 290,
+    "stats": {
+      "hp": 120,
+      "atk": 137,
+      "spa": 50,
+      "def": 104,
+      "spd": 81,
+      "spe": 60
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "幽翼多核队",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "def",
+          "spd"
+        ],
+        "skills": [
+          "偷袭",
+          "电弧",
+          "报复",
+          "隼鳞"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "幽系控能队",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "def",
+          "spd"
+        ],
+        "skills": [
+          "降灵",
+          "偷袭",
+          "报复",
+          "隼鳞"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "圣剑骑士队",
+        "nature": "坦率",
+        "plus": "def",
+        "minus": "hp",
+        "adds": [
+          "atk",
+          "hp",
+          "spd"
+        ],
+        "skills": [
+          "虚化",
+          "灵媒",
+          "隼鳞",
+          "电弧"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "伊兰亚龙队",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "def",
+          "spd"
+        ],
+        "skills": [
+          "龙威",
+          "龙之利爪",
+          "电弧"
+        ]
+      }
+    ]
+  },
+  "jiguangqianshou": {
+    "key": "jiguangqianshou",
+    "name": "疾光千兽",
+    "final": "疾光千兽",
+    "slug": "jiguangqianshou",
+    "no": 312,
+    "stats": {
+      "hp": 104,
+      "atk": 146,
+      "spa": 67,
+      "def": 112,
+      "spd": 73,
+      "spe": 110
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "疾光千兽",
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "折射",
+          "光之矛",
+          "防御",
+          "羽化加速"
+        ]
+      }
+    ]
+  },
+  "jimufangzhou": {
+    "key": "jimufangzhou",
+    "name": "机幕方舟",
+    "final": "机幕方舟",
+    "slug": "jimufangzhou",
+    "no": 350,
+    "stats": {
+      "hp": 104,
+      "atk": 113,
+      "spa": 105,
+      "def": 130,
+      "spd": 90,
+      "spe": 55
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "机幕方舟",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "齿轮切开",
+          "齿轮扭矩",
+          "轴承支撑",
+          "防御"
+        ]
+      }
+    ]
+  },
+  "jingjidianhuan": {
+    "key": "jingjidianhuan",
+    "name": "荆棘电环",
+    "final": "荆棘电环",
+    "slug": "tongkudianhuan",
+    "no": 209,
+    "stats": {
+      "hp": 106,
+      "atk": 81,
+      "spa": 81,
+      "def": 85,
+      "spd": 84,
+      "spe": 120
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "爵士鹿电队",
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "增程电池",
+          "惊吓盒子",
+          "落雷",
+          "倾泻"
+        ]
+      }
+    ]
+  },
+  "jiuyougu": {
+    "key": "jiuyougu",
+    "name": "九幽菇",
+    "final": "九幽菇",
+    "slug": "jiuyougu",
+    "no": 176,
+    "stats": {
+      "hp": 149,
+      "atk": 110,
+      "spa": 103,
+      "def": 125,
+      "spd": 103,
+      "spe": 70
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "九幽菇",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "鸣沙陷阱",
+          "棘突",
+          "防御",
+          "移花接木"
+        ]
+      }
+    ]
+  },
+  "jiyishi": {
+    "key": "jiyishi",
+    "name": "记忆石",
+    "final": "记忆石",
+    "slug": "jiyishi",
+    "no": 95,
+    "stats": {
+      "hp": 112,
+      "atk": 108,
+      "spa": 97,
+      "def": 141,
+      "spd": 79,
+      "spe": 70
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "沙暴棋绮后队",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "hp",
+          "spd"
+        ],
+        "skills": [
+          "防御",
+          "跺地",
+          "双星",
+          "顶端优势"
+        ]
+      }
+    ]
+  },
+  "jueshiju": {
+    "key": "jueshiju",
+    "name": "邪眼巨魔",
+    "final": "邪眼巨魔",
+    "slug": "jumoxiechong",
+    "no": 402,
+    "stats": {
+      "hp": 111,
+      "atk": 98,
+      "spa": 99,
+      "def": 99,
+      "spd": 119,
+      "spe": 95
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "邪眼巨魔",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "炎打",
+          "虫击",
+          "虫结阵",
+          "防御"
+        ]
+      }
+    ]
+  },
+  "juguxiang": {
+    "key": "juguxiang",
+    "name": "巨鼓象",
+    "final": "巨鼓象",
+    "slug": "juguxiang",
+    "no": 372,
+    "stats": {
+      "hp": 130,
+      "atk": 107,
+      "spa": 70,
+      "def": 173,
+      "spd": 80,
+      "spe": 80
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "巨鼓象",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "齿轮切开",
+          "齿轮扭矩",
+          "轴承支撑",
+          "防御"
+        ]
+      }
+    ]
+  },
+  "juhuali": {
+    "key": "juhuali",
+    "name": "菊花梨",
+    "final": "菊花梨",
+    "slug": "juhuali",
+    "no": 79,
+    "stats": {
+      "hp": 120,
+      "atk": 56,
+      "spa": 127,
+      "def": 84,
+      "spd": 125,
+      "spe": 60
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "水萌强化队",
+        "nature": "聪明",
+        "plus": "spa",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "氧输送",
+          "防御",
+          "破罐破摔",
+          "灵光"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "三三萌化队",
+        "nature": "坦率",
+        "plus": "def",
+        "minus": "hp",
+        "adds": [
+          "def",
+          "hp",
+          "spa"
+        ],
+        "skills": [
+          "防御",
+          "阻断",
+          "月光合奏",
+          "破罐破摔"
+        ]
+      }
+    ]
+  },
+  "kabo": {
+    "key": "kabo",
+    "name": "卡拉波斯",
+    "final": "卡拉波斯",
+    "slug": "hunshuifangchui",
+    "no": 431,
+    "stats": {
+      "hp": 103,
+      "atk": 107,
+      "spa": 34,
+      "def": 65,
+      "spd": 51,
+      "spe": 100
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "卡拉波斯",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "恶能量",
+          "双星",
+          "防御",
+          "恶意逃离"
+        ]
+      }
+    ]
+  },
+  "kaijiachong": {
+    "key": "kaijiachong",
+    "name": "铠甲虫",
+    "final": "铠甲虫",
+    "slug": "kaijiachong",
+    "no": 284,
+    "stats": {
+      "hp": 122,
+      "atk": 88,
+      "spa": 39,
+      "def": 121,
+      "spd": 77,
+      "spe": 75
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "蜂后虫群队",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "def",
+          "hp",
+          "spd"
+        ],
+        "skills": [
+          "飞断",
+          "虫茧",
+          "虫群过境",
+          "虫结阵"
+        ]
+      }
+    ]
+  },
+  "kakayumao": {
+    "key": "kakayumao",
+    "name": "咔咔羽毛",
+    "final": "咔咔鸟",
+    "slug": "kakaniao",
+    "no": 98,
+    "stats": {
+      "hp": 97,
+      "atk": 114,
+      "spa": 110,
+      "def": 101,
+      "spd": 89,
+      "spe": 120
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "咔咔鸟",
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "回旋风暴",
+          "抽枝",
+          "防御",
+          "羽化加速"
+        ]
+      }
+    ]
+  },
+  "kaluoer": {
+    "key": "kaluoer",
+    "name": "卡洛儿",
+    "final": "卡洛儿",
+    "slug": "kaluoer",
+    "no": 187,
+    "stats": {
+      "hp": 114,
+      "atk": 112,
+      "spa": 117,
+      "def": 90,
+      "spd": 134,
+      "spe": 90
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "水萌强化队",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "def",
+          "hp"
+        ],
+        "skills": [
+          "水刃",
+          "爆米花爆破",
+          "破罐破摔",
+          "有效预防"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "三三萌化队",
+        "nature": "勇敢",
+        "plus": "atk",
+        "minus": "spe",
+        "adds": [
+          "atk",
+          "def",
+          "hp"
+        ],
+        "skills": [
+          "月光合奏",
+          "捧杀",
+          "力量增效",
+          "水刃"
+        ]
+      }
+    ]
+  },
+  "kelaiyinlong": {
+    "key": "kelaiyinlong",
+    "name": "克莱因龙",
+    "final": "克莱因龙",
+    "slug": "huanliumobi",
+    "no": 399,
+    "stats": {
+      "hp": 90,
+      "atk": 45,
+      "spa": 122,
+      "def": 83,
+      "spd": 105,
+      "spe": 100
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "克莱因龙",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "升龙咆哮",
+          "魅惑",
+          "防御",
+          "龙吟"
+        ]
+      }
+    ]
+  },
+  "kelisishu": {
+    "key": "kelisishu",
+    "name": "壳栗丝鼠",
+    "final": "壳栗丝鼠",
+    "slug": "kelisishu",
+    "no": 439,
+    "stats": {
+      "hp": 114,
+      "atk": 77,
+      "spa": 79,
+      "def": 77,
+      "spd": 111,
+      "spe": 100
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "壳栗丝鼠",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "毒液渗透",
+          "过敏原",
+          "防御",
+          "酶浓度调整"
+        ]
+      }
+    ]
+  },
+  "kuangjingchong": {
+    "key": "kuangjingchong",
+    "name": "矿晶虫",
+    "final": "晶石蜗",
+    "slug": "jingshiwo",
+    "no": 40,
+    "stats": {
+      "hp": 99,
+      "atk": 96,
+      "spa": 101,
+      "def": 128,
+      "spd": 94,
+      "spe": 65
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "幽系控能队",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "hp",
+          "spd"
+        ],
+        "skills": [
+          "报复",
+          "闪光冲击",
+          "后发制人",
+          "地刺"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "音速犬火光队",
+        "nature": "温顺",
+        "plus": "spd",
+        "minus": "def",
+        "adds": [
+          "atk",
+          "hp",
+          "spd"
+        ],
+        "skills": [
+          "闪光冲击",
+          "地刺",
+          "遁地",
+          "恐吓"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "烈火燎原队",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "hp",
+          "spd"
+        ],
+        "skills": [
+          "地刺",
+          "潮汐",
+          "冰雹",
+          "闪光冲击"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "月亮坨毒队",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "hp",
+          "spd"
+        ],
+        "skills": [
+          "恐吓",
+          "地刺",
+          "壁垒",
+          "闪光冲击"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "幻系星陨队",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "hp",
+          "spd"
+        ],
+        "skills": [
+          "地刺",
+          "冥想",
+          "闪光冲击",
+          "空间压迫"
+        ]
+      }
+    ]
+  },
+  "kukuguo": {
+    "key": "kukuguo",
+    "name": "哭哭菇",
+    "final": "哭哭菇",
+    "slug": "kukugu",
+    "no": 128,
+    "stats": {
+      "hp": 74,
+      "atk": 38,
+      "spa": 41,
+      "def": 30,
+      "spd": 60,
+      "spe": 36
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "哭哭菇",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "多维击打",
+          "错乱",
+          "防御",
+          "酶浓度调整"
+        ]
+      }
+    ]
+  },
+  "kula": {
+    "key": "kula",
+    "name": "酷拉",
+    "final": "酷拉",
+    "slug": "kula",
+    "no": 206,
+    "stats": {
+      "hp": 83,
+      "atk": 100,
+      "spa": 100,
+      "def": 78,
+      "spd": 97,
+      "spe": 125
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "爵士鹿电队",
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "电弧",
+          "影袭",
+          "增程电池",
+          "防御"
+        ]
+      }
+    ]
+  },
+  "lcaojingling": {
+    "key": "lcaojingling",
+    "name": "绿草精灵",
+    "final": "魔草巫灵",
+    "slug": "mocaowuling",
+    "no": 94,
+    "stats": {
+      "hp": 109,
+      "atk": 48,
+      "spa": 120,
+      "def": 115,
+      "spd": 147,
+      "spe": 90
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "幻系星陨队",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "def",
+          "hp",
+          "spd"
+        ],
+        "skills": [
+          "酶浓度调整",
+          "移花接木",
+          "星轨裂变",
+          "坍缩"
+        ]
+      }
+    ]
+  },
+  "leishenzhizi": {
+    "key": "leishenzhizi",
+    "name": "雷神之子",
+    "final": "雷神之子",
+    "slug": "leishenzhizi",
+    "no": 389,
+    "stats": {
+      "hp": 90,
+      "atk": 110,
+      "spa": 110,
+      "def": 112,
+      "spd": 93,
+      "spe": 120
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "雷神之子",
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "电弧",
+          "交叉闪电",
+          "防御",
+          "增程电池"
+        ]
+      }
+    ]
+  },
+  "liangfengwan": {
+    "key": "liangfengwan",
+    "name": "测风蝉",
+    "final": "测风蝉",
+    "slug": "cefengchan",
+    "no": 458,
+    "stats": {
+      "hp": 107,
+      "atk": 105,
+      "spa": 103,
+      "def": 123,
+      "spd": 90,
+      "spe": 120
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "测风蝉",
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "齿轮切开",
+          "电弧",
+          "防御",
+          "能量守恒"
+        ]
+      }
+    ]
+  },
+  "liao": {
+    "key": "liao",
+    "name": "里奥",
+    "final": "圣羽翼王",
+    "slug": "shengyuyiwang",
+    "no": 152,
+    "stats": {
+      "hp": 132,
+      "atk": 109,
+      "spa": 109,
+      "def": 128,
+      "spd": 83,
+      "spe": 125
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "圣羽翼王",
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "水刃",
+          "水炮",
+          "防御",
+          "羽化加速"
+        ]
+      }
+    ]
+  },
+  "liaoyazhu": {
+    "key": "liaoyazhu",
+    "name": "獠牙猪",
+    "final": "獠牙猪",
+    "slug": "liaoyazhu",
+    "no": 138,
+    "stats": {
+      "hp": 123,
+      "atk": 119,
+      "spa": 41,
+      "def": 110,
+      "spd": 101,
+      "spe": 85
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "伊兰亚龙队",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "def",
+          "hp"
+        ],
+        "skills": [
+          "地刺",
+          "惊吓盒子",
+          "冰雹",
+          "防御"
+        ]
+      }
+    ]
+  },
+  "lidengyu": {
+    "key": "lidengyu",
+    "name": "利灯鱼",
+    "final": "利灯鱼",
+    "slug": "lidengyu",
+    "no": 321,
+    "stats": {
+      "hp": 128,
+      "atk": 68,
+      "spa": 138,
+      "def": 71,
+      "spd": 116,
+      "spe": 105
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "利灯鱼",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "落雷",
+          "双联脉冲",
+          "防御",
+          "加大功率"
+        ]
+      }
+    ]
+  },
+  "liduxiuluo": {
+    "key": "liduxiuluo",
+    "name": "厉毒修萝",
+    "final": "厉毒修萝",
+    "slug": "lihaixiuluo",
+    "no": 292,
+    "stats": {
+      "hp": 84,
+      "atk": 80,
+      "spa": 21,
+      "def": 101,
+      "spd": 74,
+      "spe": 135
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "月亮坨毒队",
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "趁火打劫",
+          "三连破",
+          "种皮爆裂",
+          "防御"
+        ]
+      }
+    ]
+  },
+  "liehuoshouhu": {
+    "key": "liehuoshouhu",
+    "name": "烈火守护",
+    "final": "烈火守护",
+    "slug": "liehuoshouhu",
+    "no": 218,
+    "stats": {
+      "hp": 105,
+      "atk": 117,
+      "spa": 49,
+      "def": 135,
+      "spd": 93,
+      "spe": 65
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "烈火燎原队",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "def",
+          "spd"
+        ],
+        "skills": [
+          "双响炮",
+          "防御",
+          "先发制人",
+          "反击拳"
+        ]
+      }
+    ]
+  },
+  "lifangren": {
+    "key": "lifangren",
+    "name": "立方人",
+    "final": "立方人",
+    "slug": "lifangren",
+    "no": 265,
+    "stats": {
+      "hp": 103,
+      "atk": 135,
+      "spa": 54,
+      "def": 127,
+      "spd": 101,
+      "spe": 85
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "立方人",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "电弧",
+          "齿轮扭矩",
+          "轴承支撑",
+          "防御"
+        ]
+      }
+    ]
+  },
+  "lilayao": {
+    "key": "lilayao",
+    "name": "里拉鳐",
+    "final": "里拉鳐",
+    "slug": "lilayao",
+    "no": 219,
+    "stats": {
+      "hp": 118,
+      "atk": 82,
+      "spa": 89,
+      "def": 103,
+      "spd": 147,
+      "spe": 105
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "里拉鳐",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "大爆炸",
+          "水波术",
+          "防御",
+          "潮汐"
+        ]
+      }
+    ]
+  },
+  "liulangshu": {
+    "key": "liulangshu",
+    "name": "流浪鼠",
+    "final": "流浪鼠",
+    "slug": "liulangshu",
+    "no": 194,
+    "stats": {
+      "hp": 103,
+      "atk": 46,
+      "spa": 116,
+      "def": 92,
+      "spd": 122,
+      "spe": 115
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "流浪鼠",
+        "nature": "胆小",
+        "plus": "spe",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "泥浆",
+          "倾泻",
+          "防御",
+          "虫结阵"
+        ]
+      }
+    ]
+  },
+  "liumingkandela": {
+    "key": "liumingkandela",
+    "name": "流明坎德拉",
+    "final": "流明坎德拉",
+    "slug": "liumingkandela",
+    "no": 433,
+    "stats": {
+      "hp": 121,
+      "atk": 96,
+      "spa": 104,
+      "def": 108,
+      "spd": 123,
+      "spe": 105
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "流明坎德拉",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "火焰切割",
+          "闪光冲击",
+          "火焰护盾",
+          "防御"
+        ]
+      }
+    ]
+  },
+  "lixinwuzhe": {
+    "key": "lixinwuzhe",
+    "name": "离心舞者",
+    "final": "离心舞者",
+    "slug": "lixinwuzhe",
+    "no": 421,
+    "stats": {
+      "hp": 114,
+      "atk": 50,
+      "spa": 110,
+      "def": 77,
+      "spd": 120,
+      "spe": 125
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "离心舞者",
+        "nature": "胆小",
+        "plus": "spe",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "多维击打",
+          "大爆炸",
+          "轴承支撑",
+          "防御"
+        ]
+      }
+    ]
+  },
+  "longxipuer": {
+    "key": "longxipuer",
+    "name": "龙息帕尔",
+    "final": "龙息帕尔",
+    "slug": "longxipaer",
+    "no": 295,
+    "stats": {
+      "hp": 130,
+      "atk": 127,
+      "spa": 57,
+      "def": 131,
+      "spd": 87,
+      "spe": 100
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "雪影多核队",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "防御",
+          "恶意逃离",
+          "火云车",
+          "暗突袭"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "愿力帕尔队",
+        "nature": "勇敢",
+        "plus": "atk",
+        "minus": "spe",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "力量增效",
+          "隼鳞",
+          "防御",
+          "火云车"
+        ]
+      }
+    ]
+  },
+  "longyu": {
+    "key": "longyu",
+    "name": "龙鱼",
+    "final": "龙鱼",
+    "slug": "yulong",
+    "no": 241,
+    "stats": {
+      "hp": 89,
+      "atk": 103,
+      "spa": 109,
+      "def": 100,
+      "spd": 104,
+      "spe": 135
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "龙鱼",
+        "nature": "胆小",
+        "plus": "spe",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "水刃",
+          "水炮",
+          "防御",
+          "龙吟"
+        ]
+      }
+    ]
+  },
+  "luomxingtu": {
+    "key": "luomxingtu",
+    "name": "落陨星兔",
+    "final": "落陨星兔",
+    "slug": "luoyunxingtu",
+    "no": 337,
+    "stats": {
+      "hp": 93,
+      "atk": 61,
+      "spa": 125,
+      "def": 87,
+      "spd": 141,
+      "spe": 130
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "幽翼多核队",
+        "nature": "胆小",
+        "plus": "spe",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "防御",
+          "灵光",
+          "魔法增效",
+          "大爆炸"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "巨角蛛多核队",
+        "nature": "胆小",
+        "plus": "spe",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "防御",
+          "魔法增效",
+          "大爆炸",
+          "灵光"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "幻系星陨队",
+        "nature": "聪明",
+        "plus": "spa",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "防御",
+          "魔法增效",
+          "多维击打",
+          "大爆炸"
+        ]
+      }
+    ]
+  },
+  "lversongshu": {
+    "key": "lversongshu",
+    "name": "绿耳松鼠",
+    "final": "蹦床松鼠",
+    "slug": "bengchuangsongshu",
+    "no": 51,
+    "stats": {
+      "hp": 114,
+      "atk": 84,
+      "spa": 79,
+      "def": 111,
+      "spd": 87,
+      "spe": 80
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "水萌强化队",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "防御",
+          "热身运动",
+          "落石",
+          "追打"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "雷暴多核队",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "def",
+          "hp",
+          "spd"
+        ],
+        "skills": [
+          "防御",
+          "落石",
+          "热身运动",
+          "追打"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "翼系迅捷队",
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "防御",
+          "休息回复",
+          "追打",
+          "热身运动"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "控能夜枭队",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "def",
+          "hp",
+          "spd"
+        ],
+        "skills": [
+          "落石",
+          "有效预防",
+          "追打",
+          "热身运动"
+        ]
+      }
+    ]
+  },
+  "manweishou": {
+    "key": "manweishou",
+    "name": "鳗尾兽",
+    "final": "鳗尾兽",
+    "slug": "manweishou",
+    "no": 202,
+    "stats": {
+      "hp": 290,
+      "atk": 91,
+      "spa": 91,
+      "def": 138,
+      "spd": 113,
+      "spe": 65
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "巨角蛛多核队",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "def",
+          "hp",
+          "spd"
+        ],
+        "skills": [
+          "聚盐",
+          "酶浓度调整",
+          "地刺",
+          "岩土暴击"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "月亮坨毒队",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "def",
+          "hp",
+          "spd"
+        ],
+        "skills": [
+          "岩土暴击",
+          "聚盐",
+          "酶浓度调整",
+          "地刺"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "沙暴棋绮后队",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "atk",
+          "def",
+          "hp"
+        ],
+        "skills": [
+          "防御",
+          "聚盐",
+          "泥浆",
+          "跺地"
+        ]
+      }
+    ]
+  },
+  "maomao": {
+    "key": "maomao",
+    "name": "毛毛",
+    "final": "化蝶（平常的样子）",
+    "slug": "maomao",
+    "no": 32,
+    "stats": {
+      "hp": 32,
+      "atk": 28,
+      "spa": 28,
+      "def": 40,
+      "spd": 40,
+      "spe": 60
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "毛毛",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "破罐破摔",
+          "爆米花爆破",
+          "防御",
+          "甜心续航"
+        ]
+      }
+    ]
+  },
+  "mengxiangsan": {
+    "key": "mengxiangsan",
+    "name": "梦想三三",
+    "final": "梦想三三",
+    "slug": "qimengmi",
+    "no": 200,
+    "stats": {
+      "hp": 81,
+      "atk": 117,
+      "spa": 107,
+      "def": 113,
+      "spd": 113,
+      "spe": 110
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "三三萌化队",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "甜心续航",
+          "撒娇",
+          "赤子之心",
+          "电磁偏转"
+        ]
+      }
+    ]
+  },
+  "mengxingchong": {
+    "key": "mengxingchong",
+    "name": "陨星虫",
+    "final": "陨星虫",
+    "slug": "yunxingchong",
+    "no": 319,
+    "stats": {
+      "hp": 81,
+      "atk": 78,
+      "spa": 78,
+      "def": 76,
+      "spd": 96,
+      "spe": 100
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "蜂后虫群队",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "虫群",
+          "飞断",
+          "虫结阵",
+          "虫群过境"
+        ]
+      }
+    ]
+  },
+  "mengyou": {
+    "key": "mengyou",
+    "name": "梦游",
+    "final": "梦悠悠（穿星星睡衣的样子）",
+    "slug": "menhyou",
+    "no": 57,
+    "stats": {
+      "hp": 90,
+      "atk": 52,
+      "spa": 125,
+      "def": 60,
+      "spd": 74,
+      "spe": 92
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "梦游",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "破罐破摔",
+          "灵光",
+          "防御",
+          "降灵"
+        ]
+      }
+    ]
+  },
+  "miaomiao": {
+    "key": "miaomiao",
+    "name": "喵喵",
+    "final": "魔力猫",
+    "slug": "molimiao",
+    "no": 4,
+    "stats": {
+      "hp": 108,
+      "atk": 109,
+      "spa": 109,
+      "def": 81,
+      "spd": 151,
+      "spe": 55
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "音速犬火光队",
+        "nature": "踏实",
+        "plus": "hp",
+        "minus": "spe",
+        "adds": [
+          "def",
+          "hp",
+          "spd"
+        ],
+        "skills": [
+          "移花接木",
+          "酶浓度调整",
+          "藤绞",
+          "光能聚集"
+        ]
+      }
+    ]
+  },
+  "mimixiangguai": {
+    "key": "mimixiangguai",
+    "name": "迷迷箱怪",
+    "final": "迷迷箱怪",
+    "slug": "mimixiangguai",
+    "no": 211,
+    "stats": {
+      "hp": 138,
+      "atk": 129,
+      "spa": 129,
+      "def": 153,
+      "spd": 153,
+      "spe": 80
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "迷迷箱怪",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "齿轮切开",
+          "错乱",
+          "防御",
+          "能量守恒"
+        ]
+      }
+    ]
+  },
+  "mojuanniao": {
+    "key": "mojuanniao",
+    "name": "魔眷鸟",
+    "final": "魔眷鸟",
+    "slug": "mojuanniao",
+    "no": 104,
+    "stats": {
+      "hp": 87,
+      "atk": 106,
+      "spa": 29,
+      "def": 94,
+      "spd": 88,
+      "spe": 135
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "三三萌化队",
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "羽化加速",
+          "疾风刺",
+          "甜心续航",
+          "月光合奏"
+        ]
+      }
+    ]
+  },
+  "nihiyaya": {
+    "key": "nihiyaya",
+    "name": "泥吼牙",
+    "final": "泥吼牙",
+    "slug": "nihouya",
+    "no": 288,
+    "stats": {
+      "hp": 124,
+      "atk": 112,
+      "spa": 41,
+      "def": 109,
+      "spd": 88,
+      "spe": 95
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "泥吼牙",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "地刺",
+          "暗突袭",
+          "防御",
+          "羽化加速"
+        ]
+      }
+    ]
+  },
+  "numengcat": {
+    "key": "numengcat",
+    "name": "怒目怂猫",
+    "final": "怒目怂猫",
+    "slug": "numusongmao",
+    "no": 164,
+    "stats": {
+      "hp": 92,
+      "atk": 132,
+      "spa": 126,
+      "def": 111,
+      "spd": 95,
+      "spe": 95
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "沙暴棋绮后队",
+        "nature": "稳重",
+        "plus": "def",
+        "minus": "atk",
+        "adds": [
+          "atk",
+          "def",
+          "hp"
+        ],
+        "skills": [
+          "截拳",
+          "技巧打击",
+          "防御",
+          "地刺"
+        ]
+      }
+    ]
+  },
+  "paipaiozhao": {
+    "key": "paipaiozhao",
+    "name": "徘徊爪爪",
+    "final": "徘徊爪爪",
+    "slug": "maolaoye",
+    "no": 424,
+    "stats": {
+      "hp": 95,
+      "atk": 78,
+      "spa": 14,
+      "def": 109,
+      "spd": 95,
+      "spe": 125
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "徘徊爪爪",
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "暗突袭",
+          "爆米花爆破",
+          "防御",
+          "毒孢子"
+        ]
+      }
+    ]
+  },
+  "paomihua": {
+    "key": "paomihua",
+    "name": "炮米花",
+    "final": "炮米花",
+    "slug": "baomihua",
+    "no": 426,
+    "stats": {
+      "hp": 115,
+      "atk": 99,
+      "spa": 100,
+      "def": 110,
+      "spd": 110,
+      "spe": 75
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "炮米花",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "龙炮",
+          "高温回火",
+          "防御",
+          "花炮"
+        ]
+      }
+    ]
+  },
+  "papasika": {
+    "key": "papasika",
+    "name": "帕帕斯卡",
+    "final": "帕帕斯卡",
+    "slug": "papasika",
+    "no": 262,
+    "stats": {
+      "hp": 110,
+      "atk": 68,
+      "spa": 10,
+      "def": 99,
+      "spd": 84,
+      "spe": 100
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "幽翼多核队",
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "倾泻",
+          "齿轮扭矩",
+          "防御",
+          "电弧"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "伊兰亚龙队",
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "齿轮扭矩",
+          "轴承支撑",
+          "俯冲猛击",
+          "倾泻"
+        ]
+      }
+    ]
+  },
+  "pilididi": {
+    "key": "pilididi",
+    "name": "霹雳迪迪",
+    "final": "霹雳迪迪",
+    "slug": "pilididi",
+    "no": 370,
+    "stats": {
+      "hp": 104,
+      "atk": 119,
+      "spa": 139,
+      "def": 65,
+      "spd": 133,
+      "spe": 130
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "霹雳迪迪",
+        "nature": "胆小",
+        "plus": "spe",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "落雷",
+          "双联脉冲",
+          "防御",
+          "增程电池"
+        ]
+      }
+    ]
+  },
+  "pipaniao": {
+    "key": "pipaniao",
+    "name": "噼啪鸟",
+    "final": "噼啪鸟",
+    "slug": "pipaniao",
+    "no": 272,
+    "stats": {
+      "hp": 78,
+      "atk": 116,
+      "spa": 109,
+      "def": 85,
+      "spd": 85,
+      "spe": 145
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "噼啪鸟",
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "电弧",
+          "回旋风暴",
+          "轴承支撑",
+          "防御"
+        ]
+      }
+    ]
+  },
+  "poeryou": {
+    "key": "poeryou",
+    "name": "珀尔鼬",
+    "final": "珀尔鼬",
+    "slug": "boeryou",
+    "no": 411,
+    "stats": {
+      "hp": 117,
+      "atk": 51,
+      "spa": 105,
+      "def": 69,
+      "spd": 117,
+      "spe": 100
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "珀尔鼬",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "破罐破摔",
+          "腐蚀酸液",
+          "防御",
+          "毒孢子"
+        ]
+      }
+    ]
+  },
+  "pugongying": {
+    "key": "pugongying",
+    "name": "蒲公英",
+    "final": "蒲公英娃娃",
+    "slug": "pugongyingwawa",
+    "no": 70,
+    "stats": {
+      "hp": 111,
+      "atk": 123,
+      "spa": 117,
+      "def": 129,
+      "spd": 97,
+      "spe": 65
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "蒲公英娃娃",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "月光合奏",
+          "光能聚集",
+          "防御",
+          "反弹"
+        ]
+      }
+    ]
+  },
+  "qieguangwen": {
+    "key": "qieguangwen",
+    "name": "窃光蚊",
+    "final": "窃光蚊",
+    "slug": "qieguangwen",
+    "no": 324,
+    "stats": {
+      "hp": 93,
+      "atk": 113,
+      "spa": 113,
+      "def": 71,
+      "spd": 125,
+      "spe": 115
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "窃光蚊",
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "虫群过境",
+          "虫击",
+          "防御",
+          "恶意逃离"
+        ]
+      }
+    ]
+  },
+  "qilicao": {
+    "key": "qilicao",
+    "name": "奇丽草",
+    "final": "奇丽花",
+    "slug": "qilihua",
+    "no": 43,
+    "stats": {
+      "hp": 112,
+      "atk": 115,
+      "spa": 115,
+      "def": 121,
+      "spd": 95,
+      "spe": 80
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "雪影多核队",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "def",
+          "hp",
+          "spd"
+        ],
+        "skills": [
+          "纤维化",
+          "光能聚集",
+          "叶绿光束",
+          "花炮"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "雷暴多核队",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "def",
+          "hp",
+          "spd"
+        ],
+        "skills": [
+          "孢子",
+          "光能聚集",
+          "纤维化",
+          "花炮"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "烈火燎原队",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "def",
+          "hp",
+          "spd"
+        ],
+        "skills": [
+          "花炮",
+          "光能聚集",
+          "纤维化",
+          "叶绿光束"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "控能夜枭队",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "atk",
+          "hp",
+          "spd"
+        ],
+        "skills": [
+          "纤维化",
+          "光能聚集",
+          "叶绿光束",
+          "花炮"
+        ]
+      }
+    ]
+  },
+  "qiqihou": {
+    "key": "qiqihou",
+    "name": "棋绮后",
+    "final": "棋绮后",
+    "slug": "qiqihou",
+    "no": 192,
+    "stats": {
+      "hp": 93,
+      "atk": 84,
+      "spa": 84,
+      "def": 82,
+      "spd": 75,
+      "spe": 90
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "沙暴棋绮后队",
+        "nature": "大胆",
+        "plus": "atk",
+        "minus": "def",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "防御",
+          "岩脉崩毁",
+          "听桥"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "沙暴棋绮后队",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "影袭",
+          "听桥",
+          "岩脉崩毁",
+          "力量增效"
+        ]
+      }
+    ]
+  },
+  "qiuka": {
+    "key": "qiuka",
+    "name": "裘卡",
+    "final": "裘卡",
+    "slug": "qiuka",
+    "no": 248,
+    "stats": {
+      "hp": 73,
+      "atk": 93,
+      "spa": 83,
+      "def": 65,
+      "spd": 81,
+      "spe": 125
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "月亮坨毒队",
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "毒囊",
+          "防御",
+          "毒孢子",
+          "毒液渗透"
+        ]
+      }
+    ]
+  },
+  "quanzhangv": {
+    "key": "quanzhangv",
+    "name": "权杖-V",
+    "final": "权杖-V",
+    "slug": "quanzhagn2",
+    "no": 146,
+    "stats": {
+      "hp": 103,
+      "atk": 105,
+      "spa": 97,
+      "def": 136,
+      "spd": 136,
+      "spe": 75
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "权杖-V",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "打雪仗",
+          "钢铁洪流",
+          "轴承支撑",
+          "防御"
+        ]
+      }
+    ]
+  },
+  "ranxinchong": {
+    "key": "ranxinchong",
+    "name": "燃薪虫",
+    "final": "燃薪虫",
+    "slug": "ranxinchong",
+    "no": 326,
+    "stats": {
+      "hp": 135,
+      "atk": 120,
+      "spa": 48,
+      "def": 103,
+      "spd": 73,
+      "spe": 100
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "烈火燎原队",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "引燃",
+          "倾泻",
+          "高温回火",
+          "火焰护盾"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "愿力帕尔队",
+        "nature": "大胆",
+        "plus": "atk",
+        "minus": "def",
+        "adds": [
+          "def",
+          "hp",
+          "spd"
+        ],
+        "skills": [
+          "高温回火",
+          "引燃",
+          "火焰护盾",
+          "倾泻"
+        ]
+      }
+    ]
+  },
+  "retuantuan": {
+    "key": "retuantuan",
+    "name": "圣凯布米龙",
+    "final": "圣凯布米龙",
+    "slug": "shengkaibumilong",
+    "no": 451,
+    "stats": {
+      "hp": 79,
+      "atk": 116,
+      "spa": 29,
+      "def": 120,
+      "spd": 120,
+      "spe": 105
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "圣凯布米龙",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "虫群过境",
+          "火焰切割",
+          "防御",
+          "虫群智慧"
+        ]
+      }
+    ]
+  },
+  "rongguangyouyou": {
+    "key": "rongguangyouyou",
+    "name": "绒光优优",
+    "final": "绒光优优",
+    "slug": "rongguangyouyou",
+    "no": 271,
+    "stats": {
+      "hp": 101,
+      "atk": 43,
+      "spa": 111,
+      "def": 105,
+      "spd": 130,
+      "spe": 115
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "绒光优优",
+        "nature": "胆小",
+        "plus": "spe",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "泥浆",
+          "闪光",
+          "防御",
+          "遁地"
+        ]
+      }
+    ]
+  },
+  "rongxianzi": {
+    "key": "rongxianzi",
+    "name": "绒仙子",
+    "final": "绒仙子",
+    "slug": "rongxianzi",
+    "no": 309,
+    "stats": {
+      "hp": 96,
+      "atk": 101,
+      "spa": 104,
+      "def": 81,
+      "spd": 133,
+      "spe": 115
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "绒仙子",
+        "nature": "胆小",
+        "plus": "spe",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "飞断",
+          "扇风",
+          "虫结阵",
+          "防御"
+        ]
+      }
+    ]
+  },
+  "rongyanbudding": {
+    "key": "rongyanbudding",
+    "name": "熔岩布丁",
+    "final": "熔岩布丁",
+    "slug": "rongyanbuding",
+    "no": 316,
+    "stats": {
+      "hp": 128,
+      "atk": 87,
+      "spa": 33,
+      "def": 112,
+      "spd": 84,
+      "spe": 120
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "爵士鹿电队",
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "水刃",
+          "高温回火",
+          "超级糖果",
+          "防御"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "独角兽接力队",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "火焰护盾",
+          "超级糖果",
+          "水刃",
+          "火焰切割"
+        ]
+      }
+    ]
+  },
+  "senkindou": {
+    "key": "senkindou",
+    "name": "森巨人",
+    "final": "森巨人",
+    "slug": "senjuren",
+    "no": 386,
+    "stats": {
+      "hp": 144,
+      "atk": 155,
+      "spa": 70,
+      "def": 132,
+      "spd": 88,
+      "spe": 70
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "森巨人",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "暗突袭",
+          "抽枝",
+          "酶浓度调整",
+          "防御"
+        ]
+      }
+    ]
+  },
+  "shandianmanyu": {
+    "key": "shandianmanyu",
+    "name": "闪电鳗鱼",
+    "final": "闪电鳗鱼",
+    "slug": "shandianmanyu",
+    "no": 243,
+    "stats": {
+      "hp": 85,
+      "atk": 115,
+      "spa": 115,
+      "def": 104,
+      "spd": 112,
+      "spe": 115
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "多核拼好队",
+        "nature": "胆小",
+        "plus": "spe",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "强制重启",
+          "雷暴",
+          "泡沫幻影",
+          "水光冲击"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "雷暴多核队",
+        "nature": "聪明",
+        "plus": "spa",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "雷暴",
+          "双联脉冲",
+          "泡沫幻影",
+          "水光冲击"
+        ]
+      }
+    ]
+  },
+  "shanganwa": {
+    "key": "shanganwa",
+    "name": "上岸蛙",
+    "final": "上岸蛙",
+    "slug": "shanganwa",
+    "no": 339,
+    "stats": {
+      "hp": 114,
+      "atk": 106,
+      "spa": 44,
+      "def": 101,
+      "spd": 69,
+      "spe": 120
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "上岸蛙",
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "地刺",
+          "偷师",
+          "防御",
+          "星轨裂变"
+        ]
+      }
+    ]
+  },
+  "shengbotita": {
+    "key": "shengbotita",
+    "name": "声波缇塔",
+    "final": "声波缇塔",
+    "slug": "shengbotita",
+    "no": 230,
+    "stats": {
+      "hp": 92,
+      "atk": 124,
+      "spa": 48,
+      "def": 122,
+      "spd": 92,
+      "spe": 90
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "声波缇塔",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "地刺",
+          "齿轮切开",
+          "轴承支撑",
+          "防御"
+        ]
+      }
+    ]
+  },
+  "shengdaitiantian": {
+    "key": "shengdaitiantian",
+    "name": "圣代甜甜",
+    "final": "圣代甜甜",
+    "slug": "shuangqiudingding",
+    "no": 236,
+    "stats": {
+      "hp": 119,
+      "atk": 112,
+      "spa": 119,
+      "def": 70,
+      "spd": 92,
+      "spe": 100
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "圣代甜甜",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "冰雹",
+          "惊吓盒子",
+          "防御",
+          "冰点"
+        ]
+      }
+    ]
+  },
+  "shengjiajishi": {
+    "key": "shengjiajishi",
+    "name": "圣剑-X",
+    "final": "圣剑-X",
+    "slug": "shengjianx",
+    "no": 286,
+    "stats": {
+      "hp": 174,
+      "atk": 144,
+      "spa": 139,
+      "def": 173,
+      "spd": 173,
+      "spe": 65
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "圣剑骑士队",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "def",
+          "hp"
+        ],
+        "skills": [
+          "齿轮切开",
+          "鸣沙陷阱",
+          "地陷",
+          "轴承支撑"
+        ]
+      }
+    ]
+  },
+  "shengjianshicheng": {
+    "key": "shengjianshicheng",
+    "name": "圣剑侍从",
+    "final": "圣剑侍从",
+    "slug": "shengjianshicong",
+    "no": 285,
+    "stats": {
+      "hp": 139,
+      "atk": 116,
+      "spa": 111,
+      "def": 139,
+      "spd": 139,
+      "spe": 52
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "圣剑侍从",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "齿轮切开",
+          "鸣沙陷阱",
+          "轴承支撑",
+          "防御"
+        ]
+      }
+    ]
+  },
+  "shenlanjing": {
+    "key": "shenlanjing",
+    "name": "深蓝鲸",
+    "final": "深蓝鲸",
+    "slug": "shenlanjing",
+    "no": 273,
+    "stats": {
+      "hp": 137,
+      "atk": 44,
+      "spa": 121,
+      "def": 125,
+      "spd": 141,
+      "spe": 50
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "深蓝鲸",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "水炮",
+          "气泡",
+          "防御",
+          "潮汐"
+        ]
+      }
+    ]
+  },
+  "shenshiji": {
+    "key": "shenshiji",
+    "name": "绅士鸡",
+    "final": "绅士鸡",
+    "slug": "shenshiji",
+    "no": 268,
+    "stats": {
+      "hp": 112,
+      "atk": 120,
+      "spa": 120,
+      "def": 102,
+      "spd": 87,
+      "spe": 110
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "雷暴多核队",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "火焰切割",
+          "焚烧烙印",
+          "截拳",
+          "防御"
+        ]
+      }
+    ]
+  },
+  "shenyuanwa": {
+    "key": "shenyuanwa",
+    "name": "深渊蛙",
+    "final": "深渊蛙",
+    "slug": "shenyuanwa",
+    "no": 429,
+    "stats": {
+      "hp": 113,
+      "atk": 130,
+      "spa": 51,
+      "def": 106,
+      "spd": 78,
+      "spe": 110
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "深渊蛙",
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "水刃",
+          "影袭",
+          "防御",
+          "力量增效"
+        ]
+      }
+    ]
+  },
+  "shiboluo": {
+    "key": "shiboluo",
+    "name": "嗜波螺",
+    "final": "嗜波螺",
+    "slug": "shiboluo",
+    "no": 173,
+    "stats": {
+      "hp": 112,
+      "atk": 98,
+      "spa": 98,
+      "def": 146,
+      "spd": 110,
+      "spe": 70
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "冰系冻结队",
+        "nature": "平和",
+        "plus": "hp",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "spa",
+          "spd"
+        ],
+        "skills": [
+          "气泡",
+          "陨石",
+          "水环",
+          "遁地"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "恶魔狼献祭队",
+        "nature": "平和",
+        "plus": "hp",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "spa",
+          "spd"
+        ],
+        "skills": [
+          "硬化",
+          "气泡",
+          "水环",
+          "抛石"
+        ]
+      }
+    ]
+  },
+  "shichengrong": {
+    "key": "shichengrong",
+    "name": "捕尘长绒",
+    "final": "捕尘长绒",
+    "slug": "buchenchangrong",
+    "no": 297,
+    "stats": {
+      "hp": 106,
+      "atk": 100,
+      "spa": 34,
+      "def": 116,
+      "spd": 99,
+      "spe": 110
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "捕尘长绒",
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "地刺",
+          "虫群过境",
+          "虫结阵",
+          "防御"
+        ]
+      }
+    ]
+  },
+  "shifuxi": {
+    "key": "shifuxi",
+    "name": "石肤蜥",
+    "final": "石冠王蜥",
+    "slug": "shihuacixiyi",
+    "no": 26,
+    "stats": {
+      "hp": 115,
+      "atk": 101,
+      "spa": 100,
+      "def": 120,
+      "spd": 84,
+      "spe": 95
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "石冠王蜥",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "地刺",
+          "地陷",
+          "防御",
+          "遁地"
+        ]
+      }
+    ]
+  },
+  "shishi": {
+    "key": "shishi",
+    "name": "石石",
+    "final": "巨灵石",
+    "slug": "julingshi",
+    "no": 112,
+    "stats": {
+      "hp": 95,
+      "atk": 99,
+      "spa": 99,
+      "def": 126,
+      "spd": 70,
+      "spe": 95
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "沙暴棋绮后队",
+        "nature": "踏实",
+        "plus": "hp",
+        "minus": "spe",
+        "adds": [
+          "def",
+          "hp",
+          "spd"
+        ],
+        "skills": [
+          "沙涌",
+          "瞬间零度",
+          "鬼火",
+          "恶作剧"
+        ]
+      }
+    ]
+  },
+  "shouhualei": {
+    "key": "shouhualei",
+    "name": "兽花蕾",
+    "final": "兽花蕾",
+    "slug": "shouhualei",
+    "no": 59,
+    "stats": {
+      "hp": 70,
+      "atk": 79,
+      "spa": 82,
+      "def": 70,
+      "spd": 97,
+      "spe": 115
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "兽花蕾",
+        "nature": "胆小",
+        "plus": "spe",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "折射",
+          "扇风",
+          "防御",
+          "移花接木"
+        ]
+      }
+    ]
+  },
+  "shuaishuaimoou": {
+    "key": "shuaishuaimoou",
+    "name": "帅帅魔偶",
+    "final": "帅帅魔偶",
+    "slug": "shuaishuaimoou",
+    "no": 374,
+    "stats": {
+      "hp": 97,
+      "atk": 104,
+      "spa": 111,
+      "def": 86,
+      "spd": 133,
+      "spe": 105
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "帅帅魔偶",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "电弧",
+          "偷师",
+          "防御"
+        ]
+      }
+    ]
+  },
+  "shuilanlan": {
+    "key": "shuilanlan",
+    "name": "水蓝蓝",
+    "final": "水灵",
+    "slug": "shuiling",
+    "no": 10,
+    "stats": {
+      "hp": 125,
+      "atk": 58,
+      "spa": 127,
+      "def": 94,
+      "spd": 132,
+      "spe": 85
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "水萌强化队",
+        "nature": "聪明",
+        "plus": "spa",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "水泡盾",
+          "水炮",
+          "水波术",
+          "寒风吹"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "幻系星陨队",
+        "nature": "聪明",
+        "plus": "spa",
+        "minus": "atk",
+        "adds": [
+          "def",
+          "hp",
+          "spa"
+        ],
+        "skills": [
+          "潮汐",
+          "多维击打",
+          "水炮",
+          "寒风吹"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "愿力帕尔队",
+        "nature": "聪明",
+        "plus": "spa",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "洗礼",
+          "潮汐",
+          "水炮",
+          "天洪"
+        ]
+      }
+    ]
+  },
+  "shuilingxueyingwawa": {
+    "key": "shuilingxueyingwawa",
+    "name": "睡铃雪影娃娃",
+    "final": "睡铃雪影娃娃",
+    "slug": "xueyingwawachunri",
+    "no": 440,
+    "stats": {
+      "hp": 116,
+      "atk": 42,
+      "spa": 104,
+      "def": 85,
+      "spd": 116,
+      "spe": 100
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "睡铃雪影娃娃",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "打雪仗",
+          "破罐破摔",
+          "酶浓度调整",
+          "防御"
+        ]
+      }
+    ]
+  },
+  "wewanchong": {
+    "key": "wewanchong",
+    "name": "朽化虫皇",
+    "final": "朽化虫皇",
+    "slug": "weiwanchong",
+    "no": 454,
+    "stats": {
+      "hp": 86,
+      "atk": 102,
+      "spa": 111,
+      "def": 68,
+      "spd": 100,
+      "spe": 100
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "未完虫",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "虫群过境",
+          "惊吓盒子",
+          "防御",
+          "恶意逃离"
+        ]
+      }
+    ]
+  },
+  "wulata": {
+    "key": "wulata",
+    "name": "乌拉塔",
+    "final": "乌拉塔",
+    "slug": "wulata",
+    "no": 260,
+    "stats": {
+      "hp": 134,
+      "atk": 158,
+      "spa": 82,
+      "def": 116,
+      "spd": 70,
+      "spe": 55
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "乌拉塔",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "火焰切割",
+          "暗突袭",
+          "防御",
+          "恶意逃离"
+        ]
+      }
+    ]
+  },
+  "wuzheji": {
+    "key": "wuzheji",
+    "name": "武者鸡",
+    "final": "武者鸡",
+    "slug": "wuzheji",
+    "no": 269,
+    "stats": {
+      "hp": 116,
+      "atk": 137,
+      "spa": 66,
+      "def": 111,
+      "spd": 70,
+      "spe": 95
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "沙暴棋绮后队",
+        "nature": "莽撞",
+        "plus": "spe",
+        "minus": "spd",
+        "adds": [
+          "atk",
+          "def",
+          "hp"
+        ],
+        "skills": [
+          "闪燃",
+          "焚烧烙印",
+          "截拳",
+          "防御"
+        ]
+      }
+    ]
+  },
+  "xiaochougongjue": {
+    "key": "xiaochougongjue",
+    "name": "小丑公爵",
+    "final": "小丑公爵",
+    "slug": "xiaochougongjue",
+    "no": 364,
+    "stats": {
+      "hp": 111,
+      "atk": 145,
+      "spa": 147,
+      "def": 82,
+      "spd": 124,
+      "spe": 120
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "小丑公爵",
+        "nature": "胆小",
+        "plus": "spe",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "暗突袭",
+          "栽赃",
+          "防御",
+          "毒孢子"
+        ]
+      }
+    ]
+  },
+  "xiaohuandan": {
+    "key": "xiaohuandan",
+    "name": "黑手浣熊",
+    "final": "黑手浣熊",
+    "slug": "heishouhuanxiong",
+    "no": 460,
+    "stats": {
+      "hp": 97,
+      "atk": 116,
+      "spa": 110,
+      "def": 124,
+      "spd": 115,
+      "spe": 120
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "黑手浣熊",
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "趁火打劫",
+          "大爆炸",
+          "防御",
+          "恶意逃离"
+        ]
+      }
+    ]
+  },
+  "xiaojudy": {
+    "key": "xiaojudy",
+    "name": "小独角兽",
+    "final": "白金独角兽",
+    "slug": "baijindujiaoshou",
+    "no": 117,
+    "stats": {
+      "hp": 99,
+      "atk": 61,
+      "spa": 161,
+      "def": 77,
+      "spd": 92,
+      "spe": 105
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "独角兽接力队",
+        "nature": "聪明",
+        "plus": "spa",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "折射",
+          "气泡",
+          "阻断",
+          "防御"
+        ]
+      }
+    ]
+  },
+  "xiaolinggu": {
+    "key": "xiaolinggu",
+    "name": "小灵菇",
+    "final": "幻影灵菇",
+    "slug": "lunhuilinggu",
+    "no": 23,
+    "stats": {
+      "hp": 111,
+      "atk": 98,
+      "spa": 98,
+      "def": 103,
+      "spd": 136,
+      "spe": 75
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "冰系冻结队",
+        "nature": "胆小",
+        "plus": "spe",
+        "minus": "atk",
+        "adds": [
+          "def",
+          "hp",
+          "spd"
+        ],
+        "skills": [
+          "报复",
+          "惊吓盒子",
+          "酶浓度调整",
+          "抽枝"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "幽系控能队",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "def",
+          "hp",
+          "spd"
+        ],
+        "skills": [
+          "抽枝",
+          "酶浓度调整",
+          "腐蚀酸液",
+          "灵光"
+        ]
+      }
+    ]
+  },
+  "xiaolingmian": {
+    "key": "xiaolingmian",
+    "name": "小灵面",
+    "final": "幽冥眼（睁眼的样子）",
+    "slug": "xiaoyoulinglian",
+    "no": 54,
+    "stats": {
+      "hp": 55,
+      "atk": 30,
+      "spa": 72,
+      "def": 59,
+      "spd": 81,
+      "spe": 69
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "小灵面",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "鬼火",
+          "易燃物质",
+          "防御",
+          "报复"
+        ]
+      }
+    ]
+  },
+  "xiaopiqiu": {
+    "key": "xiaopiqiu",
+    "name": "小皮球",
+    "final": "小皮球",
+    "slug": "xiaopiqiu",
+    "no": 331,
+    "stats": {
+      "hp": 116,
+      "atk": 68,
+      "spa": 127,
+      "def": 71,
+      "spd": 126,
+      "spe": 110
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "爵士鹿电队",
+        "nature": "胆小",
+        "plus": "spe",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "大爆炸",
+          "防御",
+          "加大功率",
+          "落雷"
+        ]
+      }
+    ]
+  },
+  "xiaoshuola": {
+    "key": "xiaoshuola",
+    "name": "小鼠獭",
+    "final": "卷胡巨獭",
+    "slug": "jushulan",
+    "no": 38,
+    "stats": {
+      "hp": 121,
+      "atk": 96,
+      "spa": 96,
+      "def": 101,
+      "spd": 101,
+      "spe": 80
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "卷胡巨獭",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "水炮",
+          "阻断",
+          "防御",
+          "潮汐"
+        ]
+      }
+    ]
+  },
+  "xiaoxingguang": {
+    "key": "xiaoxingguang",
+    "name": "小星光",
+    "final": "星光狮",
+    "slug": "xingguangsh",
+    "no": 81,
+    "stats": {
+      "hp": 75,
+      "atk": 101,
+      "spa": 106,
+      "def": 90,
+      "spd": 110,
+      "spe": 135
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "雷暴多核队",
+        "nature": "聪明",
+        "plus": "spa",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "过载回路",
+          "超导",
+          "雷暴",
+          "炎打"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "音速犬火光队",
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "乘胜追击",
+          "超导",
+          "交叉闪电",
+          "防御"
+        ]
+      }
+    ]
+  },
+  "xiaoye": {
+    "key": "xiaoye",
+    "name": "小夜",
+    "final": "朔夜伊芙",
+    "slug": "ziyemeiying",
+    "no": 87,
+    "stats": {
+      "hp": 100,
+      "atk": 115,
+      "spa": 105,
+      "def": 104,
+      "spd": 85,
+      "spe": 115
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "朔夜伊芙",
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "月光合奏",
+          "缠丝劲",
+          "防御",
+          "恶意逃离"
+        ]
+      }
+    ]
+  },
+  "xiaoyilong": {
+    "key": "xiaoyilong",
+    "name": "小翼龙",
+    "final": "翼龙",
+    "slug": "yilong",
+    "no": 225,
+    "stats": {
+      "hp": 83,
+      "atk": 114,
+      "spa": 31,
+      "def": 91,
+      "spd": 79,
+      "spe": 115
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "翼系迅捷队",
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "龙炮",
+          "偷袭",
+          "防御",
+          "力量增效"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "伊兰亚龙队",
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "龙炮",
+          "龙威",
+          "俯冲猛击",
+          "防御"
+        ]
+      }
+    ]
+  },
+  "xieziwang": {
+    "key": "xieziwang",
+    "name": "蝎子王",
+    "final": "蝎子王",
+    "slug": "xieziwang",
+    "no": 383,
+    "stats": {
+      "hp": 108,
+      "atk": 126,
+      "spa": 117,
+      "def": 119,
+      "spd": 79,
+      "spe": 95
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "蝎子王",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "鸣沙陷阱",
+          "虫击",
+          "防御",
+          "沙涌"
+        ]
+      }
+    ]
+  },
+  "xingxingyan": {
+    "key": "xingxingyan",
+    "name": "星星眼",
+    "final": "星星眼",
+    "slug": "xingxingyan",
+    "no": 463,
+    "stats": {
+      "hp": 116,
+      "atk": 97,
+      "spa": 120,
+      "def": 116,
+      "spd": 71,
+      "spe": 85
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "星星眼",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "错乱",
+          "大爆炸",
+          "防御",
+          "冥想"
+        ]
+      }
+    ]
+  },
+  "xingyunlvzhe": {
+    "key": "xingyunlvzhe",
+    "name": "星云旅者",
+    "final": "星云旅者",
+    "slug": "xingyunlvzhe",
+    "no": 409,
+    "stats": {
+      "hp": 104,
+      "atk": 32,
+      "spa": 129,
+      "def": 104,
+      "spd": 83,
+      "spe": 120
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "星云旅者",
+        "nature": "胆小",
+        "plus": "spe",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "错乱",
+          "大爆炸",
+          "防御",
+          "羽化加速"
+        ]
+      }
+    ]
+  },
+  "xinyuelu": {
+    "key": "xinyuelu",
+    "name": "月使鹭纳",
+    "final": "月使鹭纳",
+    "slug": "yueshiluna",
+    "no": 448,
+    "stats": {
+      "hp": 83,
+      "atk": 99,
+      "spa": 100,
+      "def": 104,
+      "spd": 113,
+      "spe": 115
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "月使鹭纳",
+        "nature": "胆小",
+        "plus": "spe",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "多维击打",
+          "回旋风暴",
+          "防御",
+          "羽化加速"
+        ]
+      }
+    ]
+  },
+  "xueguai": {
+    "key": "xueguai",
+    "name": "雪怪",
+    "final": "雪怪",
+    "slug": "xueguai",
+    "no": 355,
+    "stats": {
+      "hp": 126,
+      "atk": 107,
+      "spa": 99,
+      "def": 98,
+      "spd": 131,
+      "spe": 75
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "雪怪",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "截拳",
+          "跌落",
+          "防御",
+          "力量增效"
+        ]
+      }
+    ]
+  },
+  "xuegui": {
+    "key": "xuegui",
+    "name": "巨型雪怪",
+    "final": "巨型雪怪",
+    "slug": "fanying",
+    "no": 353,
+    "stats": {
+      "hp": 118,
+      "atk": 92,
+      "spa": 89,
+      "def": 86,
+      "spd": 110,
+      "spe": 125
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "凡鹰",
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "俯冲",
+          "疾风刺",
+          "防御",
+          "羽化加速"
+        ]
+      }
+    ]
+  },
+  "xuejuren": {
+    "key": "xuejuren",
+    "name": "雪巨人",
+    "final": "雪巨人",
+    "slug": "xuejuren",
+    "no": 136,
+    "stats": {
+      "hp": 162,
+      "atk": 174,
+      "spa": 79,
+      "def": 139,
+      "spd": 104,
+      "spe": 60
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "雪巨人",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "冰雹",
+          "惊吓盒子",
+          "防御",
+          "雪替身"
+        ]
+      }
+    ]
+  },
+  "xueling": {
+    "key": "xueling",
+    "name": "雪灵",
+    "final": "雪灵",
+    "slug": "xueling",
+    "no": 141,
+    "stats": {
+      "hp": 94,
+      "atk": 112,
+      "spa": 112,
+      "def": 105,
+      "spd": 105,
+      "spe": 115
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "冰系冻结队",
+        "nature": "胆小",
+        "plus": "spe",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "冰锋横扫",
+          "雪替身",
+          "摇篮曲"
+        ]
+      }
+    ]
+  },
+  "xuerongniao": {
+    "key": "xuerongniao",
+    "name": "雪绒鸟",
+    "final": "岚鸟",
+    "slug": "lanniao",
+    "no": 20,
+    "stats": {
+      "hp": 90,
+      "atk": 128,
+      "spa": 55,
+      "def": 108,
+      "spd": 74,
+      "spe": 115
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "翼系迅捷队",
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "力量增效",
+          "防御",
+          "扇风",
+          "水刃"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "独角兽接力队",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "水刃",
+          "冰雹",
+          "防御",
+          "扇风"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "音速犬火光队",
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "扇风",
+          "防御",
+          "水刃",
+          "冰雹"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "圣剑骑士队",
+        "nature": "胆小",
+        "plus": "spe",
+        "minus": "atk",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "防御",
+          "扇风",
+          "抽枝",
+          "力量增效"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "沙暴棋绮后队",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "力量增效",
+          "水刃",
+          "震击",
+          "扇风"
+        ]
+      }
+    ]
+  },
+  "xueyingwawa": {
+    "key": "xueyingwawa",
+    "name": "雪影娃娃",
+    "final": "雪影娃娃",
+    "slug": "xueyingwawa",
+    "no": 144,
+    "stats": {
+      "hp": 130,
+      "atk": 103,
+      "spa": 98,
+      "def": 66,
+      "spd": 130,
+      "spe": 90
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "雪影多核队",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "冰墙",
+          "冬至",
+          "冰点",
+          "暴风雪"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "冰系冻结队",
+        "nature": "焦虑",
+        "plus": "spd",
+        "minus": "hp",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "冬至",
+          "冰墙",
+          "暴风雪",
+          "爆米花爆破"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "三三萌化队",
+        "nature": "焦虑",
+        "plus": "spd",
+        "minus": "hp",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "冰墙",
+          "破罐破摔",
+          "冰点",
+          "甜心续航"
+        ]
+      }
+    ]
+  },
+  "xueyuanguagua": {
+    "key": "xueyuanguagua",
+    "name": "学院呱呱",
+    "final": "学院呱呱",
+    "slug": "xueyuanguagua",
+    "no": 375,
+    "stats": {
+      "hp": 132,
+      "atk": 99,
+      "spa": 99,
+      "def": 92,
+      "spd": 92,
+      "spe": 100
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "学院呱呱",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "地刺",
+          "冰雹",
+          "防御",
+          "力量增效"
+        ]
+      }
+    ]
+  },
+  "yadanzong": {
+    "key": "yadanzong",
+    "name": "雅丹鬃",
+    "final": "雅丹鬃",
+    "slug": "yadanbin",
+    "no": 341,
+    "stats": {
+      "hp": 83,
+      "atk": 70,
+      "spa": 162,
+      "def": 88,
+      "spd": 111,
+      "spe": 125
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "雅丹鬃",
+        "nature": "胆小",
+        "plus": "spe",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "持续高温",
+          "易燃物质",
+          "焚烧烙印",
+          "防御"
+        ]
+      }
+    ]
+  },
+  "yajiji": {
+    "key": "yajiji",
+    "name": "鸭吉吉",
+    "final": "鸭吉吉国王",
+    "slug": "yajiji",
+    "no": 11,
+    "stats": {
+      "hp": 136,
+      "atk": 95,
+      "spa": 35,
+      "def": 55,
+      "spd": 45,
+      "spe": 105
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "鸭吉吉",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "风矢",
+          "反击拳",
+          "防御",
+          "力量增效"
+        ]
+      }
+    ]
+  },
+  "yanhuajue": {
+    "key": "yanhuajue",
+    "name": "烟花伯爵",
+    "final": "烟花伯爵",
+    "slug": "yanhuabojue",
+    "no": 366,
+    "stats": {
+      "hp": 76,
+      "atk": 44,
+      "spa": 111,
+      "def": 62,
+      "spd": 97,
+      "spe": 95
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "烟花伯爵",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "毒液渗透",
+          "烈焰风暴",
+          "火焰护盾",
+          "焚烧烙印"
+        ]
+      }
+    ]
+  },
+  "yanhuoyuan": {
+    "key": "yanhuoyuan",
+    "name": "火焰猿",
+    "final": "火焰猿",
+    "slug": "huoyanyuan",
+    "no": 251,
+    "stats": {
+      "hp": 167,
+      "atk": 162,
+      "spa": 72,
+      "def": 143,
+      "spd": 111,
+      "spe": 60
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "火焰猿",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "地刺",
+          "火云车",
+          "焚烧烙印",
+          "防御"
+        ]
+      }
+    ]
+  },
+  "yashemousi": {
+    "key": "yashemousi",
+    "name": "游蛇魔使",
+    "final": "游蛇魔使",
+    "slug": "youshemoshi",
+    "no": 161,
+    "stats": {
+      "hp": 105,
+      "atk": 110,
+      "spa": 104,
+      "def": 103,
+      "spd": 103,
+      "spe": 105
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "游蛇魔使",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "影袭",
+          "水波术",
+          "听桥",
+          "防御"
+        ]
+      }
+    ]
+  },
+  "yexiao": {
+    "key": "yexiao",
+    "name": "夜枭",
+    "final": "夜枭",
+    "slug": "yexiao",
+    "no": 329,
+    "stats": {
+      "hp": 117,
+      "atk": 10,
+      "spa": 61,
+      "def": 90,
+      "spd": 106,
+      "spe": 80
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "幽系控能队",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "def",
+          "hp",
+          "spd"
+        ],
+        "skills": [
+          "防御",
+          "灵光",
+          "持续高温",
+          "阻断"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "控能夜枭队",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "防御",
+          "突袭",
+          "灵光",
+          "持续高温"
+        ]
+      }
+    ]
+  },
+  "yeyoumo": {
+    "key": "yeyoumo",
+    "name": "夜游魔",
+    "final": "夜游魔",
+    "slug": "yeyoumo",
+    "no": 405,
+    "stats": {
+      "hp": 126,
+      "atk": 99,
+      "spa": 98,
+      "def": 97,
+      "spd": 123,
+      "spe": 55
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "夜游魔",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "回旋风暴",
+          "俯冲猛击",
+          "防御",
+          "羽化加速"
+        ]
+      }
+    ]
+  },
+  "yibeier": {
+    "key": "yibeier",
+    "name": "伊贝尔",
+    "final": "伊贝尔",
+    "slug": "yibeier",
+    "no": 71,
+    "stats": {
+      "hp": 94,
+      "atk": 73,
+      "spa": 72,
+      "def": 88,
+      "spd": 88,
+      "spe": 72
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "伊贝儿",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "光能聚集",
+          "破罐破摔",
+          "防御",
+          "酶浓度调整"
+        ]
+      }
+    ]
+  },
+  "yileilong": {
+    "key": "yileilong",
+    "name": "伊雷龙",
+    "final": "伊兰亚龙",
+    "slug": "yinlanyalong",
+    "no": 204,
+    "stats": {
+      "hp": 112,
+      "atk": 91,
+      "spa": 190,
+      "def": 69,
+      "spd": 99,
+      "spe": 90
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "伊兰亚龙队",
+        "nature": "坦率",
+        "plus": "def",
+        "minus": "hp",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "龙吟",
+          "角击",
+          "升龙咆哮",
+          "防御"
+        ]
+      }
+    ]
+  },
+  "yindiehou": {
+    "key": "yindiehou",
+    "name": "音碟吼",
+    "final": "音碟吼",
+    "slug": "yindiehou",
+    "no": 359,
+    "stats": {
+      "hp": 116,
+      "atk": 94,
+      "spa": 151,
+      "def": 63,
+      "spd": 127,
+      "spe": 110
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "音碟吼",
+        "nature": "胆小",
+        "plus": "spe",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "乱打",
+          "午夜噪音",
+          "防御",
+          "能量守恒"
+        ]
+      }
+    ]
+  },
+  "yingli": {
+    "key": "yingli",
+    "name": "影狸",
+    "final": "影狸",
+    "slug": "youlingli",
+    "no": 124,
+    "stats": {
+      "hp": 97,
+      "atk": 109,
+      "spa": 105,
+      "def": 105,
+      "spd": 70,
+      "spe": 130
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "影狸",
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "毒液渗透",
+          "惊吓盒子",
+          "防御",
+          "疫病吐息"
+        ]
+      }
+    ]
+  },
+  "yinxuekuangshou": {
+    "key": "yinxuekuangshou",
+    "name": "饮雪狂兽",
+    "final": "饮雪狂兽",
+    "slug": "yinxuekuangshou",
+    "no": 392,
+    "stats": {
+      "hp": 104,
+      "atk": 85,
+      "spa": 24,
+      "def": 111,
+      "spd": 103,
+      "spe": 125
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "饮雪狂兽",
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "冰雹",
+          "暴风雪",
+          "防御",
+          "冰点"
+        ]
+      }
+    ]
+  },
+  "yishijuxiang": {
+    "key": "yishijuxiang",
+    "name": "仪式巨像",
+    "final": "仪式巨像",
+    "slug": "mayashixianggui",
+    "no": 115,
+    "stats": {
+      "hp": 106,
+      "atk": 84,
+      "spa": 89,
+      "def": 115,
+      "spd": 119,
+      "spe": 85
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "幻系星陨队",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "硬化",
+          "星轨裂变",
+          "多维击打",
+          "偷师"
+        ]
+      }
+    ]
+  },
+  "yiwofeng": {
+    "key": "yiwofeng",
+    "name": "一窝蜂",
+    "final": "花魁蜂后",
+    "slug": "huakuifenghou",
+    "no": 84,
+    "stats": {
+      "hp": 145,
+      "atk": 54,
+      "spa": 49,
+      "def": 45,
+      "spd": 45,
+      "spe": 44
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "蜂后虫群队",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "虫群",
+          "乘风",
+          "羽化加速",
+          "虫群过境"
+        ]
+      }
+    ]
+  },
+  "youaixingfei": {
+    "key": "youaixingfei",
+    "name": "友爱星飞",
+    "final": "友爱星飞",
+    "slug": "feifei",
+    "no": 397,
+    "stats": {
+      "hp": 122,
+      "atk": 37,
+      "spa": 116,
+      "def": 88,
+      "spd": 100,
+      "spe": 95
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "友爱星飞",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "星星撞击",
+          "友谊满溢",
+          "防御",
+          "甜心续航"
+        ]
+      }
+    ]
+  },
+  "youling": {
+    "key": "youling",
+    "name": "摇铃魔偶",
+    "final": "摇铃魔偶",
+    "slug": "yaolingmoou",
+    "no": 462,
+    "stats": {
+      "hp": 141,
+      "atk": 55,
+      "spa": 131,
+      "def": 110,
+      "spd": 144,
+      "spe": 95
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "摇铃魔偶",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "午夜噪音",
+          "恐吓",
+          "防御",
+          "报复"
+        ]
+      }
+    ]
+  },
+  "youyingshu": {
+    "key": "youyingshu",
+    "name": "幽影树",
+    "final": "幻影荆棘",
+    "slug": "youlingshu",
+    "no": 35,
+    "stats": {
+      "hp": 111,
+      "atk": 96,
+      "spa": 96,
+      "def": 65,
+      "spd": 123,
+      "spe": 80
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "爵士鹿电队",
+        "nature": "焦虑",
+        "plus": "spd",
+        "minus": "hp",
+        "adds": [
+          "def",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "防御",
+          "刺藤",
+          "移花接木",
+          "午夜噪音"
+        ]
+      }
+    ]
+  },
+  "yuanyanzhizhu": {
+    "key": "yuanyanzhizhu",
+    "name": "圆眼蜘蛛",
+    "final": "芋香巨角蛛",
+    "slug": "fengcizhizhu",
+    "no": 170,
+    "stats": {
+      "hp": 92,
+      "atk": 88,
+      "spa": 88,
+      "def": 91,
+      "spd": 91,
+      "spe": 110
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "水萌强化队",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "防御",
+          "以毒攻毒",
+          "毒液渗透",
+          "毒针"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "巨角蛛多核队",
+        "nature": "胆小",
+        "plus": "spe",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "以毒攻毒",
+          "毒液渗透",
+          "防御",
+          "虫击"
+        ]
+      }
+    ]
+  },
+  "yueliangtuo": {
+    "key": "yueliangtuo",
+    "name": "月亮砣",
+    "final": "月亮砣",
+    "slug": "yueliangtuo-yidi",
+    "no": 238,
+    "stats": {
+      "hp": 125,
+      "atk": 100,
+      "spa": 98,
+      "def": 100,
+      "spd": 81,
+      "spe": 105
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "月亮坨毒队",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "def",
+          "hp",
+          "spd"
+        ],
+        "skills": [
+          "毒液渗透",
+          "不可接触",
+          "毒孢子",
+          "疫病吐息"
+        ]
+      }
+    ]
+  },
+  "yuexingchen": {
+    "key": "yuexingchen",
+    "name": "暮星辰",
+    "final": "暮星辰",
+    "slug": "muxingchen",
+    "no": 347,
+    "stats": {
+      "hp": 81,
+      "atk": 35,
+      "spa": 106,
+      "def": 80,
+      "spd": 105,
+      "spe": 125
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "暮星辰",
+        "nature": "胆小",
+        "plus": "spe",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "错乱",
+          "多维击打",
+          "防御",
+          "风隐"
+        ]
+      }
+    ]
+  },
+  "yueyaexiong": {
+    "key": "yueyaexiong",
+    "name": "月牙雪熊",
+    "final": "月牙雪熊",
+    "slug": "yueyaxuexiong",
+    "no": 322,
+    "stats": {
+      "hp": 126,
+      "atk": 97,
+      "spa": 39,
+      "def": 141,
+      "spd": 103,
+      "spe": 80
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "月牙雪熊",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "冰雹",
+          "暴风雪",
+          "防御",
+          "冰点"
+        ]
+      }
+    ]
+  },
+  "yunmengtun": {
+    "key": "yunmengtun",
+    "name": "长江豚",
+    "final": "长江豚",
+    "slug": "changjiangtun",
+    "no": 468,
+    "stats": {
+      "hp": 96,
+      "atk": 46,
+      "spa": 126,
+      "def": 109,
+      "spd": 117,
+      "spe": 105
+    },
+    "configs": []
+  },
+  "zhangnaowan": {
+    "key": "zhangnaowan",
+    "name": "智辉章脑",
+    "final": "智辉章脑",
+    "slug": "zhihuizhangnao",
+    "no": 453,
+    "stats": {
+      "hp": 112,
+      "atk": 53,
+      "spa": 123,
+      "def": 87,
+      "spd": 124,
+      "spe": 100
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "智辉章脑",
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "adds": [
+          "hp",
+          "spa",
+          "spe"
+        ],
+        "skills": [
+          "折射",
+          "气泡",
+          "防御",
+          "潮汐"
+        ]
+      }
+    ]
+  },
+  "zhangyanmo": {
+    "key": "zhangyanmo",
+    "name": "障眼魔",
+    "final": "障眼魔",
+    "slug": "duyanjumo",
+    "no": 408,
+    "stats": {
+      "hp": 134,
+      "atk": 103,
+      "spa": 98,
+      "def": 96,
+      "spd": 110,
+      "spe": 75
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "障眼魔",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "水刃",
+          "水炮",
+          "防御",
+          "恶意逃离"
+        ]
+      }
+    ]
+  },
+  "zhenyexunlin": {
+    "key": "zhenyexunlin",
+    "name": "针叶巡林",
+    "final": "针叶巡林",
+    "slug": "zhenyexunlin",
+    "no": 155,
+    "stats": {
+      "hp": 105,
+      "atk": 139,
+      "spa": 57,
+      "def": 128,
+      "spd": 100,
+      "spe": 105
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "针叶巡林",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "地刺",
+          "截拳",
+          "防御",
+          "根吸收"
+        ]
+      }
+    ]
+  },
+  "zhixuyoumo": {
+    "key": "zhixuyoumo",
+    "name": "秩序鱿墨",
+    "final": "秩序鱿墨",
+    "slug": "zhixumoyu",
+    "no": 282,
+    "stats": {
+      "hp": 78,
+      "atk": 120,
+      "spa": 39,
+      "def": 124,
+      "spd": 113,
+      "spe": 130
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "秩序鱿墨",
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "惊吓盒子",
+          "诋毁",
+          "防御",
+          "甜心续航"
+        ]
+      }
+    ]
+  },
+  "zhiyutu": {
+    "key": "zhiyutu",
+    "name": "红绒十字",
+    "final": "红绒十字",
+    "slug": "huoguangxiunv",
+    "no": 257,
+    "stats": {
+      "hp": 112,
+      "atk": 47,
+      "spa": 122,
+      "def": 100,
+      "spd": 127,
+      "spe": 90
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "独角兽接力队",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "def",
+          "spa",
+          "spd"
+        ],
+        "skills": [
+          "焚烧烙印",
+          "破罐破摔",
+          "火焰护盾",
+          "烈焰风暴"
+        ]
+      }
+    ]
+  },
+  "zhuiweiyang": {
+    "key": "zhuiweiyang",
+    "name": "锥尾羊",
+    "final": "花影羚羊",
+    "slug": "guimeilingyang",
+    "no": 17,
+    "stats": {
+      "hp": 112,
+      "atk": 111,
+      "spa": 48,
+      "def": 120,
+      "spd": 81,
+      "spe": 110
+    },
+    "configs": [
+      {
+        "kind": "community",
+        "name": "幽系控能队",
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "恶能量",
+          "恶意逃离",
+          "报复",
+          "灵媒"
+        ]
+      },
+      {
+        "kind": "community",
+        "name": "控能夜枭队",
+        "nature": "固执",
+        "plus": "atk",
+        "minus": "spa",
+        "adds": [
+          "atk",
+          "hp",
+          "spe"
+        ],
+        "skills": [
+          "虚假破产",
+          "降灵",
+          "恶意逃离",
+          "撕咬"
+        ]
+      }
+    ]
+  },
+  "zuzhoulangling": {
+    "key": "zuzhoulangling",
+    "name": "银月狼王",
+    "final": "银月狼王",
+    "slug": "yinyuelangwang",
+    "no": 445,
+    "stats": {
+      "hp": 115,
+      "atk": 128,
+      "spa": 51,
+      "def": 128,
+      "spd": 98,
+      "spe": 130
+    },
+    "configs": [
+      {
+        "kind": "site",
+        "name": "银月狼王",
+        "nature": "开朗",
+        "plus": "spe",
+        "minus": "spa",
+        "adds": [
+          "hp",
+          "atk",
+          "spe"
+        ],
+        "skills": [
+          "地刺",
+          "惊吓盒子",
+          "防御",
+          "力量增效"
+        ]
+      }
+    ]
+  }
+}

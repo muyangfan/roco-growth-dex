@@ -25,15 +25,15 @@
   "pvp": [
     {
       "name": "水萌强化队",
-      "tag": "热门搭配",
+      "tag": "聪明",
       "blood": "火系血脉",
       "nature": "聪明",
       "plus": "spa",
       "minus": "atk",
       "adds": [
+        "spa",
         "spd",
-        "hp",
-        "def"
+        "hp"
       ],
       "skills": [
         "水泡盾",
@@ -60,9 +60,9 @@
       "plus": "spa",
       "minus": "atk",
       "adds": [
-        "def",
-        "hp",
-        "spa"
+        "spa",
+        "spd",
+        "hp"
       ],
       "skills": [
         "潮汐",
@@ -89,9 +89,9 @@
       "plus": "spa",
       "minus": "atk",
       "adds": [
-        "hp",
         "spa",
-        "spe"
+        "spd",
+        "hp"
       ],
       "skills": [
         "洗礼",
@@ -115,9 +115,9 @@
     "plus": "spa",
     "minus": "atk",
     "adds": [
+      "spa",
       "spd",
-      "hp",
-      "def"
+      "hp"
     ],
     "skills": [
       "水泡盾",
@@ -133,7 +133,7 @@
         "nature": "聪明",
         "plus": "spa",
         "minus": "atk",
-        "why": "第 1 名＝本页培养结论：魔攻↑物攻↓，魔攻控场主 C，减物攻零损失"
+        "why": "官方推荐 / 一手配置一致性格：聪明（魔攻↑ 物攻↓）。"
       },
       {
         "nature": "沉默",
@@ -153,7 +153,7 @@
         "nature": "聪明",
         "plus": "spa",
         "minus": "atk",
-        "why": "第 1 名＝图鉴队伍主流：魔攻↑物攻↓，输出上限最高"
+        "why": "官方推荐 / 一手配置一致性格：聪明（魔攻↑ 物攻↓）。"
       },
       {
         "nature": "胆小",

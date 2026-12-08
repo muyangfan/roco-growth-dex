@@ -25,15 +25,15 @@
   "pvp": [
     {
       "name": "物攻蚀刻流",
-      "tag": "开朗",
+      "tag": "胆小",
       "blood": "毒",
-      "nature": "开朗",
+      "nature": "胆小",
       "plus": "spe",
-      "minus": "spa",
+      "minus": "atk",
       "adds": [
-        "atk",
-        "spd",
-        "hp"
+        "spe",
+        "spa",
+        "spd"
       ],
       "skills": [
         "力量增效",
@@ -46,13 +46,13 @@
     }
   ],
   "pve": {
-    "nature": "开朗",
+    "nature": "胆小",
     "plus": "spe",
-    "minus": "spa",
+    "minus": "atk",
     "adds": [
-      "atk",
-      "spd",
-      "hp"
+      "spe",
+      "spa",
+      "spd"
     ],
     "skills": [
       "力量增效",
@@ -65,10 +65,10 @@
   "natureRank": {
     "pve": [
       {
-        "nature": "开朗",
+        "nature": "胆小",
         "plus": "spe",
-        "minus": "spa",
-        "why": "速度↑魔攻↓，速度125先手蚀刻"
+        "minus": "atk",
+        "why": "官方推荐 / 一手配置一致性格：胆小（速度↑ 物攻↓）。"
       },
       {
         "nature": "固执",
@@ -77,18 +77,18 @@
         "why": "物攻↑魔攻↓，物攻93拉满"
       },
       {
-        "nature": "胆小",
-        "plus": "spe",
+        "nature": "沉默",
+        "plus": "hp",
         "minus": "atk",
-        "why": "速度↑物攻↓，极限先手"
+        "why": "备选：生命↑ 物攻↓，按同向增减补齐推荐排行。"
       }
     ],
     "pvp": [
       {
-        "nature": "开朗",
+        "nature": "胆小",
         "plus": "spe",
-        "minus": "spa",
-        "why": "速度↑魔攻↓，先手物攻蚀刻"
+        "minus": "atk",
+        "why": "官方推荐 / 一手配置一致性格：胆小（速度↑ 物攻↓）。"
       },
       {
         "nature": "固执",
@@ -97,10 +97,10 @@
         "why": "物攻↑魔攻↓，物攻拉满"
       },
       {
-        "nature": "胆小",
-        "plus": "spe",
+        "nature": "沉默",
+        "plus": "hp",
         "minus": "atk",
-        "why": "速度↑物攻↓，极限先手"
+        "why": "备选：生命↑ 物攻↓，按同向增减补齐推荐排行。"
       }
     ]
   },

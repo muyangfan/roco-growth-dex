@@ -25,15 +25,15 @@
   "pvp": [
     {
       "name": "锁能控蓝 · 社区主流",
-      "tag": "社区攻略归纳",
+      "tag": "大胆",
       "blood": "血脉未注明",
-      "nature": "害羞",
-      "plus": "spd",
-      "minus": "spa",
+      "nature": "大胆",
+      "plus": "atk",
+      "minus": "def",
       "adds": [
-        "hp",
-        "def",
-        "atk"
+        "atk",
+        "spd",
+        "hp"
       ],
       "skills": [
         "报复",
@@ -49,13 +49,13 @@
     }
   ],
   "pve": {
-    "nature": "害羞",
-    "plus": "spd",
-    "minus": "spa",
+    "nature": "大胆",
+    "plus": "atk",
+    "minus": "def",
     "adds": [
-      "hp",
-      "def",
-      "atk"
+      "atk",
+      "spd",
+      "hp"
     ],
     "skills": [
       "酶浓度调整",
@@ -68,10 +68,10 @@
   "natureRank": {
     "pve": [
       {
-        "nature": "害羞",
-        "plus": "spd",
-        "minus": "spa",
-        "why": "第 1 名＝本页培养结论（社区首选「慎重 +魔防 -魔攻」的手游表映射）：魔防↑魔攻↓，把 136 魔防推到极限，减魔攻零损失"
+        "nature": "大胆",
+        "plus": "atk",
+        "minus": "def",
+        "why": "官方推荐 / 一手配置一致性格：大胆（物攻↑ 物防↓）。"
       },
       {
         "nature": "慎重",
@@ -88,10 +88,10 @@
     ],
     "pvp": [
       {
-        "nature": "害羞",
-        "plus": "spd",
-        "minus": "spa",
-        "why": "第 1 名＝社区主流锁能队：魔防↑魔攻↓，站场偷能不怕法伤，魔攻路线本就放弃"
+        "nature": "大胆",
+        "plus": "atk",
+        "minus": "def",
+        "why": "官方推荐 / 一手配置一致性格：大胆（物攻↑ 物防↓）。"
       },
       {
         "nature": "慎重",

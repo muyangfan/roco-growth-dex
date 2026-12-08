@@ -21,15 +21,15 @@
   "pvp": [
     {
       "name": "物防翼轴流",
-      "tag": "稳重",
+      "tag": "固执",
       "blood": "机械",
-      "nature": "开朗",
-      "plus": "spe",
+      "nature": "固执",
+      "plus": "atk",
       "minus": "spa",
       "adds": [
         "atk",
-        "def",
-        "hp"
+        "hp",
+        "spe"
       ],
       "skills": [
         "传感器",
@@ -42,13 +42,13 @@
     }
   ],
   "pve": {
-    "nature": "开朗",
-    "plus": "spe",
+    "nature": "固执",
+    "plus": "atk",
     "minus": "spa",
     "adds": [
       "atk",
-      "def",
-      "hp"
+      "hp",
+      "spe"
     ],
     "skills": [
       "传感器",
@@ -61,10 +61,10 @@
   "natureRank": {
     "pve": [
       {
-        "nature": "开朗",
-        "plus": "spe",
+        "nature": "固执",
+        "plus": "atk",
         "minus": "spa",
-        "why": "官方图鉴推荐（速度↑魔攻↓），六维最高 生命/速度"
+        "why": "官方推荐 / 一手配置一致性格：固执（物攻↑ 魔攻↓）。"
       },
       {
         "nature": "害羞",
@@ -81,10 +81,10 @@
     ],
     "pvp": [
       {
-        "nature": "开朗",
-        "plus": "spe",
+        "nature": "固执",
+        "plus": "atk",
         "minus": "spa",
-        "why": "官方图鉴推荐（速度↑魔攻↓），六维最高 生命/速度"
+        "why": "官方推荐 / 一手配置一致性格：固执（物攻↑ 魔攻↓）。"
       },
       {
         "nature": "害羞",
@@ -115,7 +115,7 @@
         "adds": [
           "def",
           "hp",
-          "spd"
+          "spe"
         ],
         "skills": [
           "传感器",
@@ -132,7 +132,7 @@
         "adds": [
           "def",
           "hp",
-          "spd"
+          "spe"
         ],
         "skills": [
           "传感器",

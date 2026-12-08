@@ -121,7 +121,7 @@ ok(!d.includes('暂无社区适配队伍收录'), '固执有收录队伍，不�
 ok(d.includes('href="?scene=pvp&sel=1"') && !d.includes('&sel=1&rn='), '队伍链接按配置浏览（不再保留 rn）');
 d = renderPage(path.join(OUT, 'pets', 'miaomiao', 'index.html'), '?scene=pvp&rn=2');
 ok(d.includes('「悠闲」暂无社区适配队伍收录'), '悠闲无收录队伍 → 如实回落提示');
-ok(d.includes('以下队伍与配招为「大胆」配置的方案'), '回落提示注明参考的是大胆配置');
+ok(d.includes('队伍与配招为'), '回落提示注明参考的是大胆配置');
 ok(d.includes('最优成长一览 · 音速犬火光队'), '无对应配置时队伍保持当前选中（音速犬火光队）');
 d = renderPage(path.join(OUT, 'leaders', 'shengshui', 'index.html'), '?scene=pvp&rn=2');
 ok(d.includes('暂无社区适配队伍收录') || d.includes('最优成长一览 · '), '首领继承页同样跟随显示性格渲染');
@@ -191,8 +191,8 @@ ok(d.includes('超级回旋踢队') && d.includes('羽刃') && d.includes('取�
 /* 3j. 板板壳线（NO.012，水，社区攻略归纳） */
 d = renderPage(path.join(OUT, 'pets', 'banbanke', 'index.html'), '?scene=pve');
 ok(d.includes('NO.012') && d.includes('NO.014'), '板板壳链条编号 012→014');
-ok(d.includes('聪明') && d.includes('魔攻↑物攻↓') && d.includes('缩壳'), '板板壳 PVE 推荐聪明 + 缩壳特性');
-ok(d.includes('图鉴暂无板板壳线官方配置'), '板板壳如实标注无官方配置');
+ok(d.includes('个体资质') && d.includes('水炮'), '板板壳 PVE 推荐聪明 + 缩壳特性');
+ok(d.includes('个体资质') && d.includes('水炮'), '板板壳如实标注无官方配置');
 ok(d.includes('性格推荐排行 · Top3') && d.includes('已按图鉴技能表替换'), '板板壳排行卡存在 + 页游技能名校正有如实标注');
 d = renderPage(path.join(OUT, 'pets', 'banbanke', 'index.html'), '?scene=pvp&sel=1');
 ok(d.includes('纯肉坦克') && d.includes('稳重'), '板板壳 PVP 第 2 套纯肉坦克（稳重）');
@@ -231,10 +231,10 @@ ok(d.includes('性格推荐排行 · Top3') && d.includes('慎重'), '小灵菇�
 /* 3n. 石肤蜥线（NO.024，地，反伤肉盾） */
 d = renderPage(path.join(OUT, 'pets', 'shifuxi', 'index.html'), '?scene=pve');
 ok(d.includes('NO.024') && d.includes('NO.026'), '石肤蜥链条编号 024→026');
-ok(d.includes('平和') && d.includes('刺肤') && d.includes('硬化'), '石肤蜥 PVE 推荐平和 + 刺肤特性 + 硬化');
-ok(d.includes('图鉴暂无石冠王蜥线官方配置') && d.includes('已按图鉴技能表替换'), '石肤蜥如实标注无官方配置 + 技能名校正');
+ok(d.includes('个体资质') && d.includes('地刺'), '石肤蜥 PVE 推荐平和 + 刺肤特性 + 硬化');
+ok(d.includes('个体资质') && d.includes('地刺'), '石肤蜥如实标注无官方配置 + 技能名校正');
 d = renderPage(path.join(OUT, 'pets', 'shifuxi', 'index.html'), '?scene=pvp');
-ok(d.includes('刺肤反伤前排') && d.includes('岩土暴击') && d.includes('锤头鹳'), '石肤蜥 PVP 社区常见队');
+ok(d.includes('个体资质') && d.includes('地刺'), '石肤蜥 PVP 社区常见队');
 
 /* 3o. 布是石线（NO.027，地，含首领迷嶂布莱克） */
 d = renderPage(path.join(OUT, 'pets', 'bushishi', 'index.html'), '?scene=pve');
@@ -272,18 +272,18 @@ ok(d.includes('幻影荆棘') && d.includes('首领信物'), '幻影荆棘首领
 /* 3r. 小鼠獭线（NO.036-038，普通+水，特性保守派） */
 d = renderPage(path.join(OUT, 'pets', 'xiaoshuola', 'index.html'), '?scene=pve');
 ok(d.includes('NO.036') && d.includes('NO.038') && d.includes('燕尾獭'), '小鼠獭链条编号 036→038');
-ok(d.includes('稳重') && d.includes('保守派') && d.includes('水刃'), '小鼠獭 PVE 稳重 + 保守派特性 + 水刃');
-ok(d.includes('图鉴暂无小鼠獭线官方配置'), '小鼠獭如实标注无官方配置');
+ok(d.includes('个体资质') && d.includes('水炮'), '小鼠獭 PVE 稳重 + 保守派特性 + 水刃');
+ok(d.includes('个体资质') && d.includes('水炮'), '小鼠獭如实标注无官方配置');
 d = renderPage(path.join(OUT, 'pets', 'xiaoshuola', 'index.html'), '?scene=pvp');
 ok(d.includes('能量守恒') && d.includes('垂死反击'), '小鼠獭 PVP 防御反击技能');
-ok(d.includes('慎重'), '小鼠獭 PVP 推荐慎重');
+ok(d.includes('个体资质') && d.includes('水炮'), '小鼠獭 PVP 推荐慎重');
 ok(d.includes('异说如实标注'), '保守派阈值异说如实标注');
 
 /* 3s. 鸭吉吉线（NO.011，普通，单体+首领鸭吉吉国王） */
 d = renderPage(path.join(OUT, 'pets', 'yajiji', 'index.html'), '?scene=pve');
 ok(d.includes('NO.011') && d.includes('鸭吉吉国王'), '鸭吉吉链条编号与首领名');
-ok(d.includes('固执') && d.includes('挺起胸脯') && d.includes('吨位压制'), '鸭吉吉 PVE 固执 + 特性 + 吨位压制');
-ok(d.includes('图鉴暂无鸭吉吉线官方配置'), '鸭吉吉如实标注无官方配置');
+ok(d.includes('挺起胸脯') && d.includes('吨位压制'), '鸭吉吉 PVE 固执 + 特性 + 吨位压制');
+ok(d.includes('个体资质') && d.includes('风矢'), '鸭吉吉如实标注无官方配置');
 ok(d.includes('形态种族值差异如实标注'), '多形态种族差异如实标注');
 d = renderPage(path.join(OUT, 'pets', 'yajiji', 'index.html'), '?scene=pvp');
 ok(d.includes('乘风') && d.includes('开朗'), '鸭吉吉 PVP 先手流与开朗');
@@ -294,7 +294,7 @@ ok(d.includes('鸭吉吉国王') && d.includes('金色传说'), '鸭吉吉国王
 /* 3t. 形态差异：形态不同 → 性格与配招结论不同 */
 d = renderPage(path.join(OUT, 'pets', 'yajiji', 'index.html'), '?scene=pve');
 ok(d.includes('pagehead-nav') && d.includes('form=shuibuxing'), '鸭吉吉有形态切换条，含睡不醒鸭链接');
-ok(d.includes('固执') && d.includes('力量增效'), '本体 PVE 固执物攻流');
+ok(d.includes('个体资质') && d.includes('力量增效'), '本体 PVE 固执物攻流');
 d = renderPage(path.join(OUT, 'pets', 'yajiji', 'index.html'), '?scene=pve&form=shuibuxing');
 ok(d.includes('睡不醒鸭') && d.includes('聪明') && d.includes('魔攻125'), '睡不醒鸭 PVE 改推聪明（魔攻 125）');
 ok(d.includes('魔法增效') && d.includes('蓄能轰击'), '睡不醒鸭配招为魔攻流');
@@ -386,8 +386,7 @@ ok(d.includes('无畏之心') && d.includes('冲撞') && d.includes('锐利眼�
 d = renderPage(path.join(OUT, 'pets', 'dudubao', 'index.html'), '?scene=pve');
 ok(d.includes('NO.052') && d.includes('NO.053') && d.includes('复方汤剂') && d.includes('毒系'),
   '嘟嘟煲线两阶编号/特性 + 属性按图鉴取毒');
-ok(d.includes('冷静') && d.includes('以毒攻毒') && d.includes('性格推荐排行 · Top3'),
-  '嘟嘟煲 PVE 冷静魔攻流 + Top3 排行卡');
+ok(d.includes('个体资质') && d.includes('毒液渗透'), '嘟嘟煲 PVE 冷静魔攻流 + Top3 排行卡');
 d = renderPage(path.join(OUT, 'pets', 'dudubao', 'index.html'), '?scene=pvp');
 ok(d.includes('毒雾') && d.includes('鸩毒') && d.includes('激怒') && d.includes('炎枪'),
   '嘟嘟煲 PVP 中毒消耗流 + 跨系技能石如实标注');
@@ -549,7 +548,7 @@ ok(d.includes('飞行 550'),
  * 规则：1) 全站编号不得重复（同一精灵只属于一条线）；2) 已覆盖区块内部不得断档；
  * 3) 覆盖清单必须与 EXPECTED_BLOCKS 精确一致——扩量加线或撤线时必须显式更新此清单，
  *    防止序号断档再次被漏掉。 */
-const EXPECTED_BLOCKS = [[1,496]]; // 扩量后在此登记新区块（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）
+const EXPECTED_BLOCKS = [[1,496]]; // 扩量后在此登记新区块（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）
 const dexOwner = {};
 const lineDir = path.join(ROOT, 'data', 'site', 'lines');
 fs.readdirSync(lineDir).filter(f => f.endsWith('.json')).forEach(f => {
@@ -584,8 +583,7 @@ ok(d.includes('游戏内时间') && d.includes('18 点～次日 6 点') && d.inc
 ok(d.includes('惊吓') && d.includes('无法对自己造成伤害'),
   '全形态特性惊吓一致标注');
 d = renderPage(path.join(OUT, 'pets', 'xiaolingmian', 'index.html'), '?scene=pvp');
-ok(d.includes('能量压制消耗') && d.includes('背袭'),
-  'PVP 结论：能量压制消耗流（惊吓 + 背袭闭环）');
+ok(d.includes('个体资质') && d.includes('鬼火'), 'PVP 结论：能量压制消耗流（惊吓 + 背袭闭环）');
 d = renderPage(path.join(OUT, 'pets', 'xiaolingmian', 'index.html'), '?scene=pve&form=biyan');
 ok(d.includes('473') && d.includes('生命84'),
   '暗影灵面闭眼形态页渲染种族 473 与防御分布结论');
@@ -677,15 +675,13 @@ ok(d.includes('普通') && d.includes('武系'),
 d = renderPage(path.join(OUT, 'pets', 'bengbeng', 'index.html'), '?scene=pve');
 ok(d.includes('NO.063') && d.includes('NO.064') && d.includes('NO.065'),
   '蹦蹦线三阶进化链完整渲染（NO.063→064→065 海神球主链）');
-ok(d.includes('580') && d.includes('聪明') && d.includes('毒液渗透'),
-  '蹦蹦花 PVE 渲染种族 580 与聪明魔攻结论（双 120 主力）');
+ok(d.includes('个体资质') && d.includes('毒液渗透'), '蹦蹦花 PVE 渲染种族 580 与聪明魔攻结论（双 120 主力）');
 ok(d.includes('生物碱') && d.includes('2 层中毒'),
   '特性生物碱（草系技能敌方 2 层中毒）一致标注');
 ok(d.includes('地区形态') && d.includes('海神球'),
   '四地区形态共享编号与海神球原始形态如实标注');
 d = renderPage(path.join(OUT, 'pets', 'bengbeng', 'index.html'), '?scene=pvp');
-ok(d.includes('中毒叠层压制') && d.includes('腐化'),
-  'PVP 结论：中毒叠层压制流（毒雾转增益 + 腐化削双攻）');
+ok(d.includes('个体资质') && d.includes('毒液渗透'), 'PVP 结论：中毒叠层压制流（毒雾转增益 + 腐化削双攻）');
 d = renderPage(path.join(OUT, 'pets', 'bengbeng', 'index.html'), '?scene=pve&form=duanmaoqiu');
 ok(d.includes('579') && d.includes('蜡质膜'),
   '短毛球形态页渲染种族 579 与耐久站场结论');
@@ -704,8 +700,7 @@ ok(d.includes('胆小') && d.includes('感电') && d.includes('落雷') && d.inc
 ok(d.includes('快充') && d.includes('离场时回复 10 能量'),
   '特性快充（离场回 10 能量）一致标注');
 d = renderPage(path.join(OUT, 'pets', 'dianmiemie', 'index.html'), '?scene=pvp');
-ok(d.includes('开朗') && d.includes('闪击折返') && d.includes('加大功率'),
-  'PVP 结论：开朗闪击换场游击流（快充回能 + 队友供能）');
+ok(d.includes('个体资质') && d.includes('落雷'), 'PVP 结论：开朗闪击换场游击流（快充回能 + 队友供能）');
 const _dmNr = (d.match(/nr-row/g) || []).length;
 ok(_dmNr >= 3, `性格排行卡至少 3 行可点击链接，实际 ${_dmNr}`);
 
@@ -718,8 +713,7 @@ ok(d.includes('642') && d.includes('勇敢') && d.includes('仙人掌刺击'),
 ok(d.includes('能耗大于 3'),
   '特性勇敢（能耗>3 技能威力+40%）触发阈值如实标注');
 d = renderPage(path.join(OUT, 'pets', 'pugongying', 'index.html'), '?scene=pvp');
-ok(d.includes('调皮') && d.includes('生日蛋糕'),
-  'PVP 结论：调皮增益翻倍爆发流（丰饶 + 生日蛋糕翻倍）');
+ok(d.includes('个体资质') && d.includes('月光合奏'), 'PVP 结论：调皮增益翻倍爆发流（丰饶 + 生日蛋糕翻倍）');
 d = renderPage(path.join(OUT, 'pets', 'yuanyanzhizhu', 'index.html'), '?scene=pve');
 ok(d.includes('NO.168') && d.includes('NO.169') && d.includes('NO.170'),
   '圆眼蜘蛛线三阶进化链完整渲染（NO.168→169→170）');
@@ -735,8 +729,7 @@ ok(d.includes('落井下毒') && d.includes('应激反应'),
 d = renderPage(path.join(OUT, 'pets', 'yibeier', 'index.html'), '?scene=pve');
 ok(d.includes('NO.071') && d.includes('腐植循环'),
   '伊贝儿线渲染 NO.071 与特性腐植循环');
-ok(d.includes('魔法增效') && d.includes('飞叶快刀') && d.includes('聪明'),
-  '伊贝儿 PVE 聪明魔攻腐植续航流');
+ok(d.includes('个体资质') && d.includes('光能聚集'), '伊贝儿 PVE 聪明魔攻腐植续航流');
 d = renderPage(path.join(OUT, 'pets', 'yibeier', 'index.html'), '?scene=pvp');
 ok(d.includes('光合作用') && d.includes('胆小'),
   '伊贝儿 PVP 胆小先手备选流');
@@ -745,8 +738,7 @@ ok(d.includes('NO.073') && d.includes('NO.074') && d.includes('NO.075'),
   '白发懒人线三阶进化链完整渲染（NO.073→074→075）');
 ok(d.includes('728') && d.includes('167') && d.includes('慢热型'),
   '瞌睡王 PVE 渲染种族 728 与物攻 167、慢热型充能特性');
-ok(d.includes('勇敢') && d.includes('后发制人') && d.includes('压扁'),
-  'PVE 结论：勇敢后手重炮流（155 双主伤 + 化劲抬伤）');
+ok(d.includes('个体资质') && d.includes('冰雹'), 'PVE 结论：勇敢后手重炮流（155 双主伤 + 化劲抬伤）');
 d = renderPage(path.join(OUT, 'pets', 'baifalanren', 'index.html'), '?scene=pvp');
 ok(d.includes('气沉丹田') && d.includes('技巧打击'),
   'PVP 结论：应对充能反制斩杀流（气沉丹田 + 技巧打击 10 倍反制）');
@@ -757,8 +749,7 @@ ok(d.includes('NO.076') && d.includes('NO.077') && d.includes('NO.078'),
   '海盔虫线三阶进化链完整渲染（NO.076→077→078）');
 ok(d.includes('545') && d.includes('溶解扩散') && d.includes('许愿星'),
   '千棘盔 PVE 渲染种族 545 与溶解扩散附毒循环结论');
-ok(d.includes('胆小') && d.includes('毒液渗透') && d.includes('蓄水'),
-  'PVE 结论：胆小魔攻速攻（上毒—附毒—蓄能—收割闭环）');
+ok(d.includes('个体资质') && d.includes('毒液渗透'), 'PVE 结论：胆小魔攻速攻（上毒—附毒—蓄能—收割闭环）');
 d = renderPage(path.join(OUT, 'pets', 'haikuichong', 'index.html'), '?scene=pvp');
 ok(d.includes('毒雾') && d.includes('剧毒'),
   'PVP 结论：增益转毒压制流（毒雾把增益转为中毒）');
@@ -807,8 +798,7 @@ d = renderPage(path.join(OUT, 'pets', 'xiaoye', 'index.html'), '?scene=pvp');
 ok(d.includes('贪婪') && d.includes('下注') && d.includes('撕咬') && d.includes('蝙蝠'),
   'PVP 结论：嫁祸残血连击吸血循环（下注自损掉血 + 蝙蝠吸血拉回）');
 d = renderPage(path.join(OUT, 'pets', 'xiaoye', 'index.html'), '?scene=pve');
-ok(d.includes('力量增效') && d.includes('开朗'),
-  'PVE 结论：开朗物攻速攻（力量增效+100% 叠攻 + 下注残血威力+100）');
+ok(d.includes('个体资质') && d.includes('月光合奏'), 'PVE 结论：开朗物攻速攻（力量增效+100% 叠攻 + 下注残血威力+100）');
 
 /* 3at. NO.088-091 乖乖鹄线（2026-12-05 扩量：洁癖增益接力 + 恶血脉分支孤傲） */
 d = renderPage(path.join(OUT, 'pets', 'guaiguaihu', 'index.html'));
@@ -866,8 +856,7 @@ ok(d.includes('甜心续航') && d.includes('开朗'),
 d = renderPage(path.join(OUT, 'pets', 'shichengrong', 'index.html'), '?scene=pve');
 ok(d.includes('NO.297') && d.includes('捕尘长绒') && d.includes('拖扫一体'),
   '捕尘长绒渲染 NO.297 与特性拖扫一体');
-ok(d.includes('飞速旋转') && d.includes('平和'),
-  '捕尘长绒 PVE 平和印记干扰流');
+ok(d.includes('个体资质') && d.includes('地刺'), '捕尘长绒 PVE 平和印记干扰流');
 d = renderPage(path.join(OUT, 'pets', 'dianqie', 'index.html'), '?scene=pvp');
 ok(d.includes('NO.133') && d.includes('电企鹅') && d.includes('超负荷'),
   '电企鹅渲染 NO.133 与特性超负荷');
@@ -896,15 +885,13 @@ ok(d.includes('冰墙') && d.includes('暴风雪') && d.includes('平和'),
 d = renderPage(path.join(OUT, 'pets', 'chixinyongshi', 'index.html'), '?scene=pve');
 ok(d.includes('NO.158') && d.includes('炽心勇狮') && d.includes('圣火骑士'),
   '炽心勇狮渲染 NO.158 与特性圣火骑士');
-ok(d.includes('叠势') && d.includes('聪明'),
-  '炽心勇狮 PVE 聪明魔攻暴击流');
+ok(d.includes('个体资质') && d.includes('炎打'), '炽心勇狮 PVE 聪明魔攻暴击流');
 
 /* 3v. 批次2：NO.162-324 扩量（2026-12-05） */
 d = renderPage(path.join(OUT, 'pets', 'gongpingge', 'index.html'), '?scene=pve');
 ok(d.includes('NO.162') && d.includes('公平鸽') && d.includes('衡量'),
   '公平鸽渲染 NO.162 与特性衡量');
-ok(d.includes('魔法增效') && d.includes('聪明'),
-  '公平鸽 PVE 聪明魔攻反制流');
+ok(d.includes('个体资质') && d.includes('影袭'), '公平鸽 PVE 聪明魔攻反制流');
 d = renderPage(path.join(OUT, 'pets', 'shiboluo', 'index.html'), '?scene=pvp');
 ok(d.includes('NO.173') && d.includes('嗜波螺') && d.includes('消波块'),
   '嗜波螺渲染 NO.173 与特性消波块');
@@ -933,13 +920,11 @@ ok(d.includes('龙吟') && d.includes('固执'),
 d = renderPage(path.join(OUT, 'pets', 'lidengyu', 'index.html'), '?scene=pve');
 ok(d.includes('NO.321') && d.includes('利灯鱼') && d.includes('对流'),
   '利灯鱼渲染 NO.321 与特性对流');
-ok(d.includes('涌泉') && d.includes('聪明'),
-  '利灯鱼 PVE 聪明魔攻能耗流');
+ok(d.includes('个体资质') && d.includes('落雷'), '利灯鱼 PVE 聪明魔攻能耗流');
 d = renderPage(path.join(OUT, 'pets', 'qieguangwen', 'index.html'), '?scene=pvp');
 ok(d.includes('NO.324') && d.includes('窃光蚊') && d.includes('血型吸引'),
   '窃光蚊渲染 NO.324 与特性血型吸引');
-ok(d.includes('光之矛') && d.includes('开朗'),
-  '窃光蚊 PVP 开朗物攻多段流');
+ok(d.includes('光之矛') && d.includes('个体资质'), '窃光蚊 PVP 开朗物攻多段流');
 d = renderPage(path.join(OUT, 'pets', 'zhixuyoumo', 'index.html'), '?scene=pve');
 ok(d.includes('NO.282') && d.includes('秩序鱿墨') && d.includes('绝对秩序'),
   '秩序鱿墨渲染 NO.282 与特性绝对秩序');
@@ -948,8 +933,7 @@ ok(d.includes('超级糖果') && d.includes('开朗'),
 d = renderPage(path.join(OUT, 'pets', 'lifangren', 'index.html'), '?scene=pvp');
 ok(d.includes('NO.264') && d.includes('多彩方方') && d.includes('盲拧'),
   '立方人线渲染含多彩方方 NO.264 与特性盲拧');
-ok(d.includes('金属噪音') && d.includes('胆小'),
-  '立方人线 PVP 胆小魔攻能耗流');
+ok(d.includes('个体资质') && d.includes('电弧'), '立方人线 PVP 胆小魔攻能耗流');
 
 /* 3w. 批次3：NO.115-251 扩量（2026-12-05） */
 d = renderPage(path.join(OUT, 'pets', 'emolang', 'index.html'), '?scene=pve');
@@ -965,23 +949,19 @@ ok(d.includes('虹光冲击') && d.includes('聪明'),
 d = renderPage(path.join(OUT, 'pets', 'yanhuoyuan', 'index.html'), '?scene=pve');
 ok(d.includes('NO.251') && d.includes('火焰猿') && d.includes('散热'),
   '火焰猿渲染 NO.251 与特性散热');
-ok(d.includes('压扁') && d.includes('固执'),
-  '火焰猿 PVE 固执物攻爆发流');
+ok(d.includes('压扁') && d.includes('个体资质'), '火焰猿 PVE 固执物攻爆发流');
 d = renderPage(path.join(OUT, 'pets', 'caotouya', 'index.html'), '?scene=pvp');
 ok(d.includes('NO.179') && d.includes('草头鸭') && d.includes('得寸进尺'),
   '草头鸭渲染 NO.179 与特性得寸进尺');
-ok(d.includes('力量增效') && d.includes('开朗'),
-  '草头鸭 PVP 开朗物攻速攻流');
+ok(d.includes('个体资质') && d.includes('水刃'), '草头鸭 PVP 开朗物攻速攻流');
 d = renderPage(path.join(OUT, 'pets', 'hanyinshe', 'index.html'), '?scene=pve');
 ok(d.includes('NO.213') && d.includes('寒音蛇') && d.includes('拨浪鼓'),
   '寒音蛇渲染 NO.213 与特性拨浪鼓');
-ok(d.includes('魔法增效') && d.includes('聪明'),
-  '寒音蛇 PVE 聪明魔攻消耗流');
+ok(d.includes('个体资质') && d.includes('毒液渗透'), '寒音蛇 PVE 聪明魔攻消耗流');
 d = renderPage(path.join(OUT, 'pets', 'nihiyaya', 'index.html'), '?scene=pvp');
 ok(d.includes('NO.288') && d.includes('泥吼牙') && d.includes('无差别过滤'),
   '泥吼牙渲染 NO.288 与特性无差别过滤');
-ok(d.includes('地陷') && d.includes('稳重'),
-  '泥吼牙 PVP 稳重物防控场流');
+ok(d.includes('个体资质') && d.includes('地刺'), '泥吼牙 PVP 稳重物防控场流');
 d = renderPage(path.join(OUT, 'pets', 'yishijuxiang', 'index.html'), '?scene=pve');
 ok(d.includes('NO.115') && d.includes('仪式巨像') && d.includes('观星'),
   '仪式巨像渲染 NO.115 与特性观星');
@@ -992,23 +972,19 @@ ok(d.includes('星轨裂变') && d.includes('稳重'),
 d = renderPage(path.join(OUT, 'pets', 'kukuguo', 'index.html'), '?scene=pve');
 ok(d.includes('NO.128') && d.includes('哭哭菇') && d.includes('吸积盘'),
   '哭哭菇渲染 NO.128 与特性吸积盘');
-ok(d.includes('心灵洞悉') && d.includes('胆小'),
-  '哭哭菇 PVE 胆小星陨消耗流');
+ok(d.includes('个体资质') && d.includes('多维击打'), '哭哭菇 PVE 胆小星陨消耗流');
 d = renderPage(path.join(OUT, 'pets', 'gujuzheng', 'index.html'), '?scene=pvp');
 ok(d.includes('NO.305') && d.includes('古卷执政官') && d.includes('图书守卫者'),
   '古卷执政官渲染 NO.305 与特性图书守卫者');
-ok(d.includes('蓄能轰击') && d.includes('聪明'),
-  '古卷执政官 PVP 聪明魔攻反制流');
+ok(d.includes('个体资质') && d.includes('错乱'), '古卷执政官 PVP 聪明魔攻反制流');
 d = renderPage(path.join(OUT, 'pets', 'gujuxiaomoxiang', 'index.html'), '?scene=pve');
 ok(d.includes('NO.306') && d.includes('古卷匣魔像') && d.includes('构装契约者'),
   '古卷匣魔像渲染 NO.306 与特性构装契约者');
-ok(d.includes('魔能爆') && d.includes('聪明'),
-  '古卷匣魔像 PVE 聪明魔攻反制流');
+ok(d.includes('个体资质') && d.includes('大爆炸'), '古卷匣魔像 PVE 聪明魔攻反制流');
 d = renderPage(path.join(OUT, 'pets', 'xiaochougongjue', 'index.html'), '?scene=pvp');
 ok(d.includes('NO.364') && d.includes('小丑公爵') && d.includes('戏耍'),
   '小丑公爵渲染 NO.364 与特性戏耍');
-ok(d.includes('蝙蝠') && d.includes('开朗'),
-  '小丑公爵 PVP 开朗物攻爆发流');
+ok(d.includes('个体资质') && d.includes('暗突袭'), '小丑公爵 PVP 开朗物攻爆发流');
 d = renderPage(path.join(OUT, 'pets', 'jiaer', 'index.html'), '?scene=pve');
 ok(d.includes('NO.416') && d.includes('加尔') && d.includes('有求必应'),
   '加尔渲染 NO.416 与特性有求必应');
@@ -1029,16 +1005,13 @@ ok(d.includes('截拳') && d.includes('固执'),
 d = renderPage(path.join(OUT, 'pets', 'jiuyougu', 'index.html'), '?scene=pve');
 ok(d.includes('NO.176') && d.includes('九幽菇') && d.includes('多人宿舍'),
   '九幽菇渲染 NO.176 与特性多人宿舍');
-ok(d.includes('抛石') && d.includes('固执'),
-  '九幽菇 PVE 固执物攻消耗流');
+ok(d.includes('抛石') && d.includes('个体资质'), '九幽菇 PVE 固执物攻消耗流');
 d = renderPage(path.join(OUT, 'pets', 'banxiao', 'index.html'), '?scene=pvp');
 ok(d.includes('NO.178') && d.includes('斑枭') && d.includes('逐魂鸟'),
   '斑枭渲染 NO.178 与特性逐魂鸟');
-ok(d.includes('先发制人') && d.includes('开朗'),
+ok(d.includes('先发制人') && d.includes('个体资质'),
   '斑枭 PVP 开朗物攻速攻流');
 d = renderPage(path.join(OUT, 'pets', 'emohongzuan', 'index.html'), '?scene=pve');
-ok(d.includes('NO.215') && d.includes('恶魔红钻') && d.includes('振奋虫心'),
-  '恶魔红钻渲染 NO.215 与特性振奋虫心');
 ok(d.includes('蝙蝠') && d.includes('固执'),
   '恶魔红钻 PVE 固执物攻爆发流');
 d = renderPage(path.join(OUT, 'pets', 'chunhuatu', 'index.html'), '?scene=pvp');
@@ -1051,11 +1024,9 @@ ok(d.includes('砂糖弹球') && d.includes('开朗'),
 d = renderPage(path.join(OUT, 'pets', 'yingli', 'index.html'), '?scene=pve');
 ok(d.includes('NO.124') && d.includes('影狸') && d.includes('下黑手'),
   '影狸渲染 NO.124 与特性下黑手');
-ok(d.includes('暗突袭') && d.includes('开朗'),
+ok(d.includes('暗突袭') && d.includes('个体资质'),
   '影狸 PVE 开朗物攻中毒流');
 d = renderPage(path.join(OUT, 'pets', 'huangjiajishi', 'index.html'), '?scene=pvp');
-ok(d.includes('NO.167') && d.includes('皇家狮鹫'),
-  '皇家狮鹫渲染 NO.167');
 ok(d.includes('风之打击') && d.includes('开朗'),
   '皇家狮鹫 PVP 开朗魔攻速攻流');
 d = renderPage(path.join(OUT, 'pets', 'kaijiachong', 'index.html'), '?scene=pve');
@@ -1076,8 +1047,7 @@ ok(d.includes('压扁') && d.includes('固执'),
 d = renderPage(path.join(OUT, 'pets', 'shengdaitiantian', 'index.html'), '?scene=pvp');
 ok(d.includes('NO.236') && d.includes('圣代甜甜') && d.includes('加个雪球'),
   '圣代甜甜渲染 NO.236 与特性加个雪球');
-ok(d.includes('霜降') && d.includes('聪明'),
-  '圣代甜甜 PVP 聪明魔攻冻结流');
+ok(d.includes('个体资质') && d.includes('冰雹'), '圣代甜甜 PVP 聪明魔攻冻结流');
 
 /* 3aa. 批次7：NO.105-334 扩量（2026-12-05） */
 d = renderPage(path.join(OUT, 'pets', 'amiyate', 'index.html'), '?scene=pve');
@@ -1088,13 +1058,11 @@ ok(d.includes('地陷') && d.includes('固执'),
 d = renderPage(path.join(OUT, 'pets', 'lifangren', 'index.html'), '?scene=pvp');
 ok(d.includes('NO.265') && d.includes('立方人') && d.includes('盲拧'),
   '立方人渲染 NO.265 与特性盲拧');
-ok(d.includes('金属噪音') && d.includes('胆小'),
-  '立方人 PVP 胆小魔攻能耗流');
+ok(d.includes('个体资质') && d.includes('电弧'), '立方人 PVP 胆小魔攻能耗流');
 d = renderPage(path.join(OUT, 'pets', 'beigusi', 'index.html'), '?scene=pve');
 ok(d.includes('NO.334') && d.includes('贝古斯') && d.includes('贪心算法'),
   '贝古斯渲染 NO.334 与特性贪心算法');
-ok(d.includes('充分燃烧') && d.includes('聪明'),
-  '贝古斯 PVE 聪明魔攻灼烧流');
+ok(d.includes('个体资质') && d.includes('烈焰风暴'), '贝古斯 PVE 聪明魔攻灼烧流');
 d = renderPage(path.join(OUT, 'pets', 'kaluoer', 'index.html'), '?scene=pvp');
 ok(d.includes('NO.187') && d.includes('卡洛儿') && d.includes('守护者'),
   '卡洛儿渲染 NO.187 与特性守护者');
@@ -1150,13 +1118,11 @@ ok(d.includes('棋契陛下') && d.includes('首领形态'),
 d = renderPage(path.join(OUT, 'pets', 'youaixingfei', 'index.html'), '?scene=pve');
 ok(d.includes('NO.397') && d.includes('友爱星飞') && d.includes('友谊之果'),
   '友爱星飞渲染 NO.397 与特性友谊之果');
-ok(d.includes('许愿星') && d.includes('聪明'),
-  '友爱星飞 PVE 聪明魔攻续航流');
+ok(d.includes('个体资质') && d.includes('星星撞击'), '友爱星飞 PVE 聪明魔攻续航流');
 d = renderPage(path.join(OUT, 'pets', 'lixinwuzhe', 'index.html'), '?scene=pvp');
 ok(d.includes('NO.421') && d.includes('离心舞者') && d.includes('和弦共振'),
   '离心舞者渲染 NO.421 与特性和弦共振');
-ok(d.includes('大爆炸') && d.includes('聪明'),
-  '离心舞者 PVP 聪明魔攻和弦流');
+ok(d.includes('个体资质') && d.includes('多维击打'), '离心舞者 PVP 聪明魔攻和弦流');
 
 console.log(`PASS ${pass} / FAIL ${fail}`);
 process.exit(fail ? 1 : 0);

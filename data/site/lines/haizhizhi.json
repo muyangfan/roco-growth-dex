@@ -23,9 +23,9 @@
       "plus": "spa",
       "minus": "atk",
       "adds": [
+        "spa",
         "spd",
-        "spe",
-        "def"
+        "spe"
       ],
       "skills": [
         "魔法增效",
@@ -42,9 +42,9 @@
     "plus": "spa",
     "minus": "atk",
     "adds": [
+      "spa",
       "spd",
-      "spe",
-      "def"
+      "spe"
     ],
     "skills": [
       "魔法增效",
@@ -60,7 +60,7 @@
         "nature": "聪明",
         "plus": "spa",
         "minus": "atk",
-        "why": "魔攻↑物攻↓，魔攻136拉满珊瑚"
+        "why": "官方推荐 / 一手配置一致性格：聪明（魔攻↑ 物攻↓）。"
       },
       {
         "nature": "胆小",
@@ -80,7 +80,7 @@
         "nature": "聪明",
         "plus": "spa",
         "minus": "atk",
-        "why": "魔攻↑物攻↓，魔攻珊瑚流"
+        "why": "官方推荐 / 一手配置一致性格：聪明（魔攻↑ 物攻↓）。"
       },
       {
         "nature": "胆小",

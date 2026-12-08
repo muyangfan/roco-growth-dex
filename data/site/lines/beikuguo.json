@@ -21,15 +21,15 @@
   "pvp": [
     {
       "name": "星陨流",
-      "tag": "胆小",
+      "tag": "沉默",
       "blood": "幻",
       "nature": "沉默",
       "plus": "hp",
       "minus": "atk",
       "adds": [
+        "hp",
         "spd",
-        "spa",
-        "spe"
+        "spa"
       ],
       "skills": [
         "心灵洞悉",
@@ -46,9 +46,9 @@
     "plus": "hp",
     "minus": "atk",
     "adds": [
+      "hp",
       "spd",
-      "spa",
-      "spe"
+      "spa"
     ],
     "skills": [
       "心灵洞悉",
@@ -64,7 +64,7 @@
         "nature": "沉默",
         "plus": "hp",
         "minus": "atk",
-        "why": "官方图鉴推荐（生命↑物攻↓），六维最高 生命/魔防"
+        "why": "官方推荐 / 一手配置一致性格：沉默（生命↑ 物攻↓）。"
       },
       {
         "nature": "聪明",
@@ -84,7 +84,7 @@
         "nature": "沉默",
         "plus": "hp",
         "minus": "atk",
-        "why": "官方图鉴推荐（生命↑物攻↓），六维最高 生命/魔防"
+        "why": "官方推荐 / 一手配置一致性格：沉默（生命↑ 物攻↓）。"
       },
       {
         "nature": "聪明",

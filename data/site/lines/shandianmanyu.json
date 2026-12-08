@@ -27,9 +27,9 @@
       "plus": "spe",
       "minus": "atk",
       "adds": [
+        "spe",
         "spa",
-        "spd",
-        "def"
+        "spd"
       ],
       "skills": [
         "魔法增效",
@@ -46,9 +46,9 @@
     "plus": "spe",
     "minus": "atk",
     "adds": [
+      "spe",
       "spa",
-      "spd",
-      "def"
+      "spd"
     ],
     "skills": [
       "魔法增效",
@@ -64,7 +64,7 @@
         "nature": "胆小",
         "plus": "spe",
         "minus": "atk",
-        "why": "速度↑物攻↓，速度115先手生物电"
+        "why": "官方推荐 / 一手配置一致性格：胆小（速度↑ 物攻↓）。"
       },
       {
         "nature": "聪明",
@@ -84,7 +84,7 @@
         "nature": "胆小",
         "plus": "spe",
         "minus": "atk",
-        "why": "速度↑物攻↓，先手魔攻生物电"
+        "why": "官方推荐 / 一手配置一致性格：胆小（速度↑ 物攻↓）。"
       },
       {
         "nature": "聪明",

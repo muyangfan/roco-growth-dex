@@ -25,15 +25,15 @@
   "pvp": [
     {
       "name": "物防坦克流",
-      "tag": "稳重",
+      "tag": "平和",
       "blood": "地",
-      "nature": "稳重",
-      "plus": "def",
-      "minus": "atk",
+      "nature": "平和",
+      "plus": "hp",
+      "minus": "spa",
       "adds": [
+        "def",
         "hp",
-        "spd",
-        "spa"
+        "spd"
       ],
       "skills": [
         "岩石爆",
@@ -46,13 +46,13 @@
     }
   ],
   "pve": {
-    "nature": "稳重",
-    "plus": "def",
-    "minus": "atk",
+    "nature": "平和",
+    "plus": "hp",
+    "minus": "spa",
     "adds": [
+      "def",
       "hp",
-      "spd",
-      "spa"
+      "spd"
     ],
     "skills": [
       "岩石爆",
@@ -65,42 +65,42 @@
   "natureRank": {
     "pve": [
       {
-        "nature": "稳重",
-        "plus": "def",
-        "minus": "atk",
-        "why": "物防↑物攻↓，物防146拉满站场"
-      },
-      {
         "nature": "平和",
         "plus": "hp",
         "minus": "spa",
-        "why": "生命↑魔攻↓，生命112续航"
+        "why": "官方推荐 / 一手配置一致性格：平和（生命↑ 魔攻↓）。"
       },
       {
         "nature": "胆小",
         "plus": "spe",
         "minus": "atk",
         "why": "速度↑物攻↓，速度70先手"
+      },
+      {
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "why": "备选：生命↑ 物攻↓，按同向增减补齐推荐排行。"
       }
     ],
     "pvp": [
       {
-        "nature": "稳重",
-        "plus": "def",
-        "minus": "atk",
-        "why": "物防↑物攻↓，物防坦克站场"
-      },
-      {
         "nature": "平和",
         "plus": "hp",
         "minus": "spa",
-        "why": "生命↑魔攻↓，站场更持久"
+        "why": "官方推荐 / 一手配置一致性格：平和（生命↑ 魔攻↓）。"
       },
       {
         "nature": "胆小",
         "plus": "spe",
         "minus": "atk",
         "why": "速度↑物攻↓，先手岩石爆"
+      },
+      {
+        "nature": "沉默",
+        "plus": "hp",
+        "minus": "atk",
+        "why": "备选：生命↑ 物攻↓，按同向增减补齐推荐排行。"
       }
     ]
   },

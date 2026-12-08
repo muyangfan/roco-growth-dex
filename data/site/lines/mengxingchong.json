@@ -25,15 +25,15 @@
   "pvp": [
     {
       "name": "魔攻契约流",
-      "tag": "聪明",
+      "tag": "开朗",
       "blood": "虫",
       "nature": "开朗",
       "plus": "spe",
       "minus": "spa",
       "adds": [
+        "spe",
         "spd",
-        "hp",
-        "atk"
+        "hp"
       ],
       "skills": [
         "魔法增效",
@@ -50,9 +50,9 @@
     "plus": "spe",
     "minus": "spa",
     "adds": [
+      "spe",
       "spd",
-      "hp",
-      "atk"
+      "hp"
     ],
     "skills": [
       "魔法增效",
@@ -68,7 +68,7 @@
         "nature": "开朗",
         "plus": "spe",
         "minus": "spa",
-        "why": "官方图鉴推荐（速度↑魔攻↓），六维最高 速度/魔防"
+        "why": "官方推荐 / 一手配置一致性格：开朗（速度↑ 魔攻↓）。"
       },
       {
         "nature": "胆小",
@@ -88,7 +88,7 @@
         "nature": "开朗",
         "plus": "spe",
         "minus": "spa",
-        "why": "官方图鉴推荐（速度↑魔攻↓），六维最高 速度/魔防"
+        "why": "官方推荐 / 一手配置一致性格：开朗（速度↑ 魔攻↓）。"
       },
       {
         "nature": "胆小",

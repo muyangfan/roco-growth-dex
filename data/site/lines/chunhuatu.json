@@ -25,15 +25,15 @@
   "pvp": [
     {
       "name": "物攻速攻流",
-      "tag": "开朗",
+      "tag": "平和",
       "blood": "草",
-      "nature": "开朗",
-      "plus": "spe",
+      "nature": "平和",
+      "plus": "hp",
       "minus": "spa",
       "adds": [
-        "def",
-        "spd",
-        "atk"
+        "hp",
+        "spe",
+        "def"
       ],
       "skills": [
         "力量增效",
@@ -46,13 +46,13 @@
     }
   ],
   "pve": {
-    "nature": "开朗",
-    "plus": "spe",
+    "nature": "平和",
+    "plus": "hp",
     "minus": "spa",
     "adds": [
-      "def",
-      "spd",
-      "atk"
+      "hp",
+      "spe",
+      "def"
     ],
     "skills": [
       "力量增效",
@@ -65,10 +65,10 @@
   "natureRank": {
     "pve": [
       {
-        "nature": "开朗",
-        "plus": "spe",
+        "nature": "平和",
+        "plus": "hp",
         "minus": "spa",
-        "why": "速度↑魔攻↓，速度105先手速攻"
+        "why": "官方推荐 / 一手配置一致性格：平和（生命↑ 魔攻↓）。"
       },
       {
         "nature": "固执",
@@ -85,10 +85,10 @@
     ],
     "pvp": [
       {
-        "nature": "开朗",
-        "plus": "spe",
+        "nature": "平和",
+        "plus": "hp",
         "minus": "spa",
-        "why": "速度↑魔攻↓，先手物攻速攻"
+        "why": "官方推荐 / 一手配置一致性格：平和（生命↑ 魔攻↓）。"
       },
       {
         "nature": "固执",

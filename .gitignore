@@ -16,6 +16,10 @@ dist/
 
 # --- 内置 Python 3.11 + OCR 依赖（383MB，可从 build/requirements.txt 重建）---
 build/python/
+# 一手图鉴抓取缓存（95MB，可用 tools/fetch-rkt-configs.js 重建）
+build/rkt-pages/
+build/team.html
+build/pipaniao.html
 
 # --- 本地参考资料与原始表格（非运行时依赖，178MB / 6MB）---
 .洛克王国世界_全系精灵培养排名图鉴.ref/

@@ -31,9 +31,9 @@
       "plus": "spe",
       "minus": "spa",
       "adds": [
+        "spe",
         "atk",
-        "def",
-        "spd"
+        "def"
       ],
       "skills": [
         "甜心续航",
@@ -50,9 +50,9 @@
     "plus": "spe",
     "minus": "spa",
     "adds": [
+      "spe",
       "atk",
-      "def",
-      "spd"
+      "def"
     ],
     "skills": [
       "甜心续航",
@@ -68,7 +68,7 @@
         "nature": "开朗",
         "plus": "spe",
         "minus": "spa",
-        "why": "速度↑魔攻↓，速度135先手连击"
+        "why": "官方推荐 / 一手配置一致性格：开朗（速度↑ 魔攻↓）。"
       },
       {
         "nature": "固执",
@@ -88,7 +88,7 @@
         "nature": "开朗",
         "plus": "spe",
         "minus": "spa",
-        "why": "速度↑魔攻↓，先手连击滚雪球"
+        "why": "官方推荐 / 一手配置一致性格：开朗（速度↑ 魔攻↓）。"
       },
       {
         "nature": "固执",

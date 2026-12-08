@@ -21,15 +21,15 @@
   "pvp": [
     {
       "name": "偏振反制站场 · 社区归纳",
-      "tag": "社区攻略归纳",
+      "tag": "平和",
       "blood": "血脉未注明",
       "nature": "平和",
       "plus": "hp",
       "minus": "spa",
       "adds": [
+        "hp",
         "def",
-        "atk",
-        "spd"
+        "atk"
       ],
       "skills": [
         "镜像反射",
@@ -45,12 +45,12 @@
     }
   ],
   "pve": {
-    "nature": "冷静",
-    "plus": "spa",
-    "minus": "spe",
+    "nature": "平和",
+    "plus": "hp",
+    "minus": "spa",
     "adds": [
-      "def",
       "hp",
+      "def",
       "atk"
     ],
     "skills": [
@@ -64,10 +64,10 @@
   "natureRank": {
     "pve": [
       {
-        "nature": "冷静",
-        "plus": "spa",
-        "minus": "spe",
-        "why": "第 1 名＝社区魔攻向：魔攻↑速度↓，魔攻 101-107 拉满、减掉极低的速度零损失"
+        "nature": "平和",
+        "plus": "hp",
+        "minus": "spa",
+        "why": "官方推荐 / 一手配置一致性格：平和（生命↑ 魔攻↓）。"
       },
       {
         "nature": "稳重",
@@ -87,7 +87,7 @@
         "nature": "平和",
         "plus": "hp",
         "minus": "spa",
-        "why": "官方图鉴推荐（生命↑魔攻↓），六维最高 物防/魔攻"
+        "why": "官方推荐 / 一手配置一致性格：平和（生命↑ 魔攻↓）。"
       },
       {
         "nature": "冷静",

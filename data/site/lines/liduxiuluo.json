@@ -27,9 +27,9 @@
       "plus": "spe",
       "minus": "spa",
       "adds": [
+        "spe",
         "def",
-        "hp",
-        "atk"
+        "hp"
       ],
       "skills": [
         "力量增效",
@@ -46,9 +46,9 @@
     "plus": "spe",
     "minus": "spa",
     "adds": [
+      "spe",
       "def",
-      "hp",
-      "atk"
+      "hp"
     ],
     "skills": [
       "力量增效",
@@ -64,7 +64,7 @@
         "nature": "开朗",
         "plus": "spe",
         "minus": "spa",
-        "why": "速度↑魔攻↓，速度135先手连击"
+        "why": "官方推荐 / 一手配置一致性格：开朗（速度↑ 魔攻↓）。"
       },
       {
         "nature": "固执",
@@ -84,7 +84,7 @@
         "nature": "开朗",
         "plus": "spe",
         "minus": "spa",
-        "why": "速度↑魔攻↓，先手连击中毒"
+        "why": "官方推荐 / 一手配置一致性格：开朗（速度↑ 魔攻↓）。"
       },
       {
         "nature": "固执",

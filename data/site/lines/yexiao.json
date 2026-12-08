@@ -31,9 +31,9 @@
       "plus": "spa",
       "minus": "atk",
       "adds": [
+        "spa",
         "hp",
-        "spd",
-        "def"
+        "spd"
       ],
       "skills": [
         "嘲弄",
@@ -50,9 +50,9 @@
     "plus": "spa",
     "minus": "atk",
     "adds": [
+      "spa",
       "hp",
-      "spd",
-      "def"
+      "spd"
     ],
     "skills": [
       "嘲弄",
@@ -68,7 +68,7 @@
         "nature": "聪明",
         "plus": "spa",
         "minus": "atk",
-        "why": "魔攻↑物攻↓，魔攻61拉满搜刮"
+        "why": "官方推荐 / 一手配置一致性格：聪明（魔攻↑ 物攻↓）。"
       },
       {
         "nature": "胆小",
@@ -88,7 +88,7 @@
         "nature": "聪明",
         "plus": "spa",
         "minus": "atk",
-        "why": "魔攻↑物攻↓，魔攻搜刮流"
+        "why": "官方推荐 / 一手配置一致性格：聪明（魔攻↑ 物攻↓）。"
       },
       {
         "nature": "胆小",

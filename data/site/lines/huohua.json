@@ -25,15 +25,15 @@
   "pvp": [
     {
       "name": "多核拼好队",
-      "tag": "容错率高",
+      "tag": "开朗",
       "blood": "首领血脉",
       "nature": "开朗",
       "plus": "spe",
       "minus": "spa",
       "adds": [
+        "spe",
         "atk",
-        "hp",
-        "def"
+        "hp"
       ],
       "skills": [
         "火焰切割",
@@ -115,8 +115,8 @@
       "plus": "spd",
       "minus": "def",
       "adds": [
+        "spd",
         "atk",
-        "hp",
         "spe"
       ],
       "skills": [
@@ -137,13 +137,13 @@
     }
   ],
   "pve": {
-    "nature": "固执",
-    "plus": "atk",
+    "nature": "开朗",
+    "plus": "spe",
     "minus": "spa",
     "adds": [
+      "atk",
       "spe",
-      "hp",
-      "def"
+      "hp"
     ],
     "skills": [
       "山火",
@@ -156,10 +156,10 @@
   "natureRank": {
     "pve": [
       {
-        "nature": "固执",
-        "plus": "atk",
+        "nature": "开朗",
+        "plus": "spe",
         "minus": "spa",
-        "why": "第 1 名＝本页培养结论：物攻↑魔攻↓，PVE 主 C 输出最大化，减魔攻零损失"
+        "why": "官方推荐 / 一手配置一致性格：开朗（速度↑ 魔攻↓）。"
       },
       {
         "nature": "平和",
@@ -179,7 +179,7 @@
         "nature": "开朗",
         "plus": "spe",
         "minus": "spa",
-        "why": "第 1 名＝图鉴队伍主流：速度↑魔攻↓，先手权优先"
+        "why": "官方推荐 / 一手配置一致性格：开朗（速度↑ 魔攻↓）。"
       },
       {
         "nature": "固执",

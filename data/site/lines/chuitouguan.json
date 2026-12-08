@@ -20,15 +20,15 @@
   "pvp": [
     {
       "name": "迅捷消耗反制流 · 本站推导",
-      "tag": "本站分析推导",
+      "tag": "聪明",
       "blood": "血脉未注明（单体无进化链，血脉按携带技能池自选，建议优先物攻/速度侧）",
-      "nature": "开朗",
-      "plus": "spe",
-      "minus": "spa",
+      "nature": "聪明",
+      "plus": "spa",
+      "minus": "atk",
       "adds": [
+        "spa",
         "hp",
-        "def",
-        "spd"
+        "spe"
       ],
       "skills": [
         "飞羽",
@@ -44,13 +44,13 @@
     }
   ],
   "pve": {
-    "nature": "沉默",
-    "plus": "hp",
+    "nature": "聪明",
+    "plus": "spa",
     "minus": "atk",
     "adds": [
-      "spe",
-      "def",
-      "spd"
+      "spa",
+      "hp",
+      "spe"
     ],
     "skills": [
       "风矢",
@@ -63,10 +63,10 @@
   "natureRank": {
     "pve": [
       {
-        "nature": "沉默",
-        "plus": "hp",
+        "nature": "聪明",
+        "plus": "spa",
         "minus": "atk",
-        "why": "官方图鉴推荐（生命↑物攻↓），六维最高 生命/速度"
+        "why": "官方推荐 / 一手配置一致性格：聪明（魔攻↑ 物攻↓）。"
       },
       {
         "nature": "开朗",
@@ -83,10 +83,10 @@
     ],
     "pvp": [
       {
-        "nature": "开朗",
-        "plus": "spe",
-        "minus": "spa",
-        "why": "第 1 名＝迅捷消耗反制流（本站推导）：速度↑魔攻↓，迅捷 + 高速双保险，飞羽驱散 + 咆哮压制 + 潮涌迅捷主伤"
+        "nature": "聪明",
+        "plus": "spa",
+        "minus": "atk",
+        "why": "官方推荐 / 一手配置一致性格：聪明（魔攻↑ 物攻↓）。"
       },
       {
         "nature": "固执",

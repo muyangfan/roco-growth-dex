@@ -31,9 +31,9 @@
       "plus": "spe",
       "minus": "atk",
       "adds": [
+        "spe",
         "spd",
-        "spa",
-        "hp"
+        "spa"
       ],
       "skills": [
         "星轨裂变",
@@ -50,9 +50,9 @@
     "plus": "spe",
     "minus": "atk",
     "adds": [
+      "spe",
       "spd",
-      "spa",
-      "hp"
+      "spa"
     ],
     "skills": [
       "星轨裂变",
@@ -68,7 +68,7 @@
         "nature": "胆小",
         "plus": "spe",
         "minus": "atk",
-        "why": "速度↑物攻↓，速度130先手星陨"
+        "why": "官方推荐 / 一手配置一致性格：胆小（速度↑ 物攻↓）。"
       },
       {
         "nature": "聪明",
@@ -88,7 +88,7 @@
         "nature": "胆小",
         "plus": "spe",
         "minus": "atk",
-        "why": "速度↑物攻↓，先手星陨流"
+        "why": "官方推荐 / 一手配置一致性格：胆小（速度↑ 物攻↓）。"
       },
       {
         "nature": "聪明",

@@ -21,14 +21,14 @@
   "pvp": [
     {
       "name": "魔攻侵蚀流",
-      "tag": "聪明",
+      "tag": "沉默",
       "blood": "水",
-      "nature": "聪明",
-      "plus": "spa",
+      "nature": "沉默",
+      "plus": "hp",
       "minus": "atk",
       "adds": [
-        "spd",
         "hp",
+        "spd",
         "spe"
       ],
       "skills": [
@@ -42,12 +42,12 @@
     }
   ],
   "pve": {
-    "nature": "聪明",
-    "plus": "spa",
+    "nature": "沉默",
+    "plus": "hp",
     "minus": "atk",
     "adds": [
-      "spd",
       "hp",
+      "spd",
       "spe"
     ],
     "skills": [
@@ -61,10 +61,10 @@
   "natureRank": {
     "pve": [
       {
-        "nature": "聪明",
-        "plus": "spa",
+        "nature": "沉默",
+        "plus": "hp",
         "minus": "atk",
-        "why": "魔攻↑物攻↓，魔攻68拉满侵蚀"
+        "why": "官方推荐 / 一手配置一致性格：沉默（生命↑ 物攻↓）。"
       },
       {
         "nature": "胆小",
@@ -81,10 +81,10 @@
     ],
     "pvp": [
       {
-        "nature": "聪明",
-        "plus": "spa",
+        "nature": "沉默",
+        "plus": "hp",
         "minus": "atk",
-        "why": "魔攻↑物攻↓，魔攻侵蚀流"
+        "why": "官方推荐 / 一手配置一致性格：沉默（生命↑ 物攻↓）。"
       },
       {
         "nature": "胆小",

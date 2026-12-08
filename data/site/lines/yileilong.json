@@ -21,15 +21,15 @@
   "pvp": [
     {
       "name": "伊兰龙蓄力爆发 · 社区主流",
-      "tag": "社区攻略归纳",
+      "tag": "胆小",
       "blood": "血脉未注明",
       "nature": "胆小",
       "plus": "spe",
       "minus": "atk",
       "adds": [
+        "spe",
         "spa",
-        "hp",
-        "spd"
+        "hp"
       ],
       "skills": [
         "龙吟",
@@ -45,13 +45,13 @@
     }
   ],
   "pve": {
-    "nature": "聪明",
-    "plus": "spa",
+    "nature": "胆小",
+    "plus": "spe",
     "minus": "atk",
     "adds": [
-      "hp",
-      "spd",
-      "spe"
+      "spe",
+      "spa",
+      "hp"
     ],
     "skills": [
       "魔法增效",
@@ -64,10 +64,10 @@
   "natureRank": {
     "pve": [
       {
-        "nature": "聪明",
-        "plus": "spa",
+        "nature": "胆小",
+        "plus": "spe",
         "minus": "atk",
-        "why": "第 1 名＝本页培养结论：魔攻↑物攻↓，魔攻爆发拉满；物攻 73（第三方图鉴）减了不亏"
+        "why": "官方推荐 / 一手配置一致性格：胆小（速度↑ 物攻↓）。"
       },
       {
         "nature": "冷静",
@@ -87,7 +87,7 @@
         "nature": "胆小",
         "plus": "spe",
         "minus": "atk",
-        "why": "第 1 名＝社区攻略方向（925G）：速度↑物攻↓，资质速度优先抢先手，物攻 73 减了零损失"
+        "why": "官方推荐 / 一手配置一致性格：胆小（速度↑ 物攻↓）。"
       },
       {
         "nature": "聪明",

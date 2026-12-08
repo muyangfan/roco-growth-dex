@@ -17,14 +17,14 @@
   "pvp": [
     {
       "name": "魔攻美拉德流",
-      "tag": "聪明",
+      "tag": "固执",
       "blood": "水",
       "nature": "固执",
       "plus": "atk",
       "minus": "spa",
       "adds": [
+        "atk",
         "hp",
-        "spd",
         "spe"
       ],
       "skills": [
@@ -42,8 +42,8 @@
     "plus": "atk",
     "minus": "spa",
     "adds": [
+      "atk",
       "hp",
-      "spd",
       "spe"
     ],
     "skills": [
@@ -60,7 +60,7 @@
         "nature": "固执",
         "plus": "atk",
         "minus": "spa",
-        "why": "官方图鉴推荐（物攻↑魔攻↓），六维最高 生命/魔防"
+        "why": "官方推荐 / 一手配置一致性格：固执（物攻↑ 魔攻↓）。"
       },
       {
         "nature": "胆小",
@@ -80,7 +80,7 @@
         "nature": "固执",
         "plus": "atk",
         "minus": "spa",
-        "why": "官方图鉴推荐（物攻↑魔攻↓），六维最高 生命/魔防"
+        "why": "官方推荐 / 一手配置一致性格：固执（物攻↑ 魔攻↓）。"
       },
       {
         "nature": "胆小",

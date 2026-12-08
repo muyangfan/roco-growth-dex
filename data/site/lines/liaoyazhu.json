@@ -27,9 +27,9 @@
       "plus": "atk",
       "minus": "spa",
       "adds": [
+        "atk",
         "hp",
-        "def",
-        "spd"
+        "def"
       ],
       "skills": [
         "力量增效",
@@ -46,9 +46,9 @@
     "plus": "atk",
     "minus": "spa",
     "adds": [
+      "atk",
       "hp",
-      "def",
-      "spd"
+      "def"
     ],
     "skills": [
       "力量增效",
@@ -64,7 +64,7 @@
         "nature": "固执",
         "plus": "atk",
         "minus": "spa",
-        "why": "物攻↑魔攻↓，物攻119拉满输出"
+        "why": "官方推荐 / 一手配置一致性格：固执（物攻↑ 魔攻↓）。"
       },
       {
         "nature": "开朗",
@@ -84,7 +84,7 @@
         "nature": "固执",
         "plus": "atk",
         "minus": "spa",
-        "why": "物攻↑魔攻↓，物攻坦克输出"
+        "why": "官方推荐 / 一手配置一致性格：固执（物攻↑ 魔攻↓）。"
       },
       {
         "nature": "开朗",

@@ -25,15 +25,15 @@
   "pvp": [
     {
       "name": "魔攻续航流",
-      "tag": "聪明",
+      "tag": "固执",
       "blood": "水",
-      "nature": "平和",
-      "plus": "hp",
+      "nature": "固执",
+      "plus": "atk",
       "minus": "spa",
       "adds": [
+        "hp",
         "spd",
-        "atk",
-        "spe"
+        "atk"
       ],
       "skills": [
         "魔法增效",
@@ -46,13 +46,13 @@
     }
   ],
   "pve": {
-    "nature": "平和",
-    "plus": "hp",
+    "nature": "固执",
+    "plus": "atk",
     "minus": "spa",
     "adds": [
+      "hp",
       "spd",
-      "atk",
-      "spe"
+      "atk"
     ],
     "skills": [
       "魔法增效",
@@ -65,10 +65,10 @@
   "natureRank": {
     "pve": [
       {
-        "nature": "平和",
-        "plus": "hp",
+        "nature": "固执",
+        "plus": "atk",
         "minus": "spa",
-        "why": "官方图鉴推荐（生命↑魔攻↓），六维最高 魔防/生命"
+        "why": "官方推荐 / 一手配置一致性格：固执（物攻↑ 魔攻↓）。"
       },
       {
         "nature": "胆小",
@@ -85,10 +85,10 @@
     ],
     "pvp": [
       {
-        "nature": "平和",
-        "plus": "hp",
+        "nature": "固执",
+        "plus": "atk",
         "minus": "spa",
-        "why": "官方图鉴推荐（生命↑魔攻↓），六维最高 魔防/生命"
+        "why": "官方推荐 / 一手配置一致性格：固执（物攻↑ 魔攻↓）。"
       },
       {
         "nature": "胆小",
