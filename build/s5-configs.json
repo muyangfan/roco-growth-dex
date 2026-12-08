@@ -1,0 +1,142 @@
+{
+  "_meta": {
+    "captured": "2026-12-08",
+    "natureTable": "data/spirits.json natures（手游 30 种，按增减查表）",
+    "sources": {
+      "baikaishui": "https://mp.weixin.qq.com/s?__biz=MzY5NDQ3NDYwMg==&mid=2247484126&idx=1&sn=bdd1d30fa2581304e6da9392f3ca19f6",
+      "wywyx": "https://www.wywyx.com/gonglue/604308.html",
+      "linglan": "https://mp.weixin.qq.com/s?__biz=MzI3ODU0OTc5MQ==&mid=2247485459&idx=1&sn=3fefc10a6d184ef6522bfe2ad61dee04",
+      "gedou": "https://news.17173.com/content/03192026/094531863.shtml"
+    },
+    "note": "性格增减、个体资质三项、技能四项均按一手攻略原文录入；手游性格名按增减查表映射，不按社区旧名。"
+  },
+  "lines": {
+    "xiaominglong": {
+      "source": "baikaishui",
+      "target": "冥古龙",
+      "up": "atk", "down": "spa", "nature": "固执",
+      "adds": ["hp", "atk", "spe"],
+      "skills": ["荒芜之噬", "力量增效", "撞鬼", "撕裂"],
+      "blood": ["武", "地"], "alt": "撕裂可换跺地",
+      "pve": "固执", "pvp": "固执"
+    },
+    "chenjinshou": {
+      "source": "baikaishui",
+      "target": "龙嵴金脉",
+      "up": "hp", "down": "spa", "nature": "平和",
+      "adds": ["hp", "atk", "spd"],
+      "skills": ["过充电", "泥浆铠甲", "休息回复", "电磁偏转"],
+      "blood": ["普通", "恶"], "alt": "休息回复可换贪婪",
+      "pve": "平和", "pvp": "平和"
+    },
+    "diyinlian": {
+      "source": "baikaishui",
+      "target": "地绡银龙",
+      "up": "spe", "down": "atk", "nature": "胆小",
+      "adds": ["hp", "spa", "spe"],
+      "skills": ["扬尘", "矿物置换", "碎银", "沙涌"],
+      "blood": ["草", "冰"], "alt": "沙涌可换借用/绵里藏针",
+      "pve": "胆小", "pvp": "胆小"
+    },
+    "leleshark": {
+      "source": "baikaishui",
+      "target": "阿瓦鲨",
+      "up": "atk", "down": "spa", "nature": "固执",
+      "adds": ["hp", "atk", "spe"],
+      "skills": ["洗礼", "离岸流", "丢冰块", "续杯"],
+      "blood": ["火", "地"], "alt": "丢冰块可换先发制人；推荐虎纹鲨形态",
+      "pve": "固执", "pvp": "固执"
+    },
+    "danbaodan": {
+      "source": "baikaishui",
+      "target": "鸡麻麻",
+      "up": "hp", "down": "spe", "nature": "踏实",
+      "adds": ["hp", "def", "spd"],
+      "skills": ["筑梦", "吓退", "倾泻", "飞羽"],
+      "blood": ["普通"], "alt": "飞羽可换休息回复",
+      "pve": "踏实", "pvp": "踏实"
+    },
+    "xiexienai": {
+      "source": "baikaishui",
+      "target": "沙咔蟹",
+      "up": "atk", "down": "spa", "nature": "固执",
+      "adds": ["hp", "atk", "spd"],
+      "skills": ["水刃", "藤绞", "等价交换", "仙人掌刺击"],
+      "blood": ["草", "恶"], "alt": "可换力量增效/借用/斩断",
+      "pve": "固执", "pvp": "固执"
+    },
+    "jingyu": {
+      "source": "baikaishui",
+      "target": "圆环鲸羽",
+      "up": "hp", "down": "atk", "nature": "沉默",
+      "adds": ["hp", "def", "spd"],
+      "skills": ["冬至", "严霜", "寒风吹", "吹散"],
+      "blood": ["普通", "毒"], "alt": "寒风吹可换血脉技能",
+      "pve": "沉默", "pvp": "沉默"
+    },
+    "doulinge": {
+      "source": "baikaishui",
+      "target": "刨雪鹅",
+      "up": "hp", "down": "spa", "nature": "平和",
+      "adds": ["hp", "def", "spd"],
+      "skills": ["打喷嚏", "冰墙", "热身运动", "暴风雪"],
+      "blood": ["普通"], "alt": "暴风雪可换休息回复",
+      "pve": "平和", "pvp": "平和"
+    },
+    "xiguaichong": {
+      "source": "baikaishui",
+      "target": "冬虫夏瓜",
+      "up": "hp", "down": "atk", "nature": "沉默",
+      "adds": ["hp", "def", "spd"],
+      "skills": ["纤维化", "移花接木", "夏蛰", "根吸收"],
+      "blood": ["虫"], "alt": "纤维化可换掩护",
+      "pve": "沉默", "pvp": "沉默"
+    },
+    "xiaojianying": {
+      "source": "baikaishui",
+      "target": "影子剪纸",
+      "up": "spe", "down": "spa", "nature": "开朗",
+      "adds": ["hp", "atk", "spe"],
+      "skills": ["灵扰", "离魂术", "叠加态", "取念"],
+      "blood": ["武"], "alt": "叠加态可换力量增效",
+      "pve": "开朗", "pvp": "开朗"
+    },
+    "diliutun": {
+      "source": "baikaishui",
+      "target": "滴廿豚",
+      "up": "hp", "down": "spa", "nature": "平和",
+      "adds": ["hp", "def", "spd"],
+      "skills": ["混合态", "投毒", "溶解", "连续毒针"],
+      "blood": ["毒", "幽"], "alt": "投毒可换复写",
+      "pve": "平和", "pvp": "平和"
+    },
+    "chaonengabu": {
+      "source": "baikaishui",
+      "target": "阿布/超能阿布",
+      "up": "atk", "down": "spa", "nature": "固执",
+      "adds": ["hp", "atk", "spe"],
+      "skills": ["架势", "圣龙狂斩", "火焰切割", "龙吟"],
+      "blood": ["恶"], "alt": "可换隼鳞/借用/光刃；速度或物攻均可，PVP 取开朗抢先手、PVE 取固执拉大招伤害",
+      "pve": "固执", "pvp": "开朗",
+      "pvpNature": { "up": "spe", "down": "spa" }
+    },
+    "daidialing": {
+      "source": "linglan",
+      "target": "铃兰夫人",
+      "up": "hp", "down": "spe", "nature": "踏实",
+      "adds": ["hp", "def", "spd"],
+      "skills": ["筑梦", "维管束重构", "恋恋不舍", "纤维化"],
+      "blood": ["萌", "草"], "alt": "配鸡麻麻筑梦开霞光梦境；特性幸福铃音每回合挂 3 层寄生",
+      "pve": "踏实", "pvp": "踏实"
+    },
+    "gedouxiaoba": {
+      "source": "gedou",
+      "target": "格斗小八",
+      "up": "hp", "down": "spa", "nature": "平和",
+      "adds": ["hp", "def", "spd"],
+      "skills": ["听桥", "风墙", "斩断", "超级糖果"],
+      "blood": ["武", "翼"], "alt": "防御技能应对成功时速度永久 +40",
+      "pve": "平和", "pvp": "平和"
+    }
+  }
+}
