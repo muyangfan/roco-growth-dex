@@ -955,8 +955,8 @@ ok(d.includes('金属噪音') && d.includes('胆小'),
 d = renderPage(path.join(OUT, 'pets', 'emolang', 'index.html'), '?scene=pve');
 ok(d.includes('NO.131') && d.includes('恶魔狼') && d.includes('悲悯'),
   '恶魔狼渲染 NO.131 与特性悲悯');
-ok(d.includes('怒火') && d.includes('开朗'),
-  '恶魔狼 PVE 开朗物攻消耗流');
+ok(d.includes('撕咬') && d.includes('开朗'),
+  '恶魔狼 PVE 开朗物攻消耗流（官方技能池重配）');
 d = renderPage(path.join(OUT, 'pets', 'xiaojudy', 'index.html'), '?scene=pvp');
 ok(d.includes('NO.116') && d.includes('白金独角兽') && d.includes('目空'),
   '小独角兽线渲染 NO.116→117 与特性目空');
