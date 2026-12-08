@@ -20,6 +20,10 @@ build/python/
 build/rkt-pages/
 build/team.html
 build/pipaniao.html
+build/s5-wywyx.html
+build/s5imgs/
+build/config-mismatch.json
+build/wywyx-skills.json
 
 # --- 本地参考资料与原始表格（非运行时依赖，178MB / 6MB）---
 .洛克王国世界_全系精灵培养排名图鉴.ref/
