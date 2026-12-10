@@ -1,0 +1,759 @@
+{
+  "stats": {
+    "lines": 211,
+    "cfgChecked": 504,
+    "skillRefs": 2014,
+    "noWyRef": 29,
+    "aOk": 364,
+    "aOrder": 0,
+    "bOk": 149,
+    "bSkip": 29
+  },
+  "problems": {
+    "A": [],
+    "B": [
+      {
+        "no": 75,
+        "line": "baifalanren",
+        "verdict": "rkt-err(research缓存支持wywyx)",
+        "rkt": {
+          "hp": 156,
+          "atk": 167,
+          "spa": 70,
+          "def": 143,
+          "spd": 117,
+          "spe": 75
+        },
+        "wy": {
+          "hp": 144,
+          "atk": 157,
+          "spa": 64,
+          "def": 135,
+          "spd": 110,
+          "spe": 75
+        },
+        "diff": "生命 156/144, 物攻 167/157, 物防 143/135, 魔攻 70/64, 魔防 117/110"
+      },
+      {
+        "no": 178,
+        "line": "banxiao",
+        "verdict": "rkt-err(research缓存支持wywyx)",
+        "rkt": {
+          "hp": 109,
+          "atk": 112,
+          "spa": 112,
+          "def": 102,
+          "spd": 114,
+          "spe": 115
+        },
+        "wy": {
+          "hp": 89,
+          "atk": 112,
+          "spa": 112,
+          "def": 89,
+          "spd": 100,
+          "spe": 115
+        },
+        "diff": "生命 109/89, 物防 102/89, 魔防 114/100"
+      },
+      {
+        "no": 65,
+        "line": "bengbeng",
+        "verdict": "no-ref(research缓存无此形态,需人工)",
+        "rkt": {
+          "hp": 60,
+          "atk": 64,
+          "spa": 66,
+          "def": 44,
+          "spd": 63,
+          "spe": 51
+        },
+        "wy": {
+          "hp": 100,
+          "atk": 107,
+          "spa": 110,
+          "def": 73,
+          "spd": 105,
+          "spe": 85
+        },
+        "diff": "生命 60/100, 物攻 64/107, 物防 44/73, 魔攻 66/110, 魔防 63/105, 速度 51/85"
+      },
+      {
+        "no": 182,
+        "line": "caotouya",
+        "verdict": "wywyx-err(research缓存支持rkt)",
+        "rkt": {
+          "hp": 92,
+          "atk": 79,
+          "spa": 24,
+          "def": 66,
+          "spd": 50,
+          "spe": 92
+        },
+        "wy": {
+          "hp": 90,
+          "atk": 113,
+          "spa": 109,
+          "def": 111,
+          "spd": 77,
+          "spe": 100
+        },
+        "diff": "生命 92/90, 物攻 79/113, 物防 66/111, 魔攻 24/109, 魔防 50/77, 速度 92/100"
+      },
+      {
+        "no": 53,
+        "line": "dudubao",
+        "verdict": "both-match(research缓存均匹配,形态口径不同)",
+        "rkt": {
+          "hp": 137,
+          "atk": 36,
+          "spa": 102,
+          "def": 89,
+          "spd": 104,
+          "spe": 105
+        },
+        "wy": {
+          "hp": 110,
+          "atk": 29,
+          "spa": 82,
+          "def": 71,
+          "spd": 83,
+          "spe": 84
+        },
+        "diff": "生命 137/110, 物攻 36/29, 物防 89/71, 魔攻 102/82, 魔防 104/83, 速度 105/84"
+      },
+      {
+        "no": 31,
+        "line": "emoding",
+        "verdict": "rkt-err(research缓存支持wywyx)",
+        "rkt": {
+          "hp": 117,
+          "atk": 125,
+          "spa": 53,
+          "def": 103,
+          "spd": 73,
+          "spe": 105
+        },
+        "wy": {
+          "hp": 108,
+          "atk": 140,
+          "spa": 55,
+          "def": 73,
+          "spd": 54,
+          "spe": 105
+        },
+        "diff": "生命 117/108, 物攻 125/140, 物防 103/73, 魔攻 53/55, 魔防 73/54"
+      },
+      {
+        "no": 215,
+        "line": "emohongzuan",
+        "verdict": "wywyx-err(research缓存支持rkt)",
+        "rkt": {
+          "hp": 100,
+          "atk": 147,
+          "spa": 137,
+          "def": 108,
+          "spd": 89,
+          "spe": 115
+        },
+        "wy": {
+          "hp": 100,
+          "atk": 147,
+          "spa": 137,
+          "def": 89,
+          "spd": 108,
+          "spe": 115
+        },
+        "diff": "物防 108/89, 魔防 89/108"
+      },
+      {
+        "no": 91,
+        "line": "guaiguaihu",
+        "verdict": "both-match(research缓存均匹配,形态口径不同)",
+        "rkt": {
+          "hp": 125,
+          "atk": 95,
+          "spa": 86,
+          "def": 138,
+          "spd": 97,
+          "spe": 115
+        },
+        "wy": {
+          "hp": 132,
+          "atk": 93,
+          "spa": 87,
+          "def": 130,
+          "spd": 90,
+          "spe": 120
+        },
+        "diff": "生命 125/132, 物攻 95/93, 物防 138/130, 魔攻 86/87, 魔防 97/90, 速度 115/120"
+      },
+      {
+        "no": 315,
+        "line": "guodong",
+        "verdict": "no-ref(research缓存无此形态,需人工)",
+        "rkt": {
+          "hp": 101,
+          "atk": 32,
+          "spa": 101,
+          "def": 94,
+          "spd": 98,
+          "spe": 120
+        },
+        "wy": {
+          "hp": 133,
+          "atk": 34,
+          "spa": 89,
+          "def": 81,
+          "spd": 105,
+          "spe": 120
+        },
+        "diff": "生命 101/133, 物攻 32/34, 物防 94/81, 魔攻 101/89, 魔防 98/105"
+      },
+      {
+        "no": 302,
+        "line": "huajianfashishou",
+        "verdict": "no-ref(research缓存无此形态,需人工)",
+        "rkt": {
+          "hp": 101,
+          "atk": 53,
+          "spa": 131,
+          "def": 94,
+          "spd": 120,
+          "spe": 120
+        },
+        "wy": {
+          "hp": 126,
+          "atk": 147,
+          "spa": 63,
+          "def": 100,
+          "spd": 76,
+          "spe": 92
+        },
+        "diff": "生命 101/126, 物攻 53/147, 物防 94/100, 魔攻 131/63, 魔防 120/76, 速度 120/92"
+      },
+      {
+        "no": 417,
+        "line": "jiaer",
+        "verdict": "no-ref(research缓存无此形态,需人工)",
+        "rkt": {
+          "hp": 103,
+          "atk": 36,
+          "spa": 94,
+          "def": 84,
+          "spd": 124,
+          "spe": 110
+        },
+        "wy": {
+          "hp": 84,
+          "atk": 35,
+          "spa": 104,
+          "def": 110,
+          "spd": 94,
+          "spe": 124
+        },
+        "diff": "生命 103/84, 物攻 36/35, 物防 84/110, 魔攻 94/104, 魔防 124/94, 速度 110/124"
+      },
+      {
+        "no": 290,
+        "line": "jiemiegulong",
+        "verdict": "no-ref(research缓存无此形态,需人工)",
+        "rkt": {
+          "hp": 120,
+          "atk": 137,
+          "spa": 50,
+          "def": 104,
+          "spd": 81,
+          "spe": 60
+        },
+        "wy": {
+          "hp": 143,
+          "atk": 165,
+          "spa": 55,
+          "def": 139,
+          "spd": 107,
+          "spe": 70
+        },
+        "diff": "生命 120/143, 物攻 137/165, 物防 104/139, 魔攻 50/55, 魔防 81/107, 速度 60/70"
+      },
+      {
+        "no": 79,
+        "line": "juhuali",
+        "verdict": "rkt-err(research缓存支持wywyx)",
+        "rkt": {
+          "hp": 120,
+          "atk": 56,
+          "spa": 127,
+          "def": 84,
+          "spd": 125,
+          "spe": 60
+        },
+        "wy": {
+          "hp": 106,
+          "atk": 49,
+          "spa": 116,
+          "def": 77,
+          "spd": 115,
+          "spe": 60
+        },
+        "diff": "生命 120/106, 物攻 56/49, 物防 84/77, 魔攻 127/116, 魔防 125/115"
+      },
+      {
+        "no": 187,
+        "line": "kaluoer",
+        "verdict": "no-ref(research缓存无此形态,需人工)",
+        "rkt": {
+          "hp": 114,
+          "atk": 112,
+          "spa": 117,
+          "def": 90,
+          "spd": 134,
+          "spe": 90
+        },
+        "wy": {
+          "hp": 114,
+          "atk": 102,
+          "spa": 107,
+          "def": 82,
+          "spd": 124,
+          "spe": 90
+        },
+        "diff": "物攻 112/102, 物防 90/82, 魔攻 117/107, 魔防 134/124"
+      },
+      {
+        "no": 94,
+        "line": "lcaojingling",
+        "verdict": "rkt-err(research缓存支持wywyx)",
+        "rkt": {
+          "hp": 109,
+          "atk": 48,
+          "spa": 120,
+          "def": 115,
+          "spd": 147,
+          "spe": 90
+        },
+        "wy": {
+          "hp": 99,
+          "atk": 43,
+          "spa": 112,
+          "def": 109,
+          "spd": 139,
+          "spe": 90
+        },
+        "diff": "生命 109/99, 物攻 48/43, 物防 115/109, 魔攻 120/112, 魔防 147/139"
+      },
+      {
+        "no": 218,
+        "line": "liehuoshouhu",
+        "verdict": "no-ref(research缓存无此形态,需人工)",
+        "rkt": {
+          "hp": 105,
+          "atk": 117,
+          "spa": 49,
+          "def": 135,
+          "spd": 93,
+          "spe": 65
+        },
+        "wy": {
+          "hp": 105,
+          "atk": 117,
+          "spa": 49,
+          "def": 135,
+          "spd": 92,
+          "spe": 65
+        },
+        "diff": "魔防 93/92"
+      },
+      {
+        "no": 433,
+        "line": "liumingkandela",
+        "verdict": "no-ref(research缓存无此形态,需人工)",
+        "rkt": {
+          "hp": 121,
+          "atk": 96,
+          "spa": 104,
+          "def": 108,
+          "spd": 123,
+          "spe": 105
+        },
+        "wy": {
+          "hp": 111,
+          "atk": 109,
+          "spa": 118,
+          "def": 108,
+          "spd": 123,
+          "spe": 105
+        },
+        "diff": "生命 121/111, 物攻 96/109, 魔攻 104/118"
+      },
+      {
+        "no": 34,
+        "line": "maomao",
+        "verdict": "wywyx-err(research缓存支持rkt)",
+        "rkt": {
+          "hp": 32,
+          "atk": 28,
+          "spa": 28,
+          "def": 40,
+          "spd": 40,
+          "spe": 60
+        },
+        "wy": {
+          "hp": 53,
+          "atk": 46,
+          "spa": 46,
+          "def": 66,
+          "spd": 66,
+          "spe": 100
+        },
+        "diff": "生命 32/53, 物攻 28/46, 物防 40/66, 魔攻 28/46, 魔防 40/66, 速度 60/100"
+      },
+      {
+        "no": 58,
+        "line": "mengyou",
+        "verdict": "no-ref(research缓存无此形态,需人工)",
+        "rkt": {
+          "hp": 90,
+          "atk": 52,
+          "spa": 125,
+          "def": 60,
+          "spd": 74,
+          "spe": 92
+        },
+        "wy": {
+          "hp": 113,
+          "atk": 65,
+          "spa": 157,
+          "def": 75,
+          "spd": 93,
+          "spe": 115
+        },
+        "diff": "生命 90/113, 物攻 52/65, 物防 60/75, 魔攻 125/157, 魔防 74/93, 速度 92/115"
+      },
+      {
+        "no": 104,
+        "line": "mojuanniao",
+        "verdict": "rkt-err(research缓存支持wywyx)",
+        "rkt": {
+          "hp": 87,
+          "atk": 106,
+          "spa": 29,
+          "def": 94,
+          "spd": 88,
+          "spe": 135
+        },
+        "wy": {
+          "hp": 87,
+          "atk": 113,
+          "spa": 34,
+          "def": 94,
+          "spd": 88,
+          "spe": 135
+        },
+        "diff": "物攻 106/113, 魔攻 29/34"
+      },
+      {
+        "no": 426,
+        "line": "paomihua",
+        "verdict": "no-ref(research缓存无此形态,需人工)",
+        "rkt": {
+          "hp": 115,
+          "atk": 99,
+          "spa": 100,
+          "def": 110,
+          "spd": 110,
+          "spe": 75
+        },
+        "wy": {
+          "hp": 107,
+          "atk": 93,
+          "spa": 95,
+          "def": 105,
+          "spd": 105,
+          "spe": 75
+        },
+        "diff": "生命 115/107, 物攻 99/93, 物防 110/105, 魔攻 100/95, 魔防 110/105"
+      },
+      {
+        "no": 262,
+        "line": "papasika",
+        "verdict": "no-ref(research缓存无此形态,需人工)",
+        "rkt": {
+          "hp": 110,
+          "atk": 68,
+          "spa": 10,
+          "def": 99,
+          "spd": 84,
+          "spe": 100
+        },
+        "wy": {
+          "hp": 84,
+          "atk": 110,
+          "spa": 68,
+          "def": 99,
+          "spd": 10,
+          "spe": 100
+        },
+        "diff": "生命 110/84, 物攻 68/110, 魔攻 10/68, 魔防 84/10"
+      },
+      {
+        "no": 316,
+        "line": "rongyanbudding",
+        "verdict": "no-ref(research缓存无此形态,需人工)",
+        "rkt": {
+          "hp": 128,
+          "atk": 87,
+          "spa": 33,
+          "def": 112,
+          "spd": 84,
+          "spe": 120
+        },
+        "wy": {
+          "hp": 128,
+          "atk": 87,
+          "spa": 33,
+          "def": 84,
+          "spd": 120,
+          "spe": 120
+        },
+        "diff": "物防 112/84, 魔防 84/120"
+      },
+      {
+        "no": 230,
+        "line": "shengbotita",
+        "verdict": "no-ref(research缓存无此形态,需人工)",
+        "rkt": {
+          "hp": 92,
+          "atk": 124,
+          "spa": 48,
+          "def": 122,
+          "spd": 92,
+          "spe": 90
+        },
+        "wy": {
+          "hp": 96,
+          "atk": 122,
+          "spa": 46,
+          "def": 122,
+          "spd": 92,
+          "spe": 95
+        },
+        "diff": "生命 92/96, 物攻 124/122, 魔攻 48/46, 速度 90/95"
+      },
+      {
+        "no": 298,
+        "line": "shichengrong",
+        "verdict": "both-match(research缓存均匹配,形态口径不同)",
+        "rkt": {
+          "hp": 106,
+          "atk": 100,
+          "spa": 34,
+          "def": 116,
+          "spd": 99,
+          "spe": 110
+        },
+        "wy": {
+          "hp": 109,
+          "atk": 105,
+          "spa": 37,
+          "def": 113,
+          "spd": 97,
+          "spe": 115
+        },
+        "diff": "生命 106/109, 物攻 100/105, 物防 116/113, 魔攻 34/37, 魔防 99/97, 速度 110/115"
+      },
+      {
+        "no": 26,
+        "line": "shifuxi",
+        "verdict": "rkt-err(research缓存支持wywyx)",
+        "rkt": {
+          "hp": 115,
+          "atk": 101,
+          "spa": 100,
+          "def": 120,
+          "spd": 84,
+          "spe": 95
+        },
+        "wy": {
+          "hp": 115,
+          "atk": 89,
+          "spa": 89,
+          "def": 109,
+          "spd": 75,
+          "spe": 95
+        },
+        "diff": "物攻 101/89, 物防 120/109, 魔攻 100/89, 魔防 84/75"
+      },
+      {
+        "no": 56,
+        "line": "xiaolingmian",
+        "verdict": "wywyx-err(research缓存支持rkt)",
+        "rkt": {
+          "hp": 55,
+          "atk": 30,
+          "spa": 72,
+          "def": 59,
+          "spd": 81,
+          "spe": 69
+        },
+        "wy": {
+          "hp": 92,
+          "atk": 50,
+          "spa": 120,
+          "def": 98,
+          "spd": 135,
+          "spe": 115
+        },
+        "diff": "生命 55/92, 物攻 30/50, 物防 59/98, 魔攻 72/120, 魔防 81/135, 速度 69/115"
+      },
+      {
+        "no": 11,
+        "line": "yajiji",
+        "verdict": "wywyx-err(research缓存支持rkt)",
+        "rkt": {
+          "hp": 136,
+          "atk": 95,
+          "spa": 35,
+          "def": 55,
+          "spd": 45,
+          "spe": 105
+        },
+        "wy": {
+          "hp": 137,
+          "atk": 35,
+          "spa": 94,
+          "def": 46,
+          "spd": 57,
+          "spe": 100
+        },
+        "diff": "生命 136/137, 物攻 95/35, 物防 55/46, 魔攻 35/94, 魔防 45/57, 速度 105/100"
+      },
+      {
+        "no": 72,
+        "line": "yibeier",
+        "verdict": "rkt-err(research缓存支持wywyx)",
+        "rkt": {
+          "hp": 94,
+          "atk": 73,
+          "spa": 72,
+          "def": 88,
+          "spd": 88,
+          "spe": 72
+        },
+        "wy": {
+          "hp": 106,
+          "atk": 91,
+          "spa": 89,
+          "def": 95,
+          "spd": 95,
+          "spe": 90
+        },
+        "diff": "生命 94/106, 物攻 73/91, 物防 88/95, 魔攻 72/89, 魔防 88/95, 速度 72/90"
+      },
+      {
+        "no": 392,
+        "line": "yinxuekuangshou",
+        "verdict": "no-ref(research缓存无此形态,需人工)",
+        "rkt": {
+          "hp": 104,
+          "atk": 85,
+          "spa": 24,
+          "def": 111,
+          "spd": 103,
+          "spe": 125
+        },
+        "wy": {
+          "hp": 104,
+          "atk": 98,
+          "spa": 32,
+          "def": 111,
+          "spd": 103,
+          "spe": 125
+        },
+        "diff": "物攻 85/98, 魔攻 24/32"
+      },
+      {
+        "no": 397,
+        "line": "youaixingfei",
+        "verdict": "no-ref(research缓存无此形态,需人工)",
+        "rkt": {
+          "hp": 122,
+          "atk": 37,
+          "spa": 116,
+          "def": 88,
+          "spd": 100,
+          "spe": 95
+        },
+        "wy": {
+          "hp": 108,
+          "atk": 32,
+          "spa": 102,
+          "def": 88,
+          "spd": 100,
+          "spe": 95
+        },
+        "diff": "生命 122/108, 物攻 37/32, 魔攻 116/102"
+      },
+      {
+        "no": 170,
+        "line": "yuanyanzhizhu",
+        "verdict": "rkt-err(research缓存支持wywyx)",
+        "rkt": {
+          "hp": 92,
+          "atk": 88,
+          "spa": 88,
+          "def": 91,
+          "spd": 91,
+          "spe": 110
+        },
+        "wy": {
+          "hp": 92,
+          "atk": 61,
+          "spa": 61,
+          "def": 91,
+          "spd": 91,
+          "spe": 110
+        },
+        "diff": "物攻 88/61, 魔攻 88/61"
+      },
+      {
+        "no": 408,
+        "line": "zhangyanmo",
+        "verdict": "no-ref(research缓存无此形态,需人工)",
+        "rkt": {
+          "hp": 134,
+          "atk": 103,
+          "spa": 98,
+          "def": 96,
+          "spd": 110,
+          "spe": 75
+        },
+        "wy": {
+          "hp": 113,
+          "atk": 103,
+          "spa": 98,
+          "def": 85,
+          "spd": 98,
+          "spe": 75
+        },
+        "diff": "生命 134/113, 物防 96/85, 魔防 110/98"
+      }
+    ],
+    "C": [],
+    "D": [],
+    "E": [
+      {
+        "line": "shuaishuaimoou",
+        "cfg": "PVE",
+        "count": 3,
+        "skills": "电弧/偷师/防御"
+      },
+      {
+        "line": "shuaishuaimoou",
+        "cfg": "PVP#0",
+        "count": 3,
+        "skills": "电弧/偷师/防御"
+      }
+    ]
+  }
+}

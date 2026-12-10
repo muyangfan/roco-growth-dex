@@ -1,0 +1,4176 @@
+{
+  "version": "1.0",
+  "disclaimer": "非官方演示：从 rocokingdomtools.dev《技能搜索》页内联 data-* 属性还原的技能属性库，仅供图鉴/模型算例使用，以游戏内为准。",
+  "source": "rocokingdomtools.dev/zh-cn/tools/skill-search/",
+  "count": 595,
+  "skills": {
+    "啃咬": {
+      "slug": "bite",
+      "element": "虫",
+      "category": "物理",
+      "power": 40,
+      "energy": 0
+    },
+    "蛰针": {
+      "slug": "stinging-needle",
+      "element": "虫",
+      "category": "物理",
+      "power": 40,
+      "energy": 0
+    },
+    "虫网": {
+      "slug": "web-trap",
+      "element": "虫",
+      "category": "魔法",
+      "power": 30,
+      "energy": 0
+    },
+    "飞断": {
+      "slug": "aerial-cleave",
+      "element": "虫",
+      "category": "物理",
+      "power": 20,
+      "energy": 1
+    },
+    "虫茧": {
+      "slug": "cocoon",
+      "element": "虫",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "噬心": {
+      "slug": "heart-bite",
+      "element": "虫",
+      "category": "物理",
+      "power": 60,
+      "energy": 1
+    },
+    "虫刺": {
+      "slug": "swarm-sting",
+      "element": "虫",
+      "category": "魔法",
+      "power": 15,
+      "energy": 1
+    },
+    "捆缚": {
+      "slug": "bind",
+      "element": "虫",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "掩护": {
+      "slug": "cover",
+      "element": "虫",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "假寐": {
+      "slug": "feign-sleep",
+      "element": "虫",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "虫鸣": {
+      "slug": "insect-hum",
+      "element": "虫",
+      "category": "魔法",
+      "power": 15,
+      "energy": 2
+    },
+    "食腐": {
+      "slug": "scavenge",
+      "element": "虫",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "贮藏": {
+      "slug": "stockpile",
+      "element": "虫",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "虫结阵": {
+      "slug": "swarm-formation",
+      "element": "虫",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "尾后针": {
+      "slug": "tail-sting",
+      "element": "虫",
+      "category": "物理",
+      "power": 80,
+      "energy": 2
+    },
+    "网缚": {
+      "slug": "web-bind",
+      "element": "虫",
+      "category": "物理",
+      "power": 60,
+      "energy": 2
+    },
+    "振翅": {
+      "slug": "wing-flap",
+      "element": "虫",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "草虫冲击": {
+      "slug": "grassbug-strike",
+      "element": "虫",
+      "category": "物理",
+      "power": 80,
+      "energy": 3
+    },
+    "虫群智慧": {
+      "slug": "hive-mind",
+      "element": "虫",
+      "category": "状态",
+      "power": null,
+      "energy": 3
+    },
+    "虫蛊": {
+      "slug": "insect-curse",
+      "element": "虫",
+      "category": "魔法",
+      "power": 100,
+      "energy": 3
+    },
+    "拟寄生": {
+      "slug": "parasitoid",
+      "element": "虫",
+      "category": "魔法",
+      "power": 80,
+      "energy": 3
+    },
+    "迁飞扩散": {
+      "slug": "skill-7130370",
+      "element": "虫",
+      "category": "物理",
+      "power": 55,
+      "energy": 3
+    },
+    "虫群过境": {
+      "slug": "swarm-parade",
+      "element": "虫",
+      "category": "物理",
+      "power": 30,
+      "energy": 3
+    },
+    "虫击": {
+      "slug": "swarm-strike",
+      "element": "虫",
+      "category": "物理",
+      "power": 90,
+      "energy": 3
+    },
+    "翅刃": {
+      "slug": "wingblade",
+      "element": "虫",
+      "category": "物理",
+      "power": 85,
+      "energy": 3
+    },
+    "信息素": {
+      "slug": "skill-7130360",
+      "element": "虫",
+      "category": "状态",
+      "power": null,
+      "energy": 4
+    },
+    "虫群": {
+      "slug": "swarm",
+      "element": "虫",
+      "category": "物理",
+      "power": 20,
+      "energy": 7
+    },
+    "鞭打": {
+      "slug": "lash",
+      "element": "萌",
+      "category": "物理",
+      "power": 40,
+      "energy": 0
+    },
+    "魅惑": {
+      "slug": "allure",
+      "element": "萌",
+      "category": "魔法",
+      "power": 60,
+      "energy": 1
+    },
+    "碰爪": {
+      "slug": "claw-swipe",
+      "element": "萌",
+      "category": "物理",
+      "power": 60,
+      "energy": 1
+    },
+    "飞吻": {
+      "slug": "blown-kiss",
+      "element": "萌",
+      "category": "魔法",
+      "power": 80,
+      "energy": 2
+    },
+    "耍赖": {
+      "slug": "cheap-trick",
+      "element": "萌",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "示弱": {
+      "slug": "feign-weakness",
+      "element": "萌",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "赤子之心": {
+      "slug": "innocent-soul",
+      "element": "萌",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "砂糖弹球": {
+      "slug": "sugar-marble",
+      "element": "萌",
+      "category": "物理",
+      "power": null,
+      "energy": 2
+    },
+    "可爱": {
+      "slug": "adorable",
+      "element": "萌",
+      "category": "魔法",
+      "power": 100,
+      "energy": 3
+    },
+    "撒娇": {
+      "slug": "coy-act",
+      "element": "萌",
+      "category": "魔法",
+      "power": 30,
+      "energy": 3
+    },
+    "破罐破摔": {
+      "slug": "desperate-measure",
+      "element": "萌",
+      "category": "魔法",
+      "power": 80,
+      "energy": 3
+    },
+    "拆礼物": {
+      "slug": "gift-unwrap",
+      "element": "萌",
+      "category": "物理",
+      "power": 50,
+      "energy": 3
+    },
+    "做好事": {
+      "slug": "good-deeds",
+      "element": "萌",
+      "category": "魔法",
+      "power": 80,
+      "energy": 3
+    },
+    "蹦跶": {
+      "slug": "hop",
+      "element": "萌",
+      "category": "魔法",
+      "power": 110,
+      "energy": 3
+    },
+    "超级糖果": {
+      "slug": "mega-candy",
+      "element": "萌",
+      "category": "物理",
+      "power": 100,
+      "energy": 3
+    },
+    "月光合奏": {
+      "slug": "moonlight-concerto",
+      "element": "萌",
+      "category": "物理",
+      "power": 30,
+      "energy": 3
+    },
+    "击鼓传花": {
+      "slug": "pass-it-on",
+      "element": "萌",
+      "category": "状态",
+      "power": null,
+      "energy": 3
+    },
+    "转圈圈": {
+      "slug": "round-n-round",
+      "element": "萌",
+      "category": "魔法",
+      "power": 85,
+      "energy": 3
+    },
+    "甜心续航": {
+      "slug": "sweet-sustain",
+      "element": "萌",
+      "category": "状态",
+      "power": null,
+      "energy": 3
+    },
+    "生日蛋糕": {
+      "slug": "birthday-cake",
+      "element": "萌",
+      "category": "状态",
+      "power": null,
+      "energy": 4
+    },
+    "捧杀": {
+      "slug": "flattery",
+      "element": "萌",
+      "category": "状态",
+      "power": null,
+      "energy": 4
+    },
+    "委屈": {
+      "slug": "pouty",
+      "element": "萌",
+      "category": "状态",
+      "power": null,
+      "energy": 4
+    },
+    "反弹": {
+      "slug": "rebound",
+      "element": "萌",
+      "category": "状态",
+      "power": null,
+      "energy": 4
+    },
+    "加油": {
+      "slug": "uplift",
+      "element": "萌",
+      "category": "状态",
+      "power": null,
+      "energy": 4
+    },
+    "爆米花爆破": {
+      "slug": "popcorn-blast",
+      "element": "萌",
+      "category": "物理",
+      "power": 140,
+      "energy": 5
+    },
+    "魔爪": {
+      "slug": "demon-claw",
+      "element": "恶",
+      "category": "物理",
+      "power": 30,
+      "energy": 0
+    },
+    "迫害": {
+      "slug": "persecution",
+      "element": "恶",
+      "category": "物理",
+      "power": 40,
+      "energy": 0
+    },
+    "暗箱操作": {
+      "slug": "backroom-deal",
+      "element": "恶",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "灾厄": {
+      "slug": "calamity",
+      "element": "恶",
+      "category": "物理",
+      "power": 60,
+      "energy": 1
+    },
+    "恶能量": {
+      "slug": "evil-energy",
+      "element": "恶",
+      "category": "物理",
+      "power": 60,
+      "energy": 1
+    },
+    "伪造账单": {
+      "slug": "forged-bill",
+      "element": "恶",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "恶意逃离": {
+      "slug": "malicious-escape",
+      "element": "恶",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "掠夺": {
+      "slug": "plunder",
+      "element": "恶",
+      "category": "魔法",
+      "power": 60,
+      "energy": 1
+    },
+    "蝙蝠": {
+      "slug": "bat-strike",
+      "element": "恶",
+      "category": "物理",
+      "power": 65,
+      "energy": 2
+    },
+    "虚假破产": {
+      "slug": "fake-bankruptcy",
+      "element": "恶",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "贪婪": {
+      "slug": "greed",
+      "element": "恶",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "假冒": {
+      "slug": "impersonate",
+      "element": "恶",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "掉包": {
+      "slug": "skill-7180450",
+      "element": "恶",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "诋毁": {
+      "slug": "slander",
+      "element": "恶",
+      "category": "物理",
+      "power": 80,
+      "energy": 2
+    },
+    "下注": {
+      "slug": "bet",
+      "element": "恶",
+      "category": "物理",
+      "power": 85,
+      "energy": 3
+    },
+    "跌落": {
+      "slug": "crash-down",
+      "element": "恶",
+      "category": "物理",
+      "power": 120,
+      "energy": 3
+    },
+    "撕咬": {
+      "slug": "crunch",
+      "element": "恶",
+      "category": "物理",
+      "power": 30,
+      "energy": 3
+    },
+    "黑手": {
+      "slug": "dirty-hand",
+      "element": "恶",
+      "category": "魔法",
+      "power": 45,
+      "energy": 3
+    },
+    "欺诈契约": {
+      "slug": "fraudulent-contract",
+      "element": "恶",
+      "category": "状态",
+      "power": null,
+      "energy": 3
+    },
+    "杂耍": {
+      "slug": "juggle",
+      "element": "恶",
+      "category": "魔法",
+      "power": 115,
+      "energy": 3
+    },
+    "趁火打劫": {
+      "slug": "pillage",
+      "element": "恶",
+      "category": "物理",
+      "power": 40,
+      "energy": 3
+    },
+    "撕裂": {
+      "slug": "rend",
+      "element": "恶",
+      "category": "物理",
+      "power": 85,
+      "energy": 3
+    },
+    "暴打": {
+      "slug": "skill-7180460",
+      "element": "恶",
+      "category": "魔法",
+      "power": 100,
+      "energy": 3
+    },
+    "等价交换": {
+      "slug": "tradeoff",
+      "element": "恶",
+      "category": "状态",
+      "power": null,
+      "energy": 3
+    },
+    "困兽": {
+      "slug": "trapped-beast",
+      "element": "恶",
+      "category": "物理",
+      "power": 90,
+      "energy": 3
+    },
+    "血契": {
+      "slug": "blood-pact",
+      "element": "恶",
+      "category": "物理",
+      "power": 75,
+      "energy": 4
+    },
+    "牵连": {
+      "slug": "drag-down",
+      "element": "恶",
+      "category": "魔法",
+      "power": 85,
+      "energy": 4
+    },
+    "骗局": {
+      "slug": "hoax",
+      "element": "恶",
+      "category": "魔法",
+      "power": 110,
+      "energy": 4
+    },
+    "极限撕裂": {
+      "slug": "lacerate",
+      "element": "恶",
+      "category": "物理",
+      "power": 135,
+      "energy": 4
+    },
+    "恶念交换": {
+      "slug": "malice-exchange",
+      "element": "恶",
+      "category": "状态",
+      "power": null,
+      "energy": 4
+    },
+    "力量吞噬": {
+      "slug": "power-devour",
+      "element": "恶",
+      "category": "状态",
+      "power": null,
+      "energy": 4
+    },
+    "纺纱": {
+      "slug": "spinning-silk",
+      "element": "恶",
+      "category": "状态",
+      "power": null,
+      "energy": 4
+    },
+    "暗突袭": {
+      "slug": "stealth-strike",
+      "element": "恶",
+      "category": "物理",
+      "power": 70,
+      "energy": 4
+    },
+    "限时特惠": {
+      "slug": "flash-deal",
+      "element": "恶",
+      "category": "魔法",
+      "power": 140,
+      "energy": 6
+    },
+    "栽赃": {
+      "slug": "frame-up",
+      "element": "恶",
+      "category": "魔法",
+      "power": 150,
+      "energy": 6
+    },
+    "隐藏条款": {
+      "slug": "hidden-clauses",
+      "element": "恶",
+      "category": "状态",
+      "power": null,
+      "energy": 8
+    },
+    "彼岸之手": {
+      "slug": "hand-from-beyond",
+      "element": "恶",
+      "category": "物理",
+      "power": 150,
+      "energy": 10
+    },
+    "龙息环爆": {
+      "slug": "breath-nova",
+      "element": "龙",
+      "category": "魔法",
+      "power": 55,
+      "energy": 1
+    },
+    "龙守望": {
+      "slug": "dragon-overwatch",
+      "element": "龙",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "龙吼": {
+      "slug": "dragon-roar",
+      "element": "龙",
+      "category": "物理",
+      "power": 60,
+      "energy": 1
+    },
+    "守护咒": {
+      "slug": "guardian-spell",
+      "element": "龙",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "龙血": {
+      "slug": "dragon-blood",
+      "element": "龙",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "绵里藏针": {
+      "slug": "hidden-needle",
+      "element": "龙",
+      "category": "魔法",
+      "power": 60,
+      "energy": 2
+    },
+    "角击": {
+      "slug": "horn-strike",
+      "element": "龙",
+      "category": "魔法",
+      "power": 80,
+      "energy": 2
+    },
+    "架势": {
+      "slug": "poise",
+      "element": "龙",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "龙炮": {
+      "slug": "dragon-blast",
+      "element": "龙",
+      "category": "物理",
+      "power": 100,
+      "energy": 3
+    },
+    "龙吟": {
+      "slug": "dragon-hymn",
+      "element": "龙",
+      "category": "状态",
+      "power": null,
+      "energy": 3
+    },
+    "龙威": {
+      "slug": "dragon-might",
+      "element": "龙",
+      "category": "状态",
+      "power": null,
+      "energy": 3
+    },
+    "龙之利爪": {
+      "slug": "dragons-talon",
+      "element": "龙",
+      "category": "物理",
+      "power": 130,
+      "energy": 3
+    },
+    "吹炎": {
+      "slug": "flame-breath",
+      "element": "龙",
+      "category": "物理",
+      "power": 170,
+      "energy": 3
+    },
+    "怨力打击": {
+      "slug": "grudge-strike",
+      "element": "龙",
+      "category": "魔法",
+      "power": 1,
+      "energy": 3
+    },
+    "升龙咆哮": {
+      "slug": "rising-dragon-roar",
+      "element": "龙",
+      "category": "魔法",
+      "power": 200,
+      "energy": 3
+    },
+    "龙爪": {
+      "slug": "dragon-claw",
+      "element": "龙",
+      "category": "物理",
+      "power": 120,
+      "energy": 4
+    },
+    "隼鳞": {
+      "slug": "falcon-scale",
+      "element": "龙",
+      "category": "物理",
+      "power": 140,
+      "energy": 5
+    },
+    "导电撞击": {
+      "slug": "conductive-slam",
+      "element": "电",
+      "category": "物理",
+      "power": 40,
+      "energy": 0
+    },
+    "电流": {
+      "slug": "current",
+      "element": "电",
+      "category": "魔法",
+      "power": 40,
+      "energy": 0
+    },
+    "球状闪电": {
+      "slug": "ball-lightning",
+      "element": "电",
+      "category": "物理",
+      "power": 60,
+      "energy": 1
+    },
+    "电离爆破": {
+      "slug": "ion-blast",
+      "element": "电",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "磁干扰": {
+      "slug": "magnetic-disruption",
+      "element": "电",
+      "category": "魔法",
+      "power": 60,
+      "energy": 1
+    },
+    "过载回路": {
+      "slug": "overload-circuit",
+      "element": "电",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "雷暴": {
+      "slug": "thunderstorm",
+      "element": "电",
+      "category": "魔法",
+      "power": 55,
+      "energy": 1
+    },
+    "集中": {
+      "slug": "focus",
+      "element": "电",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "离子火花": {
+      "slug": "ion-spark",
+      "element": "电",
+      "category": "物理",
+      "power": 80,
+      "energy": 2
+    },
+    "麻痹": {
+      "slug": "paralyze",
+      "element": "电",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "增程电池": {
+      "slug": "range-extended-battery",
+      "element": "电",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "远程访问": {
+      "slug": "remote-access",
+      "element": "电",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "触电": {
+      "slug": "shock",
+      "element": "电",
+      "category": "魔法",
+      "power": 80,
+      "energy": 2
+    },
+    "感电": {
+      "slug": "static-shock",
+      "element": "电",
+      "category": "魔法",
+      "power": 60,
+      "energy": 2
+    },
+    "超导加速": {
+      "slug": "super-acceleration",
+      "element": "电",
+      "category": "魔法",
+      "power": 70,
+      "energy": 2
+    },
+    "踏雷": {
+      "slug": "thunder-step",
+      "element": "电",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "电弧": {
+      "slug": "arc",
+      "element": "电",
+      "category": "物理",
+      "power": 80,
+      "energy": 3
+    },
+    "通电": {
+      "slug": "electrify",
+      "element": "电",
+      "category": "物理",
+      "power": 75,
+      "energy": 3
+    },
+    "强制重启": {
+      "slug": "forced-reboot",
+      "element": "电",
+      "category": "魔法",
+      "power": 90,
+      "energy": 3
+    },
+    "引雷": {
+      "slug": "lightning-call",
+      "element": "电",
+      "category": "魔法",
+      "power": 35,
+      "energy": 3
+    },
+    "交叉闪电": {
+      "slug": "lightning-cross",
+      "element": "电",
+      "category": "物理",
+      "power": 100,
+      "energy": 3
+    },
+    "电磁偏转": {
+      "slug": "magnetic-deflection",
+      "element": "电",
+      "category": "状态",
+      "power": null,
+      "energy": 3
+    },
+    "超导": {
+      "slug": "superconduct",
+      "element": "电",
+      "category": "魔法",
+      "power": 95,
+      "energy": 3
+    },
+    "落雷": {
+      "slug": "thunderfall",
+      "element": "电",
+      "category": "魔法",
+      "power": 35,
+      "energy": 3
+    },
+    "加大功率": {
+      "slug": "overdrive",
+      "element": "电",
+      "category": "状态",
+      "power": null,
+      "energy": 4
+    },
+    "双联脉冲": {
+      "slug": "twin-pulse",
+      "element": "电",
+      "category": "魔法",
+      "power": 50,
+      "energy": 4
+    },
+    "闪击折返": {
+      "slug": "returning-blitz",
+      "element": "电",
+      "category": "物理",
+      "power": 45,
+      "energy": 5
+    },
+    "惊雷": {
+      "slug": "thunder-shock",
+      "element": "电",
+      "category": "状态",
+      "power": null,
+      "energy": 5
+    },
+    "气波": {
+      "slug": "air-wave",
+      "element": "武",
+      "category": "魔法",
+      "power": 40,
+      "energy": 0
+    },
+    "寸拳": {
+      "slug": "inch-punch",
+      "element": "武",
+      "category": "物理",
+      "power": 30,
+      "energy": 0
+    },
+    "破绽": {
+      "slug": "opening",
+      "element": "武",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "预备势": {
+      "slug": "preparation-stance",
+      "element": "武",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "缠丝劲": {
+      "slug": "winding-force",
+      "element": "武",
+      "category": "物理",
+      "power": 25,
+      "energy": 1
+    },
+    "崩拳": {
+      "slug": "crushing-punch",
+      "element": "武",
+      "category": "物理",
+      "power": 65,
+      "energy": 2
+    },
+    "化劲": {
+      "slug": "force-transmute",
+      "element": "武",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "破防": {
+      "slug": "guard-break",
+      "element": "武",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "硬门": {
+      "slug": "hardguard-punch",
+      "element": "武",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "反击拳": {
+      "slug": "rebound-punch",
+      "element": "武",
+      "category": "物理",
+      "power": 25,
+      "energy": 2
+    },
+    "斩断": {
+      "slug": "severing-blow",
+      "element": "武",
+      "category": "物理",
+      "power": 70,
+      "energy": 2
+    },
+    "贯手": {
+      "slug": "spear-hand",
+      "element": "武",
+      "category": "魔法",
+      "power": 80,
+      "energy": 2
+    },
+    "技巧打击": {
+      "slug": "tactical-strike",
+      "element": "武",
+      "category": "物理",
+      "power": 35,
+      "energy": 2
+    },
+    "叠势": {
+      "slug": "building-momentum",
+      "element": "武",
+      "category": "魔法",
+      "power": 25,
+      "energy": 3
+    },
+    "爆冲": {
+      "slug": "burst-charge",
+      "element": "武",
+      "category": "物理",
+      "power": 65,
+      "energy": 3
+    },
+    "散手": {
+      "slug": "freestyle-punch",
+      "element": "武",
+      "category": "物理",
+      "power": 35,
+      "energy": 3
+    },
+    "马步": {
+      "slug": "horse-stance",
+      "element": "武",
+      "category": "状态",
+      "power": null,
+      "energy": 3
+    },
+    "截拳": {
+      "slug": "intercept-fist",
+      "element": "武",
+      "category": "物理",
+      "power": 85,
+      "energy": 3
+    },
+    "驱赶": {
+      "slug": "repel",
+      "element": "武",
+      "category": "魔法",
+      "power": 70,
+      "energy": 3
+    },
+    "防御反击": {
+      "slug": "riposte-stance",
+      "element": "武",
+      "category": "状态",
+      "power": null,
+      "energy": 3
+    },
+    "回旋踢": {
+      "slug": "roundhouse-kick",
+      "element": "武",
+      "category": "物理",
+      "power": 80,
+      "energy": 3
+    },
+    "无影脚": {
+      "slug": "shadow-kick",
+      "element": "武",
+      "category": "物理",
+      "power": 85,
+      "energy": 3
+    },
+    "影袭": {
+      "slug": "shadow-strike",
+      "element": "武",
+      "category": "物理",
+      "power": 100,
+      "energy": 3
+    },
+    "听桥": {
+      "slug": "bridge-sense",
+      "element": "武",
+      "category": "状态",
+      "power": null,
+      "energy": 4
+    },
+    "提气": {
+      "slug": "rising-breath",
+      "element": "武",
+      "category": "状态",
+      "power": null,
+      "energy": 4
+    },
+    "一拳": {
+      "slug": "one-punch",
+      "element": "武",
+      "category": "物理",
+      "power": 140,
+      "energy": 5
+    },
+    "气沉丹田": {
+      "slug": "inner-focus",
+      "element": "武",
+      "category": "状态",
+      "power": null,
+      "energy": 10
+    },
+    "热气": {
+      "slug": "blazing-gust",
+      "element": "火",
+      "category": "魔法",
+      "power": 40,
+      "energy": 0
+    },
+    "炎息": {
+      "slug": "fire-breath",
+      "element": "火",
+      "category": "物理",
+      "power": 40,
+      "energy": 0
+    },
+    "火苗": {
+      "slug": "flicker",
+      "element": "火",
+      "category": "物理",
+      "power": 30,
+      "energy": 0
+    },
+    "焚尽": {
+      "slug": "conflagrate",
+      "element": "火",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "双响炮": {
+      "slug": "double-banger",
+      "element": "火",
+      "category": "物理",
+      "power": 25,
+      "energy": 1
+    },
+    "火爪": {
+      "slug": "fire-claw",
+      "element": "火",
+      "category": "魔法",
+      "power": 60,
+      "energy": 1
+    },
+    "吹火": {
+      "slug": "fire-puff",
+      "element": "火",
+      "category": "物理",
+      "power": 50,
+      "energy": 1
+    },
+    "流火": {
+      "slug": "firestream",
+      "element": "火",
+      "category": "魔法",
+      "power": 15,
+      "energy": 1
+    },
+    "火焰冲锋": {
+      "slug": "flame-charge",
+      "element": "火",
+      "category": "物理",
+      "power": 60,
+      "energy": 1
+    },
+    "怒火": {
+      "slug": "rage",
+      "element": "火",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "闪燃": {
+      "slug": "scorch-assault",
+      "element": "火",
+      "category": "物理",
+      "power": 40,
+      "energy": 1
+    },
+    "热身": {
+      "slug": "warm-up-2",
+      "element": "火",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "野火": {
+      "slug": "wildfire",
+      "element": "火",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "炎打": {
+      "slug": "blazing-blow",
+      "element": "火",
+      "category": "魔法",
+      "power": 95,
+      "energy": 2
+    },
+    "除厄": {
+      "slug": "calamity-bane",
+      "element": "火",
+      "category": "魔法",
+      "power": 60,
+      "energy": 2
+    },
+    "火焰箭": {
+      "slug": "flame-arrow",
+      "element": "火",
+      "category": "物理",
+      "power": 80,
+      "energy": 2
+    },
+    "火焰护盾": {
+      "slug": "flame-shield",
+      "element": "火",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "暖气": {
+      "slug": "heat-flow",
+      "element": "火",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "高温回火": {
+      "slug": "heat-tempering",
+      "element": "火",
+      "category": "魔法",
+      "power": 40,
+      "energy": 2
+    },
+    "引燃": {
+      "slug": "ignite",
+      "element": "火",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "焚毁": {
+      "slug": "incinerate",
+      "element": "火",
+      "category": "魔法",
+      "power": 40,
+      "energy": 2
+    },
+    "淬火": {
+      "slug": "quench",
+      "element": "火",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "暖阳": {
+      "slug": "skill-7040690",
+      "element": "火",
+      "category": "物理",
+      "power": 70,
+      "energy": 2
+    },
+    "持续高温": {
+      "slug": "sustained-heat",
+      "element": "火",
+      "category": "魔法",
+      "power": 70,
+      "energy": 2
+    },
+    "火焰切割": {
+      "slug": "blazing-slash",
+      "element": "火",
+      "category": "物理",
+      "power": 100,
+      "energy": 3
+    },
+    "充分燃烧": {
+      "slug": "complete-combustion",
+      "element": "火",
+      "category": "状态",
+      "power": null,
+      "energy": 3
+    },
+    "花火": {
+      "slug": "fireworks",
+      "element": "火",
+      "category": "物理",
+      "power": 70,
+      "energy": 3
+    },
+    "炎枪": {
+      "slug": "flame-lance",
+      "element": "火",
+      "category": "魔法",
+      "power": 100,
+      "energy": 3
+    },
+    "易燃物质": {
+      "slug": "kindling",
+      "element": "火",
+      "category": "魔法",
+      "power": 30,
+      "energy": 3
+    },
+    "流星火雨": {
+      "slug": "meteor-shower",
+      "element": "火",
+      "category": "物理",
+      "power": 75,
+      "energy": 3
+    },
+    "山火": {
+      "slug": "mountain-fire",
+      "element": "火",
+      "category": "物理",
+      "power": 15,
+      "energy": 3
+    },
+    "炙热波动": {
+      "slug": "scorching-wave",
+      "element": "火",
+      "category": "魔法",
+      "power": 55,
+      "energy": 3
+    },
+    "焚烧烙印": {
+      "slug": "searing-mark",
+      "element": "火",
+      "category": "状态",
+      "power": null,
+      "energy": 3
+    },
+    "星火": {
+      "slug": "skill-7040700",
+      "element": "火",
+      "category": "状态",
+      "power": null,
+      "energy": 3
+    },
+    "天火": {
+      "slug": "skyfire",
+      "element": "火",
+      "category": "状态",
+      "power": null,
+      "energy": 3
+    },
+    "阳火增辉": {
+      "slug": "sunfire-radiance",
+      "element": "火",
+      "category": "魔法",
+      "power": 75,
+      "energy": 3
+    },
+    "烈焰风暴": {
+      "slug": "blaze-storm",
+      "element": "火",
+      "category": "魔法",
+      "power": 75,
+      "energy": 4
+    },
+    "燃尽": {
+      "slug": "burn-down",
+      "element": "火",
+      "category": "魔法",
+      "power": 155,
+      "energy": 4
+    },
+    "灼伤": {
+      "slug": "scorch",
+      "element": "火",
+      "category": "物理",
+      "power": 120,
+      "energy": 4
+    },
+    "火云车": {
+      "slug": "fire-cloud-cart",
+      "element": "火",
+      "category": "物理",
+      "power": 140,
+      "energy": 5
+    },
+    "焚身": {
+      "slug": "self-immolate",
+      "element": "火",
+      "category": "物理",
+      "power": 180,
+      "energy": 5
+    },
+    "爆裂飞弹": {
+      "slug": "bursting-missile",
+      "element": "火",
+      "category": "魔法",
+      "power": 160,
+      "energy": 7
+    },
+    "鬼火": {
+      "slug": "phantom-flame",
+      "element": "幽",
+      "category": "魔法",
+      "power": 30,
+      "energy": 0
+    },
+    "诡刺": {
+      "slug": "trick-spike",
+      "element": "幽",
+      "category": "物理",
+      "power": 40,
+      "energy": 0
+    },
+    "入梦": {
+      "slug": "into-the-dream",
+      "element": "幽",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "幻象": {
+      "slug": "mirage",
+      "element": "幽",
+      "category": "物理",
+      "power": 60,
+      "energy": 1
+    },
+    "恶作剧": {
+      "slug": "prank",
+      "element": "幽",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "勾魂": {
+      "slug": "soul-snatch",
+      "element": "幽",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "背袭": {
+      "slug": "backstab",
+      "element": "幽",
+      "category": "魔法",
+      "power": 40,
+      "energy": 2
+    },
+    "虚化": {
+      "slug": "ethereal-form",
+      "element": "幽",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "降灵": {
+      "slug": "invocation",
+      "element": "幽",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "魔镜": {
+      "slug": "magic-mirror",
+      "element": "幽",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "恐吓": {
+      "slug": "menace",
+      "element": "幽",
+      "category": "魔法",
+      "power": 80,
+      "energy": 2
+    },
+    "嘲弄": {
+      "slug": "mockery",
+      "element": "幽",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "报复": {
+      "slug": "revenge",
+      "element": "幽",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "小型打劫": {
+      "slug": "skill-7170330",
+      "element": "幽",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "吃独食": {
+      "slug": "hog-it-all",
+      "element": "幽",
+      "category": "魔法",
+      "power": 80,
+      "energy": 3
+    },
+    "惊吓盒子": {
+      "slug": "scarebox",
+      "element": "幽",
+      "category": "物理",
+      "power": 80,
+      "energy": 3
+    },
+    "回收": {
+      "slug": "skill-7170340",
+      "element": "幽",
+      "category": "魔法",
+      "power": 80,
+      "energy": 3
+    },
+    "掠影": {
+      "slug": "skill-7170350",
+      "element": "幽",
+      "category": "物理",
+      "power": 65,
+      "energy": 3
+    },
+    "离魂术": {
+      "slug": "skill-7170360",
+      "element": "幽",
+      "category": "状态",
+      "power": null,
+      "energy": 3
+    },
+    "灵媒": {
+      "slug": "spirit-channeling",
+      "element": "幽",
+      "category": "魔法",
+      "power": 100,
+      "energy": 3
+    },
+    "灵光": {
+      "slug": "spiritflash",
+      "element": "幽",
+      "category": "魔法",
+      "power": 25,
+      "energy": 3
+    },
+    "撞鬼": {
+      "slug": "ghastly-encounter",
+      "element": "幽",
+      "category": "物理",
+      "power": 120,
+      "energy": 4
+    },
+    "坟场搏击": {
+      "slug": "grave-brawl",
+      "element": "幽",
+      "category": "物理",
+      "power": 180,
+      "energy": 4
+    },
+    "午夜噪音": {
+      "slug": "midnight-noise",
+      "element": "幽",
+      "category": "魔法",
+      "power": 20,
+      "energy": 4
+    },
+    "幽灵爆发": {
+      "slug": "phantom-burst",
+      "element": "幽",
+      "category": "魔法",
+      "power": 140,
+      "energy": 5
+    },
+    "飞叶": {
+      "slug": "leaf-dart",
+      "element": "草",
+      "category": "物理",
+      "power": 40,
+      "energy": 0
+    },
+    "种子弹": {
+      "slug": "seed-bullet",
+      "element": "草",
+      "category": "物理",
+      "power": 30,
+      "energy": 0
+    },
+    "盛开": {
+      "slug": "bloom",
+      "element": "草",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "汲取": {
+      "slug": "drain",
+      "element": "草",
+      "category": "魔法",
+      "power": 30,
+      "energy": 1
+    },
+    "花香": {
+      "slug": "floral-aroma",
+      "element": "草",
+      "category": "魔法",
+      "power": 60,
+      "energy": 1
+    },
+    "种皮爆裂": {
+      "slug": "seed-burst",
+      "element": "草",
+      "category": "物理",
+      "power": 25,
+      "energy": 1
+    },
+    "芳香诱引": {
+      "slug": "aromatic-lure",
+      "element": "草",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "荆棘爪": {
+      "slug": "bramble-claw",
+      "element": "草",
+      "category": "物理",
+      "power": 80,
+      "energy": 2
+    },
+    "徒长": {
+      "slug": "etiolation",
+      "element": "草",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "纤维化": {
+      "slug": "fiberization",
+      "element": "草",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "花炮": {
+      "slug": "floral-blast",
+      "element": "草",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "氧输送": {
+      "slug": "oxygen-infusion",
+      "element": "草",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "补觉": {
+      "slug": "power-nap",
+      "element": "草",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "根吸收": {
+      "slug": "root-absorb",
+      "element": "草",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "移花接木": {
+      "slug": "transplant",
+      "element": "草",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "蜡质膜": {
+      "slug": "waxy-cuticle",
+      "element": "草",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "丰饶": {
+      "slug": "abundance",
+      "element": "草",
+      "category": "状态",
+      "power": null,
+      "energy": 3
+    },
+    "顶端优势": {
+      "slug": "apical-dominance",
+      "element": "草",
+      "category": "物理",
+      "power": 100,
+      "energy": 3
+    },
+    "富养化": {
+      "slug": "enrichment",
+      "element": "草",
+      "category": "状态",
+      "power": null,
+      "energy": 3
+    },
+    "酶浓度调整": {
+      "slug": "enzyme-tuning",
+      "element": "草",
+      "category": "状态",
+      "power": null,
+      "energy": 3
+    },
+    "针刺射击": {
+      "slug": "needle-shot",
+      "element": "草",
+      "category": "物理",
+      "power": 80,
+      "energy": 3
+    },
+    "养分回流": {
+      "slug": "nourishing-reflux",
+      "element": "草",
+      "category": "魔法",
+      "power": 75,
+      "energy": 3
+    },
+    "聚盐": {
+      "slug": "saltbind",
+      "element": "草",
+      "category": "状态",
+      "power": null,
+      "energy": 3
+    },
+    "筛管奔流": {
+      "slug": "sieve-surge",
+      "element": "草",
+      "category": "物理",
+      "power": 80,
+      "energy": 3
+    },
+    "孢子": {
+      "slug": "spore",
+      "element": "草",
+      "category": "状态",
+      "power": null,
+      "energy": 3
+    },
+    "孢子爆散": {
+      "slug": "spore-burst",
+      "element": "草",
+      "category": "物理",
+      "power": 30,
+      "energy": 3
+    },
+    "棘突": {
+      "slug": "thornspike",
+      "element": "草",
+      "category": "魔法",
+      "power": 100,
+      "energy": 3
+    },
+    "刺藤": {
+      "slug": "thorny-vine",
+      "element": "草",
+      "category": "物理",
+      "power": 45,
+      "energy": 3
+    },
+    "叶绿光束": {
+      "slug": "chloro-beam",
+      "element": "草",
+      "category": "魔法",
+      "power": 120,
+      "energy": 4
+    },
+    "光合作用": {
+      "slug": "photosynthesis",
+      "element": "草",
+      "category": "状态",
+      "power": null,
+      "energy": 4
+    },
+    "撒花": {
+      "slug": "scatter-petals",
+      "element": "草",
+      "category": "魔法",
+      "power": 95,
+      "energy": 4
+    },
+    "抽枝": {
+      "slug": "sproutstrike",
+      "element": "草",
+      "category": "物理",
+      "power": 90,
+      "energy": 4
+    },
+    "甜蜜陷阱": {
+      "slug": "sweetlure",
+      "element": "草",
+      "category": "魔法",
+      "power": 50,
+      "energy": 4
+    },
+    "藤绞": {
+      "slug": "vine-wring",
+      "element": "草",
+      "category": "物理",
+      "power": 80,
+      "energy": 4
+    },
+    "丰收": {
+      "slug": "harvest",
+      "element": "草",
+      "category": "物理",
+      "power": 85,
+      "energy": 5
+    },
+    "麦芒": {
+      "slug": "skill-7030620",
+      "element": "草",
+      "category": "物理",
+      "power": 105,
+      "energy": 5
+    },
+    "仙人掌刺击": {
+      "slug": "cactus-spike",
+      "element": "草",
+      "category": "物理",
+      "power": 150,
+      "energy": 6
+    },
+    "光能聚集": {
+      "slug": "light-gathering",
+      "element": "草",
+      "category": "魔法",
+      "power": 100,
+      "energy": 7
+    },
+    "泥浆": {
+      "slug": "mud",
+      "element": "地",
+      "category": "魔法",
+      "power": 40,
+      "energy": 0
+    },
+    "泥巴喷射": {
+      "slug": "mud-jet",
+      "element": "地",
+      "category": "魔法",
+      "power": 60,
+      "energy": 1
+    },
+    "落石": {
+      "slug": "rockfall",
+      "element": "地",
+      "category": "物理",
+      "power": 55,
+      "energy": 1
+    },
+    "扬沙": {
+      "slug": "sand-throw",
+      "element": "地",
+      "category": "物理",
+      "power": 60,
+      "energy": 1
+    },
+    "壁垒": {
+      "slug": "fortress",
+      "element": "地",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "沙石阵": {
+      "slug": "gravel-guard",
+      "element": "地",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "硬化": {
+      "slug": "harden",
+      "element": "地",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "热砂": {
+      "slug": "hot-sand",
+      "element": "地",
+      "category": "魔法",
+      "power": 80,
+      "energy": 2
+    },
+    "泥浆铠甲": {
+      "slug": "mud-armor",
+      "element": "地",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "流沙": {
+      "slug": "quicksand",
+      "element": "地",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "淤泥表皮": {
+      "slug": "sludge-skin",
+      "element": "地",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "刺盾": {
+      "slug": "spiked-shield",
+      "element": "地",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "跺地": {
+      "slug": "stomp",
+      "element": "地",
+      "category": "物理",
+      "power": 80,
+      "energy": 2
+    },
+    "不动如山": {
+      "slug": "unshaken",
+      "element": "地",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "遁地": {
+      "slug": "burrow",
+      "element": "地",
+      "category": "状态",
+      "power": null,
+      "energy": 3
+    },
+    "扬尘": {
+      "slug": "dust-kick",
+      "element": "地",
+      "category": "魔法",
+      "power": 80,
+      "energy": 3
+    },
+    "地刺": {
+      "slug": "earth-spike",
+      "element": "地",
+      "category": "物理",
+      "power": 90,
+      "energy": 3
+    },
+    "砂石冲撞": {
+      "slug": "gravel-collision",
+      "element": "地",
+      "category": "物理",
+      "power": 80,
+      "energy": 3
+    },
+    "钧势": {
+      "slug": "heavy-stance",
+      "element": "地",
+      "category": "状态",
+      "power": null,
+      "energy": 3
+    },
+    "陨石": {
+      "slug": "meteorite",
+      "element": "地",
+      "category": "魔法",
+      "power": 100,
+      "energy": 3
+    },
+    "裂石": {
+      "slug": "rock-splitter",
+      "element": "地",
+      "category": "物理",
+      "power": 95,
+      "energy": 3
+    },
+    "震击": {
+      "slug": "shockwave",
+      "element": "地",
+      "category": "物理",
+      "power": 80,
+      "energy": 3
+    },
+    "石锁": {
+      "slug": "stone-lock",
+      "element": "地",
+      "category": "物理",
+      "power": 50,
+      "energy": 3
+    },
+    "石肤术": {
+      "slug": "stone-skin",
+      "element": "地",
+      "category": "状态",
+      "power": null,
+      "energy": 3
+    },
+    "岩脉崩毁": {
+      "slug": "bedrock-collapse",
+      "element": "地",
+      "category": "物理",
+      "power": 120,
+      "energy": 4
+    },
+    "蓄势待发": {
+      "slug": "charge-up",
+      "element": "地",
+      "category": "状态",
+      "power": null,
+      "energy": 4
+    },
+    "鸣沙陷阱": {
+      "slug": "sand-trap",
+      "element": "地",
+      "category": "物理",
+      "power": 60,
+      "energy": 4
+    },
+    "地陷": {
+      "slug": "earth-sink",
+      "element": "地",
+      "category": "物理",
+      "power": 80,
+      "energy": 5
+    },
+    "沙涌": {
+      "slug": "sand-surge",
+      "element": "地",
+      "category": "状态",
+      "power": null,
+      "energy": 7
+    },
+    "岩土暴击": {
+      "slug": "stonebreaker",
+      "element": "地",
+      "category": "物理",
+      "power": 140,
+      "energy": 8
+    },
+    "地震": {
+      "slug": "earthquake",
+      "element": "地",
+      "category": "物理",
+      "power": 190,
+      "energy": 10
+    },
+    "抛石": {
+      "slug": "stone-hurl",
+      "element": "地",
+      "category": "物理",
+      "power": 140,
+      "energy": 30
+    },
+    "冰锥": {
+      "slug": "icicle",
+      "element": "冰",
+      "category": "物理",
+      "power": 40,
+      "energy": 0
+    },
+    "瞬间零度": {
+      "slug": "instant-zero",
+      "element": "冰",
+      "category": "状态",
+      "power": null,
+      "energy": 0
+    },
+    "风吹雪": {
+      "slug": "snowdrift",
+      "element": "冰",
+      "category": "魔法",
+      "power": 30,
+      "energy": 0
+    },
+    "打喷嚏": {
+      "slug": "achoo",
+      "element": "冰",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "冷风": {
+      "slug": "chilling-wind",
+      "element": "冰",
+      "category": "魔法",
+      "power": 60,
+      "energy": 1
+    },
+    "霜冻": {
+      "slug": "frost",
+      "element": "冰",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "雾气环绕": {
+      "slug": "misty-veil",
+      "element": "冰",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "霜降": {
+      "slug": "rime",
+      "element": "冰",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "雪球": {
+      "slug": "snowball",
+      "element": "冰",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "冰点": {
+      "slug": "freezing-point",
+      "element": "冰",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "冰爪": {
+      "slug": "frostclaw",
+      "element": "冰",
+      "category": "物理",
+      "power": 80,
+      "energy": 2
+    },
+    "冰天雪地": {
+      "slug": "frozen-world",
+      "element": "冰",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "冰墙": {
+      "slug": "ice-wall",
+      "element": "冰",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "雪替身": {
+      "slug": "snowman-decoy",
+      "element": "冰",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "暴风雪": {
+      "slug": "blizzard",
+      "element": "冰",
+      "category": "物理",
+      "power": 85,
+      "energy": 3
+    },
+    "寒潮": {
+      "slug": "cold-wave",
+      "element": "冰",
+      "category": "魔法",
+      "power": 95,
+      "energy": 3
+    },
+    "碎冰冰": {
+      "slug": "frost-shards",
+      "element": "冰",
+      "category": "魔法",
+      "power": 40,
+      "energy": 3
+    },
+    "寒风吹": {
+      "slug": "frostwind",
+      "element": "冰",
+      "category": "魔法",
+      "power": 70,
+      "energy": 3
+    },
+    "冰捆缚": {
+      "slug": "ice-bind",
+      "element": "冰",
+      "category": "状态",
+      "power": null,
+      "energy": 3
+    },
+    "冰裂": {
+      "slug": "ice-crack",
+      "element": "冰",
+      "category": "物理",
+      "power": 70,
+      "energy": 3
+    },
+    "冰蛋壳": {
+      "slug": "ice-eggshell",
+      "element": "冰",
+      "category": "状态",
+      "power": null,
+      "energy": 3
+    },
+    "丢冰块": {
+      "slug": "ice-hurl",
+      "element": "冰",
+      "category": "物理",
+      "power": 90,
+      "energy": 3
+    },
+    "打雪仗": {
+      "slug": "snowball-fight",
+      "element": "冰",
+      "category": "魔法",
+      "power": 45,
+      "energy": 3
+    },
+    "滚雪球": {
+      "slug": "snowball-roll",
+      "element": "冰",
+      "category": "物理",
+      "power": 55,
+      "energy": 3
+    },
+    "雪原狩猎": {
+      "slug": "snowfield-hunt",
+      "element": "冰",
+      "category": "物理",
+      "power": 80,
+      "energy": 3
+    },
+    "冷凝": {
+      "slug": "condensation",
+      "element": "冰",
+      "category": "物理",
+      "power": 95,
+      "energy": 4
+    },
+    "霜天": {
+      "slug": "frostfall",
+      "element": "冰",
+      "category": "状态",
+      "power": null,
+      "energy": 4
+    },
+    "冰锋横扫": {
+      "slug": "glacial-slash",
+      "element": "冰",
+      "category": "魔法",
+      "power": null,
+      "energy": 4
+    },
+    "冰雹": {
+      "slug": "hail",
+      "element": "冰",
+      "category": "物理",
+      "power": 105,
+      "energy": 4
+    },
+    "冰晶坠": {
+      "slug": "ice-crystal-fall",
+      "element": "冰",
+      "category": "物理",
+      "power": 90,
+      "energy": 4
+    },
+    "速冻": {
+      "slug": "instant-freeze",
+      "element": "冰",
+      "category": "状态",
+      "power": null,
+      "energy": 4
+    },
+    "极寒领域": {
+      "slug": "arctic-realm",
+      "element": "冰",
+      "category": "魔法",
+      "power": 105,
+      "energy": 6
+    },
+    "冰冻光线": {
+      "slug": "freezing-beam",
+      "element": "冰",
+      "category": "魔法",
+      "power": 90,
+      "energy": 7
+    },
+    "冬至": {
+      "slug": "winters-call",
+      "element": "冰",
+      "category": "状态",
+      "power": null,
+      "energy": 7
+    },
+    "粒子对撞": {
+      "slug": "particle-collision",
+      "element": "幻",
+      "category": "物理",
+      "power": 40,
+      "energy": 0
+    },
+    "偷师": {
+      "slug": "technique-theft",
+      "element": "幻",
+      "category": "物理",
+      "power": 30,
+      "energy": 0
+    },
+    "星云漩涡": {
+      "slug": "nebula-spiral",
+      "element": "幻",
+      "category": "物理",
+      "power": 60,
+      "energy": 1
+    },
+    "重组": {
+      "slug": "skill-7190460",
+      "element": "幻",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "星轨裂变": {
+      "slug": "stellar-fission",
+      "element": "幻",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "叠加态": {
+      "slug": "superposition-state",
+      "element": "幻",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "错乱": {
+      "slug": "delirium",
+      "element": "幻",
+      "category": "魔法",
+      "power": 65,
+      "energy": 2
+    },
+    "仰望夜空": {
+      "slug": "skill-7190480",
+      "element": "幻",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "引力偏转": {
+      "slug": "skill-7190520",
+      "element": "幻",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "超新星馈赠": {
+      "slug": "supernova-gift",
+      "element": "幻",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "念力膨胀": {
+      "slug": "telekinetic-burst",
+      "element": "幻",
+      "category": "物理",
+      "power": 80,
+      "energy": 2
+    },
+    "星痕": {
+      "slug": "astral-scar",
+      "element": "幻",
+      "category": "魔法",
+      "power": 90,
+      "energy": 3
+    },
+    "大爆炸": {
+      "slug": "explosion",
+      "element": "幻",
+      "category": "魔法",
+      "power": 100,
+      "energy": 3
+    },
+    "坍缩": {
+      "slug": "implosion",
+      "element": "幻",
+      "category": "魔法",
+      "power": 85,
+      "energy": 3
+    },
+    "冥想": {
+      "slug": "meditation",
+      "element": "幻",
+      "category": "状态",
+      "power": null,
+      "energy": 3
+    },
+    "针状物": {
+      "slug": "needle",
+      "element": "幻",
+      "category": "魔法",
+      "power": 30,
+      "energy": 3
+    },
+    "观测者效应": {
+      "slug": "skill-7190490",
+      "element": "幻",
+      "category": "状态",
+      "power": null,
+      "energy": 3
+    },
+    "量子涨落": {
+      "slug": "skill-7190500",
+      "element": "幻",
+      "category": "物理",
+      "power": 75,
+      "energy": 3
+    },
+    "空间压迫": {
+      "slug": "spatial-squeeze",
+      "element": "幻",
+      "category": "物理",
+      "power": 70,
+      "energy": 3
+    },
+    "星链": {
+      "slug": "stellar-link",
+      "element": "幻",
+      "category": "状态",
+      "power": null,
+      "energy": 3
+    },
+    "双星": {
+      "slug": "twinstar",
+      "element": "幻",
+      "category": "物理",
+      "power": 100,
+      "energy": 3
+    },
+    "薄纱环": {
+      "slug": "veilring",
+      "element": "幻",
+      "category": "状态",
+      "power": null,
+      "energy": 3
+    },
+    "二律背反": {
+      "slug": "antinomy",
+      "element": "幻",
+      "category": "状态",
+      "power": null,
+      "energy": 4
+    },
+    "天体吸积": {
+      "slug": "celestial-accretion",
+      "element": "幻",
+      "category": "物理",
+      "power": 20,
+      "energy": 4
+    },
+    "多维击打": {
+      "slug": "dimensional-strike",
+      "element": "幻",
+      "category": "魔法",
+      "power": 15,
+      "energy": 4
+    },
+    "超维投射": {
+      "slug": "hyper-projection",
+      "element": "幻",
+      "category": "状态",
+      "power": null,
+      "energy": 4
+    },
+    "奇点": {
+      "slug": "skill-7190510",
+      "element": "幻",
+      "category": "魔法",
+      "power": 60,
+      "energy": 4
+    },
+    "许愿池": {
+      "slug": "wishing-well",
+      "element": "幻",
+      "category": "魔法",
+      "power": 55,
+      "energy": 4
+    },
+    "月蚀": {
+      "slug": "skill-7190470",
+      "element": "幻",
+      "category": "物理",
+      "power": 130,
+      "energy": 5
+    },
+    "心灵洞悉": {
+      "slug": "mind-insight",
+      "element": "幻",
+      "category": "状态",
+      "power": null,
+      "energy": 7
+    },
+    "四维降解": {
+      "slug": "quad-degradation",
+      "element": "幻",
+      "category": "魔法",
+      "power": 100,
+      "energy": 7
+    },
+    "脉冲光线": {
+      "slug": "pulse-beam",
+      "element": "光",
+      "category": "魔法",
+      "power": 40,
+      "energy": 0
+    },
+    "放晴": {
+      "slug": "clear-sky",
+      "element": "光",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "漫反射": {
+      "slug": "diffuse-reflection",
+      "element": "光",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "闪光": {
+      "slug": "flash",
+      "element": "光",
+      "category": "魔法",
+      "power": 60,
+      "energy": 1
+    },
+    "镜像反射": {
+      "slug": "mirror-reflection",
+      "element": "光",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "透射": {
+      "slug": "piercing-shot",
+      "element": "光",
+      "category": "物理",
+      "power": 60,
+      "energy": 1
+    },
+    "分光": {
+      "slug": "skill-7060280",
+      "element": "光",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "点亮": {
+      "slug": "illumination",
+      "element": "光",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "光球": {
+      "slug": "light-orb",
+      "element": "光",
+      "category": "魔法",
+      "power": 80,
+      "energy": 2
+    },
+    "折线冲击": {
+      "slug": "ricochet-strike",
+      "element": "光",
+      "category": "物理",
+      "power": 80,
+      "energy": 2
+    },
+    "闪光弹": {
+      "slug": "skill-7060290",
+      "element": "光",
+      "category": "物理",
+      "power": 40,
+      "energy": 2
+    },
+    "色散": {
+      "slug": "dispersion",
+      "element": "光",
+      "category": "魔法",
+      "power": 80,
+      "energy": 3
+    },
+    "闪光冲击": {
+      "slug": "flash-impact",
+      "element": "光",
+      "category": "物理",
+      "power": 100,
+      "energy": 3
+    },
+    "光之矛": {
+      "slug": "light-spear",
+      "element": "光",
+      "category": "物理",
+      "power": 30,
+      "energy": 3
+    },
+    "过曝": {
+      "slug": "overexposure",
+      "element": "光",
+      "category": "魔法",
+      "power": 60,
+      "energy": 3
+    },
+    "虹光冲击": {
+      "slug": "rainbow-impact",
+      "element": "光",
+      "category": "魔法",
+      "power": 100,
+      "energy": 3
+    },
+    "天光": {
+      "slug": "skylight",
+      "element": "光",
+      "category": "魔法",
+      "power": 95,
+      "energy": 3
+    },
+    "透镜实验": {
+      "slug": "lens-experiment",
+      "element": "光",
+      "category": "物理",
+      "power": 115,
+      "energy": 4
+    },
+    "光刃": {
+      "slug": "light-blade",
+      "element": "光",
+      "category": "物理",
+      "power": 120,
+      "energy": 4
+    },
+    "折射": {
+      "slug": "refraction",
+      "element": "光",
+      "category": "魔法",
+      "power": 50,
+      "energy": 4
+    },
+    "拆卸": {
+      "slug": "disassemble",
+      "element": "机械",
+      "category": "物理",
+      "power": 40,
+      "energy": 0
+    },
+    "杠杆置换": {
+      "slug": "lever-swap",
+      "element": "机械",
+      "category": "状态",
+      "power": null,
+      "energy": 0
+    },
+    "联动装置": {
+      "slug": "sync-drive",
+      "element": "机械",
+      "category": "状态",
+      "power": null,
+      "energy": 0
+    },
+    "啮合传递": {
+      "slug": "gear-transfer",
+      "element": "机械",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "械斗": {
+      "slug": "mechanical-brawl",
+      "element": "机械",
+      "category": "物理",
+      "power": 45,
+      "energy": 1
+    },
+    "相位移动": {
+      "slug": "phase-shift",
+      "element": "机械",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "减压阀": {
+      "slug": "relief-valve",
+      "element": "机械",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "蒸汽进行曲": {
+      "slug": "steam-march",
+      "element": "机械",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "传感器": {
+      "slug": "tracking-sensor",
+      "element": "机械",
+      "category": "物理",
+      "power": 20,
+      "energy": 1
+    },
+    "能量守恒": {
+      "slug": "energy-conservation",
+      "element": "机械",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "排气": {
+      "slug": "exhaust",
+      "element": "机械",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "锁芯": {
+      "slug": "lock-core",
+      "element": "机械",
+      "category": "魔法",
+      "power": 75,
+      "energy": 2
+    },
+    "磁暴": {
+      "slug": "magnetic-storm",
+      "element": "机械",
+      "category": "魔法",
+      "power": 70,
+      "energy": 2
+    },
+    "主轴": {
+      "slug": "main-shaft",
+      "element": "机械",
+      "category": "物理",
+      "power": 75,
+      "energy": 2
+    },
+    "轴承支撑": {
+      "slug": "bearing-support",
+      "element": "机械",
+      "category": "状态",
+      "power": null,
+      "energy": 3
+    },
+    "轮班": {
+      "slug": "gear-shift",
+      "element": "机械",
+      "category": "物理",
+      "power": 70,
+      "energy": 3
+    },
+    "齿轮扭矩": {
+      "slug": "gear-torque",
+      "element": "机械",
+      "category": "物理",
+      "power": 70,
+      "energy": 3
+    },
+    "离子震荡": {
+      "slug": "ion-oscillation",
+      "element": "机械",
+      "category": "魔法",
+      "power": 90,
+      "energy": 3
+    },
+    "铁蒺藜": {
+      "slug": "iron-caltrop",
+      "element": "机械",
+      "category": "魔法",
+      "power": 85,
+      "energy": 3
+    },
+    "钢铁洪流": {
+      "slug": "iron-torrent",
+      "element": "机械",
+      "category": "物理",
+      "power": 70,
+      "energy": 3
+    },
+    "金属噪音": {
+      "slug": "metal-noise",
+      "element": "机械",
+      "category": "魔法",
+      "power": 100,
+      "energy": 3
+    },
+    "微型斥候": {
+      "slug": "mini-scout",
+      "element": "机械",
+      "category": "魔法",
+      "power": 75,
+      "energy": 3
+    },
+    "拖拉机": {
+      "slug": "skill-7070340",
+      "element": "机械",
+      "category": "物理",
+      "power": 85,
+      "energy": 3
+    },
+    "六自由度": {
+      "slug": "hexaxis",
+      "element": "机械",
+      "category": "魔法",
+      "power": 30,
+      "energy": 4
+    },
+    "钢钻": {
+      "slug": "steel-bore",
+      "element": "机械",
+      "category": "物理",
+      "power": null,
+      "energy": 4
+    },
+    "齿轮切开": {
+      "slug": "gear-cut",
+      "element": "机械",
+      "category": "物理",
+      "power": 130,
+      "energy": 5
+    },
+    "广播": {
+      "slug": "skill-7070330",
+      "element": "机械",
+      "category": "魔法",
+      "power": 140,
+      "energy": 5
+    },
+    "绞轮": {
+      "slug": "winch",
+      "element": "机械",
+      "category": "物理",
+      "power": 115,
+      "energy": 5
+    },
+    "过山车": {
+      "slug": "coaster-ride",
+      "element": "机械",
+      "category": "状态",
+      "power": null,
+      "energy": 8
+    },
+    "彗星": {
+      "slug": "comet",
+      "element": "普通",
+      "category": "魔法",
+      "power": 240,
+      "energy": 0
+    },
+    "魔法增效": {
+      "slug": "magic-boost",
+      "element": "普通",
+      "category": "状态",
+      "power": null,
+      "energy": 0
+    },
+    "魔能爆": {
+      "slug": "mana-burst",
+      "element": "普通",
+      "category": "魔法",
+      "power": 1,
+      "energy": 0
+    },
+    "落星": {
+      "slug": "meteorfall",
+      "element": "普通",
+      "category": "物理",
+      "power": 45,
+      "energy": 0
+    },
+    "精神扰乱": {
+      "slug": "mind-jolt",
+      "element": "普通",
+      "category": "状态",
+      "power": null,
+      "energy": 0
+    },
+    "取念": {
+      "slug": "psychic-4",
+      "element": "普通",
+      "category": "状态",
+      "power": null,
+      "energy": 0
+    },
+    "复写": {
+      "slug": "rewrite-4",
+      "element": "普通",
+      "category": "状态",
+      "power": null,
+      "energy": 0
+    },
+    "抓挠": {
+      "slug": "scratch",
+      "element": "普通",
+      "category": "物理",
+      "power": 35,
+      "energy": 0
+    },
+    "借用": {
+      "slug": "skill-roulette-4",
+      "element": "普通",
+      "category": "状态",
+      "power": null,
+      "energy": 0
+    },
+    "耀眼": {
+      "slug": "dazzle",
+      "element": "普通",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "防御": {
+      "slug": "defense",
+      "element": "普通",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "猛烈撞击": {
+      "slug": "fierce-crash",
+      "element": "普通",
+      "category": "物理",
+      "power": 65,
+      "energy": 1
+    },
+    "操控": {
+      "slug": "interfere",
+      "element": "普通",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "力量增效": {
+      "slug": "power-surge",
+      "element": "普通",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "有效预防": {
+      "slug": "preemptive-guard",
+      "element": "普通",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "伺机而动": {
+      "slug": "preparation",
+      "element": "普通",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "咆哮": {
+      "slug": "roar",
+      "element": "普通",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "拍击": {
+      "slug": "smack",
+      "element": "普通",
+      "category": "魔法",
+      "power": 65,
+      "energy": 1
+    },
+    "音波弹": {
+      "slug": "sonic-shot",
+      "element": "普通",
+      "category": "魔法",
+      "power": 60,
+      "energy": 1
+    },
+    "晒太阳": {
+      "slug": "sunbask",
+      "element": "普通",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "快速移动": {
+      "slug": "swiftstride",
+      "element": "普通",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "三连破": {
+      "slug": "triple-crush",
+      "element": "普通",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "逆袭": {
+      "slug": "turning-tide",
+      "element": "普通",
+      "category": "物理",
+      "power": 55,
+      "energy": 1
+    },
+    "突袭": {
+      "slug": "blitz",
+      "element": "普通",
+      "category": "魔法",
+      "power": 70,
+      "energy": 2
+    },
+    "血气": {
+      "slug": "bloodrage",
+      "element": "普通",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "退化": {
+      "slug": "devolve",
+      "element": "普通",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "连续爪击": {
+      "slug": "flurry-claws",
+      "element": "普通",
+      "category": "物理",
+      "power": 30,
+      "energy": 2
+    },
+    "加固": {
+      "slug": "fortify",
+      "element": "普通",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "重击": {
+      "slug": "heavy-strike",
+      "element": "普通",
+      "category": "物理",
+      "power": 140,
+      "energy": 2
+    },
+    "阻断": {
+      "slug": "intercept",
+      "element": "普通",
+      "category": "魔法",
+      "power": 75,
+      "energy": 2
+    },
+    "友谊满溢": {
+      "slug": "overflowing-friendship",
+      "element": "普通",
+      "category": "魔法",
+      "power": 70,
+      "energy": 2
+    },
+    "嗜痛": {
+      "slug": "painseeker",
+      "element": "普通",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "锐利眼神": {
+      "slug": "piercing-gaze",
+      "element": "普通",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "穿膛": {
+      "slug": "piercing-hit",
+      "element": "普通",
+      "category": "物理",
+      "power": 65,
+      "energy": 2
+    },
+    "先发制人": {
+      "slug": "pre-emptive-strike",
+      "element": "普通",
+      "category": "物理",
+      "power": 55,
+      "energy": 2
+    },
+    "乘胜追击": {
+      "slug": "press-the-advantage",
+      "element": "普通",
+      "category": "物理",
+      "power": 40,
+      "energy": 2
+    },
+    "见招拆招": {
+      "slug": "reactive-strike",
+      "element": "普通",
+      "category": "物理",
+      "power": 65,
+      "energy": 2
+    },
+    "休息回复": {
+      "slug": "rest-and-recover",
+      "element": "普通",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "防反": {
+      "slug": "riposte",
+      "element": "普通",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "吓退": {
+      "slug": "scare-off",
+      "element": "普通",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "星星撞击": {
+      "slug": "star-crash",
+      "element": "普通",
+      "category": "魔法",
+      "power": 90,
+      "energy": 2
+    },
+    "应激反应": {
+      "slug": "stress-response",
+      "element": "普通",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "扫尾": {
+      "slug": "tail-sweep",
+      "element": "普通",
+      "category": "物理",
+      "power": 90,
+      "energy": 2
+    },
+    "缓一缓": {
+      "slug": "take-it-easy",
+      "element": "普通",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "棘刺": {
+      "slug": "thorn",
+      "element": "普通",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "热身运动": {
+      "slug": "warm-up",
+      "element": "普通",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "鼓劲": {
+      "slug": "brace",
+      "element": "普通",
+      "category": "状态",
+      "power": null,
+      "energy": 3
+    },
+    "倾泻": {
+      "slug": "cascade",
+      "element": "普通",
+      "category": "魔法",
+      "power": 70,
+      "energy": 3
+    },
+    "聒噪": {
+      "slug": "clamor",
+      "element": "普通",
+      "category": "状态",
+      "power": null,
+      "energy": 3
+    },
+    "迫近攻击": {
+      "slug": "close-strike",
+      "element": "普通",
+      "category": "物理",
+      "power": 90,
+      "energy": 3
+    },
+    "吹散": {
+      "slug": "disperse",
+      "element": "普通",
+      "category": "魔法",
+      "power": 65,
+      "energy": 3
+    },
+    "天旋地转": {
+      "slug": "dizzying-spin",
+      "element": "普通",
+      "category": "物理",
+      "power": 60,
+      "energy": 3
+    },
+    "能量刃": {
+      "slug": "energy-blade",
+      "element": "普通",
+      "category": "物理",
+      "power": 80,
+      "energy": 3
+    },
+    "能量炮": {
+      "slug": "energy-blast",
+      "element": "普通",
+      "category": "魔法",
+      "power": 50,
+      "energy": 3
+    },
+    "激怒": {
+      "slug": "enrage",
+      "element": "普通",
+      "category": "状态",
+      "power": null,
+      "energy": 3
+    },
+    "飞踢": {
+      "slug": "flying-kick",
+      "element": "普通",
+      "category": "物理",
+      "power": 110,
+      "energy": 3
+    },
+    "主场优势": {
+      "slug": "home-advantage",
+      "element": "普通",
+      "category": "状态",
+      "power": null,
+      "energy": 3
+    },
+    "后发制人": {
+      "slug": "late-strike",
+      "element": "普通",
+      "category": "物理",
+      "power": 155,
+      "energy": 3
+    },
+    "气势一击": {
+      "slug": "momentum-strike",
+      "element": "普通",
+      "category": "物理",
+      "power": 80,
+      "energy": 3
+    },
+    "追打": {
+      "slug": "pursuit",
+      "element": "普通",
+      "category": "魔法",
+      "power": 75,
+      "energy": 3
+    },
+    "急中生智": {
+      "slug": "quick-wit",
+      "element": "普通",
+      "category": "魔法",
+      "power": 80,
+      "energy": 3
+    },
+    "偷袭": {
+      "slug": "sneak-attack",
+      "element": "普通",
+      "category": "物理",
+      "power": 85,
+      "energy": 3
+    },
+    "旋转突击": {
+      "slug": "spinning-strike",
+      "element": "普通",
+      "category": "物理",
+      "power": 35,
+      "energy": 3
+    },
+    "同频": {
+      "slug": "sync-up",
+      "element": "普通",
+      "category": "魔法",
+      "power": 125,
+      "energy": 3
+    },
+    "吨位压制": {
+      "slug": "tonnage",
+      "element": "普通",
+      "category": "物理",
+      "power": null,
+      "energy": 3
+    },
+    "当头棒喝": {
+      "slug": "wake-up-call",
+      "element": "普通",
+      "category": "物理",
+      "power": 80,
+      "energy": 3
+    },
+    "以重制重": {
+      "slug": "weight-for-weight",
+      "element": "普通",
+      "category": "物理",
+      "power": null,
+      "energy": 3
+    },
+    "许愿星": {
+      "slug": "wishing-star",
+      "element": "普通",
+      "category": "魔法",
+      "power": 110,
+      "energy": 3
+    },
+    "埋伏": {
+      "slug": "ambush",
+      "element": "普通",
+      "category": "魔法",
+      "power": 30,
+      "energy": 4
+    },
+    "消毒法": {
+      "slug": "disinfection",
+      "element": "普通",
+      "category": "魔法",
+      "power": 115,
+      "energy": 4
+    },
+    "垂死反击": {
+      "slug": "dying-counter",
+      "element": "普通",
+      "category": "物理",
+      "power": 80,
+      "energy": 4
+    },
+    "触底强击": {
+      "slug": "last-stand",
+      "element": "普通",
+      "category": "魔法",
+      "power": 95,
+      "energy": 4
+    },
+    "乱打": {
+      "slug": "scattershot",
+      "element": "普通",
+      "category": "魔法",
+      "power": 25,
+      "energy": 4
+    },
+    "音爆": {
+      "slug": "sonic-boom",
+      "element": "普通",
+      "category": "魔法",
+      "power": 130,
+      "energy": 4
+    },
+    "践踏": {
+      "slug": "trample",
+      "element": "普通",
+      "category": "物理",
+      "power": 130,
+      "energy": 4
+    },
+    "湮灭": {
+      "slug": "annihilate",
+      "element": "普通",
+      "category": "魔法",
+      "power": 155,
+      "energy": 5
+    },
+    "无畏之心": {
+      "slug": "fearless-heart",
+      "element": "普通",
+      "category": "状态",
+      "power": null,
+      "energy": 5
+    },
+    "压扁": {
+      "slug": "flatten",
+      "element": "普通",
+      "category": "物理",
+      "power": 155,
+      "energy": 5
+    },
+    "摇篮曲": {
+      "slug": "lullaby",
+      "element": "普通",
+      "category": "状态",
+      "power": null,
+      "energy": 5
+    },
+    "蓄能轰击": {
+      "slug": "charged-bombardment",
+      "element": "普通",
+      "category": "魔法",
+      "power": 130,
+      "energy": 6
+    },
+    "吞噬": {
+      "slug": "devour",
+      "element": "普通",
+      "category": "物理",
+      "power": 150,
+      "energy": 6
+    },
+    "打鼾": {
+      "slug": "snore",
+      "element": "普通",
+      "category": "魔法",
+      "power": 165,
+      "energy": 6
+    },
+    "冲撞": {
+      "slug": "collide",
+      "element": "普通",
+      "category": "物理",
+      "power": 135,
+      "energy": 7
+    },
+    "毒泡泡": {
+      "slug": "poison-bubble",
+      "element": "毒",
+      "category": "魔法",
+      "power": 40,
+      "energy": 0
+    },
+    "毒针": {
+      "slug": "venom-pierce",
+      "element": "毒",
+      "category": "物理",
+      "power": 20,
+      "energy": 0
+    },
+    "腐化": {
+      "slug": "corrosion",
+      "element": "毒",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "溃烂触碰": {
+      "slug": "corrosive-touch",
+      "element": "毒",
+      "category": "物理",
+      "power": 60,
+      "energy": 1
+    },
+    "重金属粉尘": {
+      "slug": "heavy-metal-dust",
+      "element": "毒",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "不可接触": {
+      "slug": "untouchable",
+      "element": "毒",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "以毒攻毒": {
+      "slug": "venom-feast",
+      "element": "毒",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "腐蚀酸液": {
+      "slug": "corrosive-acid",
+      "element": "毒",
+      "category": "魔法",
+      "power": 35,
+      "energy": 2
+    },
+    "溶解": {
+      "slug": "dissolve",
+      "element": "毒",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "毒囊": {
+      "slug": "poison-sac",
+      "element": "毒",
+      "category": "物理",
+      "power": 25,
+      "energy": 2
+    },
+    "毒沼": {
+      "slug": "poison-swamp",
+      "element": "毒",
+      "category": "物理",
+      "power": 80,
+      "energy": 2
+    },
+    "毒肽": {
+      "slug": "poisonous-peptide",
+      "element": "毒",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "连续毒针": {
+      "slug": "toxic-barrage",
+      "element": "毒",
+      "category": "物理",
+      "power": 15,
+      "energy": 2
+    },
+    "剧毒": {
+      "slug": "venom",
+      "element": "毒",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "过敏原": {
+      "slug": "allergen",
+      "element": "毒",
+      "category": "魔法",
+      "power": 35,
+      "energy": 3
+    },
+    "鸩毒": {
+      "slug": "lethal-poison",
+      "element": "毒",
+      "category": "魔法",
+      "power": 75,
+      "energy": 3
+    },
+    "瘴气喷射": {
+      "slug": "miasma-spray",
+      "element": "毒",
+      "category": "魔法",
+      "power": 100,
+      "energy": 3
+    },
+    "疫病吐息": {
+      "slug": "plague-breath",
+      "element": "毒",
+      "category": "状态",
+      "power": null,
+      "energy": 3
+    },
+    "毒孢子": {
+      "slug": "poison-spore",
+      "element": "毒",
+      "category": "状态",
+      "power": null,
+      "energy": 3
+    },
+    "感染病": {
+      "slug": "contagion",
+      "element": "毒",
+      "category": "魔法",
+      "power": 110,
+      "energy": 4
+    },
+    "落井下毒": {
+      "slug": "twist-the-knife",
+      "element": "毒",
+      "category": "状态",
+      "power": null,
+      "energy": 4
+    },
+    "毒誓": {
+      "slug": "vow-of-venom",
+      "element": "毒",
+      "category": "物理",
+      "power": 120,
+      "energy": 4
+    },
+    "毒液渗透": {
+      "slug": "venom-seep",
+      "element": "毒",
+      "category": "魔法",
+      "power": 120,
+      "energy": 5
+    },
+    "毒雾": {
+      "slug": "poison-mist",
+      "element": "毒",
+      "category": "状态",
+      "power": null,
+      "energy": 7
+    },
+    "清洗": {
+      "slug": "cleanse",
+      "element": "水",
+      "category": "状态",
+      "power": null,
+      "energy": 0
+    },
+    "水弹": {
+      "slug": "water-bullet",
+      "element": "水",
+      "category": "魔法",
+      "power": 40,
+      "energy": 0
+    },
+    "甩水": {
+      "slug": "water-fling",
+      "element": "水",
+      "category": "魔法",
+      "power": 30,
+      "energy": 0
+    },
+    "泡沫": {
+      "slug": "foam",
+      "element": "水",
+      "category": "物理",
+      "power": 60,
+      "energy": 1
+    },
+    "肥皂泡": {
+      "slug": "foamblast",
+      "element": "水",
+      "category": "魔法",
+      "power": 60,
+      "energy": 1
+    },
+    "洗礼": {
+      "slug": "purify",
+      "element": "水",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "汇流": {
+      "slug": "skill-7050530",
+      "element": "水",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "蓄水": {
+      "slug": "water-storage",
+      "element": "水",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "水泡盾": {
+      "slug": "bubble-shield",
+      "element": "水",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "泡沫幻影": {
+      "slug": "foam-mirage",
+      "element": "水",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "盐水浴": {
+      "slug": "saltwater-bath",
+      "element": "水",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "潮涌": {
+      "slug": "tide-surge",
+      "element": "水",
+      "category": "物理",
+      "power": 80,
+      "energy": 2
+    },
+    "水弹枪": {
+      "slug": "water-pistol",
+      "element": "水",
+      "category": "魔法",
+      "power": 80,
+      "energy": 2
+    },
+    "水环": {
+      "slug": "water-ring",
+      "element": "水",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "气泡": {
+      "slug": "bloop",
+      "element": "水",
+      "category": "魔法",
+      "power": 100,
+      "energy": 3
+    },
+    "水花四溅": {
+      "slug": "spatter",
+      "element": "水",
+      "category": "魔法",
+      "power": 20,
+      "energy": 3
+    },
+    "水幕冲击": {
+      "slug": "water-curtain",
+      "element": "水",
+      "category": "物理",
+      "power": 100,
+      "energy": 3
+    },
+    "叠浪": {
+      "slug": "wave-upon-wave",
+      "element": "水",
+      "category": "物理",
+      "power": 10,
+      "energy": 3
+    },
+    "打湿": {
+      "slug": "drench",
+      "element": "水",
+      "category": "状态",
+      "power": null,
+      "energy": 4
+    },
+    "沉溺": {
+      "slug": "drown",
+      "element": "水",
+      "category": "物理",
+      "power": 110,
+      "energy": 4
+    },
+    "潮汐": {
+      "slug": "tide",
+      "element": "水",
+      "category": "状态",
+      "power": null,
+      "energy": 4
+    },
+    "激流": {
+      "slug": "torrent",
+      "element": "水",
+      "category": "魔法",
+      "power": 120,
+      "energy": 4
+    },
+    "水刃": {
+      "slug": "water-blade",
+      "element": "水",
+      "category": "物理",
+      "power": 115,
+      "energy": 4
+    },
+    "水光冲击": {
+      "slug": "hydrolight-impact",
+      "element": "水",
+      "category": "魔法",
+      "power": 140,
+      "energy": 5
+    },
+    "落雨": {
+      "slug": "rainfall",
+      "element": "水",
+      "category": "状态",
+      "power": null,
+      "energy": 5
+    },
+    "水炮": {
+      "slug": "water-cannon",
+      "element": "水",
+      "category": "魔法",
+      "power": 110,
+      "energy": 5
+    },
+    "涌泉": {
+      "slug": "spring-gush",
+      "element": "水",
+      "category": "魔法",
+      "power": 90,
+      "energy": 6
+    },
+    "水波术": {
+      "slug": "water-wave",
+      "element": "水",
+      "category": "魔法",
+      "power": 90,
+      "energy": 6
+    },
+    "天洪": {
+      "slug": "deluge",
+      "element": "水",
+      "category": "魔法",
+      "power": 150,
+      "energy": 7
+    },
+    "润泽": {
+      "slug": "moisten",
+      "element": "水",
+      "category": "状态",
+      "power": null,
+      "energy": 7
+    },
+    "疾风连袭": {
+      "slug": "gale-combo",
+      "element": "翼",
+      "category": "状态",
+      "power": null,
+      "energy": 0
+    },
+    "疾风涡轮": {
+      "slug": "gale-turbine",
+      "element": "翼",
+      "category": "物理",
+      "power": 100,
+      "energy": 0
+    },
+    "啄击": {
+      "slug": "peck",
+      "element": "翼",
+      "category": "物理",
+      "power": 15,
+      "energy": 0
+    },
+    "鸣叫": {
+      "slug": "screech",
+      "element": "翼",
+      "category": "魔法",
+      "power": 40,
+      "energy": 0
+    },
+    "鹰爪": {
+      "slug": "eagle-claw",
+      "element": "翼",
+      "category": "物理",
+      "power": 60,
+      "energy": 1
+    },
+    "飞羽": {
+      "slug": "feather-shot",
+      "element": "翼",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "风隐": {
+      "slug": "wind-veil",
+      "element": "翼",
+      "category": "状态",
+      "power": null,
+      "energy": 1
+    },
+    "羽刃": {
+      "slug": "feather-blade",
+      "element": "翼",
+      "category": "物理",
+      "power": 75,
+      "energy": 2
+    },
+    "疾风刺": {
+      "slug": "gale-stab",
+      "element": "翼",
+      "category": "物理",
+      "power": 25,
+      "energy": 2
+    },
+    "羽化加速": {
+      "slug": "plume-rush",
+      "element": "翼",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "月影交错": {
+      "slug": "skill-7150400",
+      "element": "翼",
+      "category": "物理",
+      "power": 25,
+      "energy": 2
+    },
+    "惊鸿一瞥": {
+      "slug": "skill-7150410",
+      "element": "翼",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "无风": {
+      "slug": "skill-7150420",
+      "element": "翼",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "暴风眼": {
+      "slug": "storm-eye",
+      "element": "翼",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "试飞": {
+      "slug": "test-flight",
+      "element": "翼",
+      "category": "物理",
+      "power": 20,
+      "energy": 2
+    },
+    "超声波": {
+      "slug": "ultrasonic-wave",
+      "element": "翼",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "远行": {
+      "slug": "wayfare",
+      "element": "翼",
+      "category": "魔法",
+      "power": 50,
+      "energy": 2
+    },
+    "风矢": {
+      "slug": "wind-arrow",
+      "element": "翼",
+      "category": "物理",
+      "power": 80,
+      "energy": 2
+    },
+    "乘风": {
+      "slug": "wind-strider",
+      "element": "翼",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "风墙": {
+      "slug": "wind-wall",
+      "element": "翼",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "羽翼庇护": {
+      "slug": "winged-shelter",
+      "element": "翼",
+      "category": "状态",
+      "power": null,
+      "energy": 2
+    },
+    "飞箭": {
+      "slug": "arrow-barrage",
+      "element": "翼",
+      "category": "魔法",
+      "power": 40,
+      "energy": 3
+    },
+    "扇风": {
+      "slug": "gust",
+      "element": "翼",
+      "category": "物理",
+      "power": 75,
+      "energy": 3
+    },
+    "回旋风暴": {
+      "slug": "whirlwind-storm",
+      "element": "翼",
+      "category": "魔法",
+      "power": 100,
+      "energy": 3
+    },
+    "翼击": {
+      "slug": "wing-strike",
+      "element": "翼",
+      "category": "魔法",
+      "power": 50,
+      "energy": 3
+    },
+    "闪击": {
+      "slug": "flash-strike",
+      "element": "翼",
+      "category": "物理",
+      "power": 60,
+      "energy": 4
+    },
+    "风起": {
+      "slug": "windrise",
+      "element": "翼",
+      "category": "状态",
+      "power": null,
+      "energy": 4
+    },
+    "龙卷风": {
+      "slug": "maelstrom",
+      "element": "翼",
+      "category": "物理",
+      "power": 70,
+      "energy": 5
+    },
+    "俯冲猛击": {
+      "slug": "swooping-strike",
+      "element": "翼",
+      "category": "物理",
+      "power": 140,
+      "energy": 5
+    },
+    "俯冲": {
+      "slug": "swoop",
+      "element": "翼",
+      "category": "物理",
+      "power": 105,
+      "energy": 7
+    },
+    "圣龙狂斩": {
+      "slug": "shenglongkuangzhan",
+      "element": "龙",
+      "category": "物理",
+      "power": null,
+      "energy": null
+    },
+    "离岸流": {
+      "slug": "liananliu",
+      "element": "水",
+      "category": "物理",
+      "power": null,
+      "energy": null
+    },
+    "续杯": {
+      "slug": "xubei",
+      "element": null,
+      "category": null,
+      "power": null,
+      "energy": null
+    },
+    "筑梦": {
+      "slug": "zhumeng",
+      "element": null,
+      "category": null,
+      "power": null,
+      "energy": null
+    },
+    "维管束重构": {
+      "slug": "weiguanshu-chonggou",
+      "element": null,
+      "category": null,
+      "power": null,
+      "energy": null
+    },
+    "恋恋不舍": {
+      "slug": "lianlianbushe",
+      "element": null,
+      "category": null,
+      "power": null,
+      "energy": null
+    },
+    "混合态": {
+      "slug": "hunhetai",
+      "element": null,
+      "category": null,
+      "power": null,
+      "energy": null
+    },
+    "过充电": {
+      "slug": "guochongdian",
+      "element": "地",
+      "category": "物理",
+      "power": 65,
+      "energy": 2
+    },
+    "投毒": {
+      "slug": "tudu",
+      "element": null,
+      "category": null,
+      "power": null,
+      "energy": null
+    },
+    "矿物置换": {
+      "slug": "kuangwu-zhihuan",
+      "element": null,
+      "category": null,
+      "power": null,
+      "energy": null
+    },
+    "碎银": {
+      "slug": "suiyin",
+      "element": null,
+      "category": null,
+      "power": null,
+      "energy": null
+    },
+    "严霜": {
+      "slug": "yanshuang",
+      "element": "冰",
+      "category": "状态",
+      "power": null,
+      "energy": 4
+    },
+    "灵扰": {
+      "slug": "lingrao",
+      "element": null,
+      "category": null,
+      "power": null,
+      "energy": null
+    },
+    "荒芜之噬": {
+      "slug": "huangwu-zhishi",
+      "element": null,
+      "category": null,
+      "power": null,
+      "energy": null
+    },
+    "夏蛰": {
+      "slug": "xiazhe",
+      "element": null,
+      "category": null,
+      "power": null,
+      "energy": null
+    },
+    "幽光冲击": {
+      "slug": "youguang-chongji",
+      "element": null,
+      "category": null,
+      "power": null,
+      "energy": null
+    }
+  },
+  "meta": {
+    "supplement": "2026-12-10 全量审计补录：rocokingdomworld.org 个体页技能表核对（抛石/地陷/泥浆铠甲/岩土暴击/龙卷风/羽刃/闪击/扇风/过充电）+ S5 攻略原文技能占位（圣龙狂斩/离岸流/续杯/筑梦/维管束重构/恋恋不舍/混合态等，rocokingdomworld 未收录 S5 页面，元数据待补）；第二批补录 S5 攻略原文占位：投毒/矿物置换/碎银/严霜/灵扰/荒芜之噬/夏蛰（rocokingdomworld 未收录 S5 页面，元数据待补，技能效果见各线 refNote）；第三批补录：幽光冲击（落陨星兔线攻略原文用名，rocokingdomworld 技能表与 rocokingdomtools 技能搜索均未定位，疑为「虹光冲击」书写变体，待游戏内核实，元数据待补，详见落陨星兔线 refNote）；2026-12-11 截图核对：趁火打劫威力按 S4 平衡 35→40（BiliWiki 技能页），严霜补录一手元数据（冰系状态耗能4，敌方获得8层冻结，lkmerchant 技能库）"
+  }
+}
