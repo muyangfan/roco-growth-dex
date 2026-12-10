@@ -87,6 +87,8 @@ function renderPage(pageFile, search) {
 /* 3a. 首页 */
 let d = renderPage(path.join(OUT, 'index.html'));
 ok(d.includes('搜索精灵编号或名字'), '首页有搜索框');
+ok(d.includes('id="dexNo"') && d.includes('编号跳转') && d.includes('NO.496'),
+  '首页搜索区有编号跳转下拉（含全部阶段选项，末项 NO.496）');
 ok(d.indexOf('NO.001') < d.indexOf('NO.002') && d.indexOf('NO.002') < d.indexOf('NO.005') && d.indexOf('NO.005') < d.indexOf('NO.008'), '首页按官方编号排序');
 ok(d.includes('pets/huohua/?stg='), '首页链接指向 pets/ 目录');
 ok(d.includes('圣光迪莫 / 圣草迪莫 / 圣火迪莫 / 圣水迪莫'), '迪莫线首领列表');

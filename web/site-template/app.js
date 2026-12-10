@@ -445,14 +445,30 @@
       }).join('<span class="arrow">→</span>') + '</div>' +
         '<div class="dexmeta">' + elemBadges(s.el, 'badge-elem') + '<span>首领化：<span class="ld">' + esc(ld || '无') + '</span></span></div></div>';
     }).join('');
+    /* 编号跳转下拉：与详情页导航条同一交互（选项=全部进化阶段），数据用首页自带的 P.lines */
+    var noOpts = ['<option value="">编号跳转 ▾</option>'];
+    P.lines.forEach(function (s) {
+      s.chain.forEach(function (c) {
+        noOpts.push('<option value="' + esc(s.key) + '|' + esc(c.name) + '">' + esc(c.no) + ' ' + esc(c.name) + '</option>');
+      });
+    });
     document.getElementById('main').innerHTML =
-      '<div class="searchwrap"><div class="search-ttl">🔍 精灵搜索</div><div class="searchbox"><span class="sico">🔍</span>' +
+      '<div class="searchwrap"><div class="search-ttl">🔍 精灵搜索</div>' +
+      '<div class="idx-row"><div class="searchbox"><span class="sico">🔍</span>' +
       '<input id="dexq" type="text" placeholder="搜索精灵编号或名字，如 005 / 火花 / 圣光迪莫" autocomplete="off">' +
-      '<div class="sug" id="dexsug"></div></div></div>' +
+      '<div class="sug" id="dexsug"></div></div>' +
+      '<select id="dexNo" class="pn-select idx-select" aria-label="按图鉴编号跳转">' + noOpts.join('') + '</select></div></div>' +
       '<div class="sec"><h2>精灵培养</h2><span class="st">按官方世界图鉴编号排序 · 同框名字属同一条进化链 · 点击任意名字查看成长分析</span></div>' +
       '<div class="dexgrid">' + dex + '</div>' +
       '<div class="rule" style="margin-top:2px">首领化形态不单独列出：进入任一进化链后，点链条末尾的首领名字即可查看其成长分析。</div>';
     bindSearch();
+    var selEl = document.getElementById('dexNo');
+    if (selEl) selEl.onchange = function () {
+      var v = selEl.value;
+      if (!v) return;
+      var k = v.split('|')[0], stg = v.split('|')[1];
+      location.href = urlPet(k, stg);
+    };
   }
 
   var SEARCH_DATA = [];

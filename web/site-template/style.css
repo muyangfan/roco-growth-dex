@@ -314,3 +314,8 @@ svg.radar{width:100%;max-width:520px;height:auto;overflow:visible}
   border:1px solid var(--line);border-radius:8px;padding:5px 8px;font-size:12.5px;outline:none;cursor:pointer}
 .petnav .pn-select:focus{border-color:var(--gold)}
 .petnav .pn-select option{background:#222;color:var(--txt)}
+
+/* ---------- 首页搜索行：搜索框 + 编号跳转下拉 ---------- */
+.idx-row{display:flex;gap:10px;align-items:flex-start;max-width:640px}
+.idx-row .searchbox{flex:1 1 auto;max-width:none}
+.idx-row .idx-select{flex:none;max-width:240px;height:38px}
