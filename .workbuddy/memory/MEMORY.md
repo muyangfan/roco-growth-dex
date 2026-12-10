@@ -70,4 +70,4 @@
 - 独立静态站，交接规范见 `HANDOVER.md`（已更新到最新状态）。已收录 12 条线 / 11 首领页 / 24 页（NO.001-010、012-029、203-204、224-225）；NO.011 鸭吉吉因单体多形态 + 属性记载矛盾暂缓。
 - **用户确认的取值原则：以图鉴一手为准**（2026-12-03）。社区 / 百科与图鉴冲突时，数值、技能名、形态面板、属性一律取 rocokingdomworld.org 图鉴与 BiliWiki 手游 Wiki；异说只在 `refNote` 如实标注，不改主取值。已落实：碰瓷能量取图鉴 2（百科记 4）、刺肤反伤取图鉴 50（社区 50/60）、迷嶂布莱克种族值取图鉴 704（RK TB 747）、页游技能名按图鉴技能表替换、花影羚羊按手游 Wiki 幽+恶双系、幻影灵菇取幽+草、岚鸟按图鉴秋季形态面板、石冠王蜥取图鉴原始形态面板。
 - 性格映射按增减查表而非名字：社区「慎重(+魔防 -魔攻)」→手游「害羞」、手游「慎重」是 +魔防 -速度；「狂妄(+魔防 -速度)」→「慎重」、「沉着(+物攻 -魔攻)」→「固执」。
-- 改数据后必跑 `node tools/build-site.js && node tools/check-site.js`（当前 **92/92** 全绿）。接手第一件事：项目仍无 git 仓库，需 `git init` + 首次提交后才能部署双平台。
+- 改数据后必跑 `node tools/gen-blocks.js && node tools/build-site.js && node tools/check-site.js`（当前 **1126/1126** 全绿）+ `node tools/verify-configs.js`（504 套配置全绿）。**全量审计**：`node tools/audit-all-full.js`（五维：A 性格最终形态口径对照 / B 种族值三方 / C 技能存在性 / D 属性 / E 技能数，报告 `build/audit-full-report.json`）。2026-12-11 审计闭环：A0/C0/D0/E2(帅帅魔偶豁免)/B33 只记录——**B 类绝不照改**，`spirits_research.json` 与 wywyx 缓存均含过时值（菊花梨站点 572 联网复核正确、缓存 523），改值前必须逐条联网 rocokingdomworld 个体页复核。改数据技能名时先 grep check-site.js 硬编码断言。接手第一件事：项目仍无 git 仓库，需 `git init` + 首次提交后才能部署双平台。
