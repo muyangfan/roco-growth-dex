@@ -712,7 +712,7 @@
         '<div class="pn-sug" id="pnsug"></div></div>' +
         '<select id="pnNo" class="pn-select" aria-label="按图鉴编号跳转">' + opts.join('') + '</select>' +
         '<a class="pn-btn" href="' + petNavUrlPet(next.key) + '" title="' + esc(next.name + '线 · ' + next.final) + '">下一只 →</a>';
-      if (anchor && anchor.parentNode === main) anchor.insertAdjacentHTML('afterend', box.outerHTML);
+      if (anchor && anchor.parentNode === main) anchor.insertAdjacentHTML('beforebegin', box.outerHTML);
       else main.insertBefore(box, main.firstChild);
 
       var sdata = petNavSearchData(nav);
