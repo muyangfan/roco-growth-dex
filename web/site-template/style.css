@@ -318,3 +318,42 @@ svg.radar{width:100%;max-width:520px;height:auto;overflow:visible}
 /* ---------- 首页搜索行：与详情页导航条同款外观（复用 .petnav） ---------- */
 .idx-nav{max-width:640px}
 .idx-nav .pn-sug .si{padding:9px 12px}
+
+/* ===== 响应式重排：培养结论卡 + 导航条（平板/手机，2026-12-11） ===== */
+/* 平板：收窄左栏与内边距，保持两栏 */
+@media(max-width:900px){
+  .hero-conclusion{gap:12px;padding:12px 14px}
+  .hero-conclusion .hc-left{width:150px;padding-right:12px}
+  .hero-conclusion .hc-nature{font-size:24px;letter-spacing:1.5px}
+  .pagehead-nav{padding:7px 10px;gap:8px}
+  .pagehead-nav .ttl{font-size:17px}
+}
+/* 手机：竖排堆叠——性格名横排头部，内容全宽 */
+@media(max-width:640px){
+  body{padding:12px 10px 24px}
+  .pagehead-nav{padding:7px 9px;font-size:11.5px;gap:7px;border-radius:9px}
+  .pagehead-nav .ttl{font-size:16px}
+  .petnav{padding:8px 9px;gap:7px}
+  .petnav .pn-btn{padding:5px 10px;font-size:11.5px}
+  .petnav .pn-pos{font-size:11px}
+  .petnav .pn-search{min-width:140px}
+  .petnav .pn-search input{font-size:12px;padding:6px 8px 6px 26px}
+  .petnav .pn-select{max-width:168px;font-size:12px}
+  .idx-nav{max-width:none}
+  .hero-conclusion{flex-direction:column;gap:9px;padding:12px;min-height:0}
+  /* 左侧竖向渐变条改为顶部横向渐变条 */
+  .hero-conclusion::before{right:0;bottom:auto;height:3px;width:auto;
+    background:linear-gradient(90deg,var(--pve),var(--fact))}
+  /* 性格面板：竖排改横排头部（名字 + 增减同行），分隔线由竖改横 */
+  .hero-conclusion .hc-left{width:auto;text-align:left;border-right:none;border-bottom:1px solid #2a2a3a;
+    padding:2px 0 9px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+  .hero-conclusion .hc-nature{font-size:22px;letter-spacing:1.5px}
+  .hero-conclusion .hc-eff{margin-top:0}
+  .hero-conclusion .hc-why{font-size:12px;line-height:1.7;margin-top:6px}
+  .hero-conclusion .hc-extra{margin-top:8px;padding-top:8px}
+  .add-pill{padding:3px 10px;font-size:11.5px}
+  .verdict{padding:10px 11px}
+  .vbox{padding:9px 11px}
+  .why{font-size:12px;line-height:1.65}
+  .ranknote,.nr-note{font-size:11.5px}
+}
