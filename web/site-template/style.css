@@ -285,3 +285,32 @@ svg.radar{width:100%;max-width:520px;height:auto;overflow:visible}
 .util-card{margin-top:0;margin-bottom:12px}
 .util-card .u-note.warn-note{font-size:10.5px;padding:5px 9px}
 .util-card .u-note{padding:5px 9px;margin-top:6px}
+
+/* ---------- 详情页导航条：搜索框 + 上一只/下一只 + 编号选择 ---------- */
+.petnav{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 14px;
+  background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:9px 12px}
+.petnav .pn-btn{flex:none;background:#2b2519;color:var(--gold);border:1px solid #6b5518;border-radius:8px;
+  padding:5px 14px;font-size:12.5px;text-decoration:none;white-space:nowrap}
+.petnav .pn-btn:hover{background:#3a3016;border-color:var(--gold)}
+.petnav .pn-pos{flex:none;font-size:12px;color:var(--sub);white-space:nowrap}
+.petnav .pn-search{position:relative;flex:1 1 200px;min-width:170px}
+.petnav .pn-search input{width:100%;background:linear-gradient(180deg,#2a2517,#1f1d16);
+  border:1px solid #6b5518;border-radius:8px;padding:6px 10px 6px 30px;
+  color:var(--txt);font-size:12.5px;outline:none;box-sizing:border-box}
+.petnav .pn-search input:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(255,194,61,.18)}
+.petnav .pn-search input::placeholder{color:#a09a8c}
+.petnav .pn-search::before{content:'🔍';position:absolute;left:9px;top:50%;transform:translateY(-50%);
+  font-size:12px;opacity:.75;pointer-events:none}
+.petnav .pn-sug{display:none;position:absolute;left:0;right:0;top:100%;z-index:50;margin-top:4px;
+  background:#26262a;border:1px solid #4a4a4e;border-radius:9px;box-shadow:0 10px 30px rgba(0,0,0,.5);overflow:hidden}
+.petnav .pn-sug.open{display:block}
+.petnav .pn-sug .si{padding:7px 12px;cursor:pointer;display:flex;gap:10px;align-items:baseline;
+  color:var(--txt);text-decoration:none;border-bottom:1px solid #3a3a3e}
+.petnav .pn-sug .si:hover{background:#3a3016}
+.petnav .pn-sug .si b{color:var(--gold);font-size:13px}
+.petnav .pn-sug .si .no{font-size:11px;color:#c9b06a;white-space:nowrap}
+.petnav .pn-sug .si .ln2{font-size:11px;color:var(--sub);margin-left:auto;white-space:nowrap}
+.petnav .pn-select{flex:none;max-width:230px;background:#2b2b2c;color:var(--txt);
+  border:1px solid var(--line);border-radius:8px;padding:5px 8px;font-size:12.5px;outline:none;cursor:pointer}
+.petnav .pn-select:focus{border-color:var(--gold)}
+.petnav .pn-select option{background:#222;color:var(--txt)}

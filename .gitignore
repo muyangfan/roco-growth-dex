@@ -40,3 +40,6 @@ _probe_*.wiki
 *.log
 .DS_Store
 Thumbs.db
+
+# --- 求解器 --all 临时导出（4.8MB，report-all-builds.js 消费后即弃）---
+build/lkw-all-tmp.json

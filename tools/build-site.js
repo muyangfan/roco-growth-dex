@@ -235,3 +235,16 @@ console.log('  线路 ' + lines.length + ' 条 → pets/ 页面 ' + petCount + '
 console.log('  首领形态 ' + leaderCount + ' 个 → leaders/ 页面');
 console.log('  首页 index.html + assets（style.css / app.js）');
 console.log('  输出目录：' + OUT);
+
+/* ---------- 详情页导航索引 ----------
+ * 详情页 app.js 通过 fetch('assets/nav.json') 加载本文件，渲染
+ * 「搜索框 + 上一只/下一只 + 编号选择」导航条（见 web/site-template/app.js 的 mountPetNav）。
+ * 按官方图鉴编号排序（与 lines 排序一致），不重复内嵌进每个 HTML，避免 470+ 页面体积膨胀。 */
+const navList = lines.map(l => ({
+  key: l.key, name: l.name, final: l.final, no: (l.chain[0] || {}).no || '',
+  stages: (l.chain || []).map(c => [c.name, c.no]),
+  leaders: (l.leaders || []).map(ld => ({ key: ld.key, name: ld.name, via: ld.via }))
+}));
+fs.writeFileSync(path.join(OUT, 'assets', 'nav.json'),
+  JSON.stringify({ disclaimer: '非官方演示数据', lines: navList }));
+console.log('  导航索引 assets/nav.json（' + navList.length + ' 条线）');

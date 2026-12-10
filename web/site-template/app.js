@@ -643,6 +643,102 @@
     }
   }
 
+  /* ============ 详情页导航条：搜索框 + 上一只/下一只 + 编号选择 ============
+   * 数据来自 assets/nav.json（build-site.js 生成，全站唯一一份，fetch 加载）。
+   * 首页已有搜索，本条只在 pet / leader 详情页挂载；file:// 等无 fetch 环境静默降级。 */
+  function petNavSearchData(nav) {
+    var out = [];
+    (nav.lines || []).forEach(function (l) {
+      (l.stages || []).forEach(function (st) { out.push({ type: 'stage', line: l.key, name: st[0], no: st[1] }); });
+      (l.leaders || []).forEach(function (ld) { out.push({ type: 'leader', line: l.key, lkey: ld.key, name: ld.name, via: ld.via }); });
+    });
+    return out;
+  }
+  function petNavUrlPet(key, stgName) {
+    var u = ROOT + 'pets/' + key + '/';
+    return scene === 'pvp' ? u + '?scene=pvp' : u;
+  }
+  function mountPetNav() {
+    if (IS_INDEX || !window.fetch) return;
+    fetch(ROOT + 'assets/nav.json').then(function (r) {
+      if (!r.ok) throw new Error(r.status);
+      return r.json();
+    }).then(function (nav) {
+      var anchor = document.querySelector('.pagehead-nav');
+      var main = document.getElementById('main');
+      if (!main) return;
+      var lines = nav.lines || [];
+      var curKey = (P.line && P.line.key) || '';
+      var idx = -1;
+      for (var i = 0; i < lines.length; i++) if (lines[i].key === curKey) idx = i;
+      if (idx < 0) return; /* 首页兜底：找不到线就不渲染 */
+      /* 上一只 / 下一只：按图鉴编号顺序循环 */
+      var prev = lines[(idx - 1 + lines.length) % lines.length];
+      var next = lines[(idx + 1) % lines.length];
+      /* 编号选择下拉：每个进化阶段的图鉴编号一项 */
+      var curStageName = stage || ((P.type === 'leader') ? '' : (P.line.chain[0] || {}).name);
+      var opts = ['<option value="">编号跳转 ▾</option>'];
+      lines.forEach(function (l) {
+        (l.stages || []).forEach(function (st) {
+          var selAttr = (l.key === curKey && st[0] === curStageName) ? ' selected' : '';
+          opts.push('<option value="' + esc(l.key) + '|' + esc(st[0]) + '"' + selAttr + '>' +
+            esc(st[1]) + ' ' + esc(st[0]) + '</option>');
+        });
+      });
+      var box = document.createElement('div');
+      box.className = 'petnav';
+      box.innerHTML =
+        '<a class="pn-btn" href="' + petNavUrlPet(prev.key) + '" title="' + esc(prev.name + '线 · ' + prev.final) + '">← 上一只</a>' +
+        '<span class="pn-pos">' + esc(lines[idx].no) + ' · ' + (idx + 1) + '/' + lines.length + '</span>' +
+        '<div class="pn-search"><input id="pnq" type="text" placeholder="搜索精灵编号或名字，如 272 / 唰唰鸟" autocomplete="off">' +
+        '<div class="pn-sug" id="pnsug"></div></div>' +
+        '<select id="pnNo" class="pn-select" aria-label="按图鉴编号跳转">' + opts.join('') + '</select>' +
+        '<a class="pn-btn" href="' + petNavUrlPet(next.key) + '" title="' + esc(next.name + '线 · ' + next.final) + '">下一只 →</a>';
+      if (anchor && anchor.parentNode === main) anchor.insertAdjacentHTML('afterend', box.outerHTML);
+      else main.insertBefore(box, main.firstChild);
+
+      var sdata = petNavSearchData(nav);
+      var navLineNames = {};
+      lines.forEach(function (l) { navLineNames[l.key] = l.name; });
+      var inp = document.getElementById('pnq'), sug = document.getElementById('pnsug');
+      var sel = document.getElementById('pnNo');
+      function pnSearch(q) {
+        q = String(q || '').trim().toLowerCase();
+        if (!q) return [];
+        return sdata.filter(function (it) {
+          var no = it.no ? it.no.toLowerCase() : '';
+          var bare = no.replace(/^no\.?/, '');
+          return it.name.toLowerCase().indexOf(q) >= 0 || no.indexOf(q) >= 0 || bare.indexOf(q) >= 0;
+        }).slice(0, 8);
+      }
+      if (inp && sug) {
+        inp.oninput = function () {
+          var res = pnSearch(inp.value);
+          sug.className = res.length ? 'pn-sug open' : 'pn-sug';
+          sug.innerHTML = res.map(function (it) {
+            var href = it.type === 'leader' ? urlLeader(it.lkey) : petNavUrlPet(it.line, it.name);
+            return '<a class="si" href="' + href + '"><b>' + esc(it.name) + '</b>' +
+              '<span class="no">' + (it.type === 'leader' ? '首领化 · ' + esc(it.via) : esc(it.no)) + '</span>' +
+              '<span class="ln2">' + esc(navLineNames[it.line] || it.line) + '线</span></a>';
+          }).join('') || '';
+        };
+        inp.onkeydown = function (e) {
+          if (e.key === 'Enter') {
+            var res = pnSearch(inp.value);
+            if (res.length) location.href = res[0].type === 'leader' ? urlLeader(res[0].lkey) : petNavUrlPet(res[0].line, res[0].name);
+          }
+        };
+        inp.onblur = function () { setTimeout(function () { sug.className = 'pn-sug'; }, 150); };
+      }
+      if (sel) sel.onchange = function () {
+        var v = sel.value;
+        if (!v) return;
+        var k = v.split('|')[0], stg = v.split('|')[1];
+        location.href = petNavUrlPet(k, stg);
+      };
+    }).catch(function () { /* nav.json 缺失或 file:// 受限：静默降级，不影响正文 */ });
+  }
+
   function render() {
     if (IS_INDEX) renderIndex();
     else if (P.type === 'pet') renderPet();
@@ -661,6 +757,7 @@
       }
     }
     bindNatureMenu();
+    mountPetNav();
   }
   render();
 })();

@@ -548,7 +548,7 @@ ok(d.includes('飞行 550'),
  * 规则：1) 全站编号不得重复（同一精灵只属于一条线）；2) 已覆盖区块内部不得断档；
  * 3) 覆盖清单必须与 EXPECTED_BLOCKS 精确一致——扩量加线或撤线时必须显式更新此清单，
  *    防止序号断档再次被漏掉。 */
-const EXPECTED_BLOCKS = [[1,496]]; // 扩量后在此登记新区块（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）
+const EXPECTED_BLOCKS = [[1,496]]; // 扩量后在此登记新区块（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）（脚本自动生成）
 const dexOwner = {};
 const lineDir = path.join(ROOT, 'data', 'site', 'lines');
 fs.readdirSync(lineDir).filter(f => f.endsWith('.json')).forEach(f => {
@@ -895,8 +895,8 @@ ok(d.includes('个体资质') && d.includes('影袭'), '公平鸽 PVE 聪明魔�
 d = renderPage(path.join(OUT, 'pets', 'shiboluo', 'index.html'), '?scene=pvp');
 ok(d.includes('NO.173') && d.includes('嗜波螺') && d.includes('消波块'),
   '嗜波螺渲染 NO.173 与特性消波块');
-ok(d.includes('岩石爆') && d.includes('稳重'),
-  '嗜波螺 PVP 稳重物防坦克流');
+ok(d.includes('岩土暴击') && d.includes('稳重'),
+  '嗜波螺 PVP 稳重物防坦克流（技能名 2026-12-10 按一手修正为岩土暴击）');
 d = renderPage(path.join(OUT, 'pets', 'shengjiajishi', 'index.html'), '?scene=pve');
 ok(d.includes('NO.286') && d.includes('圣剑') && d.includes('正位宝剑'),
   '圣剑-X渲染 NO.286 与特性正位宝剑');
@@ -1123,6 +1123,32 @@ d = renderPage(path.join(OUT, 'pets', 'lixinwuzhe', 'index.html'), '?scene=pvp')
 ok(d.includes('NO.421') && d.includes('离心舞者') && d.includes('和弦共振'),
   '离心舞者渲染 NO.421 与特性和弦共振');
 ok(d.includes('个体资质') && d.includes('多维击打'), '离心舞者 PVP 聪明魔攻和弦流');
+
+/* 4. 详情页导航条（2026-12-11）：nav.json 索引 + app.js 挂载逻辑 */
+try {
+  const nav = JSON.parse(fs.readFileSync(path.join(OUT, 'assets', 'nav.json'), 'utf8'));
+  const petDirs = fs.readdirSync(path.join(OUT, 'pets')).filter(d =>
+    fs.existsSync(path.join(OUT, 'pets', d, 'index.html')));
+  ok(Array.isArray(nav.lines) && nav.lines.length === petDirs.length,
+    `nav.json 覆盖全部线（${(nav.lines || []).length}/${petDirs.length}）`);
+  const noVal = l => { const v = parseInt(String(l.no || '').replace(/\D/g, ''), 10); return isNaN(v) ? 9999 : v; };
+  let sorted = true, dup = false;
+  const seenKeys = new Set();
+  for (let i = 0; i < nav.lines.length; i++) {
+    if (i > 0 && noVal(nav.lines[i]) < noVal(nav.lines[i - 1])) sorted = false;
+    if (seenKeys.has(nav.lines[i].key)) dup = true;
+    seenKeys.add(nav.lines[i].key);
+  }
+  ok(sorted, 'nav.json 按图鉴编号升序排列');
+  ok(!dup, 'nav.json 线 key 无重复');
+  const pipaniao = nav.lines.find(l => l.no === 'NO.272' || l.final === '噼啪鸟');
+  ok(pipaniao && (pipaniao.stages || []).length >= 1 && pipaniao.leaders !== undefined,
+    'nav.json 含噼啪鸟线（NO.272）且带 stages/leaders 结构');
+  ok(nav.lines.every(l => l.key && l.name && l.final && Array.isArray(l.stages)),
+    'nav.json 每条线均有 key/name/final/stages');
+} catch (e) { ok(false, 'nav.json 读取/解析失败: ' + e.message); }
+ok(appJs.includes('assets/nav.json') && appJs.includes('mountPetNav') && appJs.includes('pn-select'),
+  'app.js 含详情页导航条挂载逻辑（fetch nav.json + 搜索/上一只/下一只/编号选择）');
 
 console.log(`PASS ${pass} / FAIL ${fail}`);
 process.exit(fail ? 1 : 0);
