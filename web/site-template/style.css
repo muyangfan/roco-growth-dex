@@ -333,12 +333,15 @@ svg.radar{width:100%;max-width:520px;height:auto;overflow:visible}
   body{padding:12px 10px 24px}
   .pagehead-nav{padding:7px 9px;font-size:11.5px;gap:7px;border-radius:9px}
   .pagehead-nav .ttl{font-size:16px}
-  .petnav{padding:8px 9px;gap:7px}
-  .petnav .pn-btn{padding:5px 10px;font-size:11.5px}
-  .petnav .pn-pos{font-size:11px}
-  .petnav .pn-search{min-width:140px}
-  .petnav .pn-search input{font-size:12px;padding:6px 8px 6px 26px}
-  .petnav .pn-select{max-width:168px;font-size:12px}
+  /* 手机导航条重排为清晰三行：按钮行(上一只|位置|下一只) / 搜索行 / 下拉行 */
+  .petnav{flex-wrap:wrap;row-gap:8px;padding:10px 12px;border-radius:10px}
+  .petnav .pn-btn{flex:1 1 0;text-align:center;padding:8px 10px;font-size:13px;border-radius:8px}
+  .petnav .pn-btn:first-of-type{order:1}
+  .petnav .pn-pos{order:2;flex:0 0 auto;font-size:11.5px;color:#c9b06a;white-space:nowrap}
+  .petnav .pn-btn:last-of-type{order:3}
+  .petnav .pn-search{order:4;flex:1 1 100%;min-width:0}
+  .petnav .pn-search input{font-size:13px;padding:8px 10px 8px 28px;border-radius:8px}
+  .petnav .pn-select{order:5;flex:1 1 100%;max-width:none;font-size:13px;padding:8px 10px;border-radius:8px}
   .idx-nav{max-width:none}
   .hero-conclusion{flex-direction:column;gap:9px;padding:12px;min-height:0}
   /* 左侧竖向渐变条改为顶部横向渐变条 */
