@@ -454,10 +454,12 @@
     });
     document.getElementById('main').innerHTML =
       '<div class="searchwrap"><div class="search-ttl">🔍 精灵搜索</div>' +
-      '<div class="idx-row"><div class="searchbox"><span class="sico">🔍</span>' +
-      '<input id="dexq" type="text" placeholder="搜索精灵编号或名字，如 005 / 火花 / 圣光迪莫" autocomplete="off">' +
-      '<div class="sug" id="dexsug"></div></div>' +
-      '<select id="dexNo" class="pn-select idx-select" aria-label="按图鉴编号跳转">' + noOpts.join('') + '</select></div></div>' +
+      /* 与详情页导航条同款外观：复用 .petnav 容器/输入框/下拉样式 */
+      '<div class="petnav idx-nav">' +
+      '<div class="pn-search"><input id="dexq" type="text" placeholder="搜索精灵编号或名字，如 005 / 火花 / 圣光迪莫" autocomplete="off">' +
+      '<div class="pn-sug" id="dexsug"></div></div>' +
+      '<select id="dexNo" class="pn-select" aria-label="按图鉴编号跳转">' + noOpts.join('') + '</select>' +
+      '</div></div>' +
       '<div class="sec"><h2>精灵培养</h2><span class="st">按官方世界图鉴编号排序 · 同框名字属同一条进化链 · 点击任意名字查看成长分析</span></div>' +
       '<div class="dexgrid">' + dex + '</div>' +
       '<div class="rule" style="margin-top:2px">首领化形态不单独列出：进入任一进化链后，点链条末尾的首领名字即可查看其成长分析。</div>';
@@ -490,9 +492,9 @@
     if (!inp || !sug) return;
     inp.oninput = function () {
       var q = inp.value.trim();
-      if (!q) { sug.className = 'sug'; sug.innerHTML = ''; return; }
+      if (!q) { sug.className = 'pn-sug'; sug.innerHTML = ''; return; }
       var res = doSearch(q);
-      sug.className = 'sug open';
+      sug.className = 'pn-sug open';
       sug.innerHTML = res.length ? res.map(function (it) {
         var href = it.type === 'leader' ? urlLeader(it.key) : urlPet(it.line, it.name);
         return '<a class="si" href="' + href + '"><b>' + esc(it.name) + '</b>' +
@@ -509,7 +511,7 @@
         }
       }
     };
-    inp.onblur = function () { setTimeout(function () { sug.className = 'sug'; }, 150); };
+    inp.onblur = function () { setTimeout(function () { sug.className = 'pn-sug'; }, 150); };
   }
   function lineName(k) {
     var s = (P.lines || []).filter(function (x) { return x.key === k; })[0];

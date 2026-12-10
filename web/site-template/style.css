@@ -315,7 +315,6 @@ svg.radar{width:100%;max-width:520px;height:auto;overflow:visible}
 .petnav .pn-select:focus{border-color:var(--gold)}
 .petnav .pn-select option{background:#222;color:var(--txt)}
 
-/* ---------- 首页搜索行：搜索框 + 编号跳转下拉 ---------- */
-.idx-row{display:flex;gap:10px;align-items:flex-start;max-width:640px}
-.idx-row .searchbox{flex:1 1 auto;max-width:none}
-.idx-row .idx-select{flex:none;max-width:240px;height:38px}
+/* ---------- 首页搜索行：与详情页导航条同款外观（复用 .petnav） ---------- */
+.idx-nav{max-width:640px}
+.idx-nav .pn-sug .si{padding:9px 12px}
