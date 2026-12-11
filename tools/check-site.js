@@ -1080,8 +1080,8 @@ ok(d.includes('传感器') && d.includes('固执'),
 d = renderPage(path.join(OUT, 'pets', 'ranxinchong', 'index.html'), '?scene=pve');
 ok(d.includes('NO.326') && d.includes('燃薪虫') && d.includes('煤渣草'),
   '燃薪虫渲染 NO.326 与特性煤渣草');
-ok(d.includes('引燃') && d.includes('开朗'),
-  '燃薪虫 PVE 开朗物攻灼烧流');
+ok(d.includes('引燃') && d.includes('平和') && d.includes('获6层灼烧'),
+  '燃薪虫 PVE 平和物攻灼烧流（2026-12-12 一手核对：性格矛盾修正+火焰护盾灼烧层数 4→6）');
 d = renderPage(path.join(OUT, 'pets', 'luomxingtu', 'index.html'), '?scene=pvp');
 ok(d.includes('NO.335') && d.includes('落陨星兔') && d.includes('双向光速'),
   '落陨星兔线渲染 NO.335→337 与特性双向光速');
